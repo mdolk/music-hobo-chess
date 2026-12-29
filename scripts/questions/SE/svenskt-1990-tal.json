@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "svenskt-1990-tal",
+  "language": "SE",
+  "title": "Svenskt 1990-tal",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "sv90-joyride-piano-note",
+      "spotifyUri": "spotify:track:6gRrBRrtwSB9CYbHJx4MIe",
+      "title": "Joyride",
+      "artist": "Roxette",
+      "question": "Vilken hälsning på pianot inspirerade låtens öppningsrad?",
+      "answer": "Hej, din tok, jag älskar dig",
+      "choices": ["Hej, din tok, jag älskar dig", "Vi ses när sommaren kommer", "Glöm inte att ringa hem", "Du är min bästa vän", "Lycka till på resan"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Joyride_(Roxette_song)",
+      "triviaComment": "Per Gessle berättade att hans flickvän, numera fru, lämnade meddelandet på pianot."
+    },
+    {
+      "id": "sv90-the-sign-billboard-year-end",
+      "spotifyUri": "spotify:track:0hrBpAOgrt8RXigk83LLNE",
+      "title": "The Sign",
+      "artist": "Ace of Base",
+      "question": "Vilken placering fick singeln på Billboards årssammanställning för 1994?",
+      "answer": "Första plats",
+      "choices": ["Första plats", "Tredje plats", "Femte plats", "Tionde plats", "Tjugonde plats"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/The_Sign_(song)",
+      "triviaComment": "Den amerikanska singeln låg etta på Billboard Hot 100 i sex veckor, inte i följd."
+    },
+    {
+      "id": "sv90-fangad-eurovision-countback",
+      "spotifyUri": "spotify:track:7yWCxpivUiPsfrxPGU1vhE",
+      "title": "Fångad av en stormvind",
+      "artist": "Carola Häggkvist",
+      "question": "Vilken typ av röster avgjorde Eurovisionfinalen när Sverige och Frankrike stod lika?",
+      "answer": "Fler 10-poängare",
+      "choices": ["Fler 10-poängare", "Fler 8-poängare", "Fler jurygrupper", "Högre publikröstning", "Flest förstaplaceringar"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/F%C3%A5ngad_av_en_stormvind",
+      "triviaComment": "De båda bidragen hade samma totalpoäng och lika många 12-poängare; skiljelinjen blev antalet 10-poängare."
+    },
+    {
+      "id": "sv90-vem-vet-debut-sales",
+      "spotifyUri": "spotify:track:0oKOAL9nhFMieApXNLYkZ8",
+      "title": "Vem vet?",
+      "artist": "Lisa Ekdahl",
+      "question": "Ungefär hur många exemplar sålde sångerskans stora genombrottsalbum?",
+      "answer": "450 000 exemplar",
+      "choices": ["50 000 exemplar", "150 000 exemplar", "250 000 exemplar", "450 000 exemplar", "900 000 exemplar"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Lisa_Ekdahl",
+      "triviaComment": "Genombrottsalbumet släpptes 1992 och belönades med tre svenska Grammisar."
+    },
+    {
+      "id": "sv90-kram-chart-peak",
+      "spotifyUri": "spotify:track:6mwzXxkU8SLbIcOCqCVuOg",
+      "title": "Kräm (så nära får ingen gå)",
+      "artist": "Kent",
+      "question": "Vilken placering blev singelns högsta på den svenska singellistan?",
+      "answer": "Fjärde plats",
+      "choices": ["Första plats", "Andra plats", "Fjärde plats", "Sjunde plats", "Tionde plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Kr%C3%A4m_(s%C3%A5_n%C3%A4ra_f%C3%A5r_ingen_g%C3%A5)",
+      "triviaComment": "Singeln kom 1996 och blev gruppens första låt att ta sig in på en nationell singellista."
+    },
+    {
+      "id": "sv90-lovefool-film",
+      "spotifyUri": "spotify:track:7aQjPecQdIuNd1sz3KCDhD",
+      "title": "Lovefool",
+      "artist": "The Cardigans",
+      "question": "Vilken regissörs filmatisering av Romeo och Julia bidrog till låtens internationella genomslag?",
+      "answer": "Baz Luhrmann",
+      "choices": ["Baz Luhrmann", "Danny Boyle", "Peter Greenaway", "Richard Curtis", "Guy Ritchie"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Lovefool",
+      "triviaComment": "Låten blev en del av Baz Luhrmanns Romeo + Juliet, som kom ut kort efter singeln."
+    },
+    {
+      "id": "sv90-show-me-love-writers",
+      "spotifyUri": "spotify:track:6SluaPiV04KOaRTOIScoff",
+      "title": "Show Me Love",
+      "artist": "Robyn",
+      "question": "Vilken producent skrev låten tillsammans med den svenska sångerskan?",
+      "answer": "Max Martin",
+      "choices": ["Max Martin", "Anders Bagge", "Peter Svensson", "Jörgen Elofsson", "Mauro Scocco"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Show_Me_Love_(Robyn_song)",
+      "triviaComment": "Denniz Pop och Max Martin producerade singeln, som först gavs ut i Sverige 1997."
+    },
+    {
+      "id": "sv90-my-favourite-game-video-censorship",
+      "spotifyUri": "spotify:track:7gjm1sq5ALU5svBSi9g178",
+      "title": "My Favourite Game",
+      "artist": "The Cardigans",
+      "question": "Vad ledde till att musikvideon klipptes om för vissa TV-kanaler?",
+      "answer": "Scener med bilkrascher och vårdslös körning",
+      "choices": ["Scener med bilkrascher och vårdslös körning", "För många konsertbilder", "En kontroversiell dansrutin", "Användning av arkivnyheter", "En för lång introduktion"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/My_Favourite_Game",
+      "triviaComment": "Den alternativa rocklåten gavs ut 1998 och skrevs av Peter Svensson och Nina Persson."
+    },
+    {
+      "id": "sv90-save-tonight-award",
+      "spotifyUri": "spotify:track:7v02Sn9vYRQ6pc1lqhnkWY",
+      "title": "Save Tonight",
+      "artist": "Eagle-Eye Cherry",
+      "question": "Vilken utmärkelse fick låten som årets svenska låt 1997?",
+      "answer": "Rockbjörnen",
+      "choices": ["Rockbjörnen", "Grammis", "P3 Guld", "Guldklaven", "Nordic Music Prize"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Save_Tonight",
+      "triviaComment": "Singeln nådde som högst andra plats på den svenska listan."
+    },
+    {
+      "id": "sv90-beautiful-life-inspiration",
+      "spotifyUri": "spotify:track:74jTexO94dFGyXGyeu8krd",
+      "title": "Beautiful Life",
+      "artist": "Ace of Base",
+      "question": "På vilken ögrupp fick låtskrivaren idén till låten under en semesterresa?",
+      "answer": "Kanarieöarna",
+      "choices": ["Kanarieöarna", "Azorerna", "Balearerna", "Hebriderna", "Kreta"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Beautiful_Life_(Ace_of_Base_song)",
+      "triviaComment": "Singeln kom 1995 och låg etta på den kanadensiska dance/urban-listan och på Billboard Dance Club Play-listan."
+    }
+  ]
+}

@@ -1,0 +1,2043 @@
+{
+  "schemaVersion": 1,
+  "language": "SE",
+  "workflow": "Candidate songs are selected and fact-checked from external sources before Spotify web search is used to resolve URIs.",
+  "categories": {
+    "Dansbandshits": [
+      {
+        "candidateId": "dansband-leende-guldbruna-ogon",
+        "title": "Leende guldbruna ögon",
+        "artist": "Vikingarna",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Beautiful,_Beautiful_Brown_Eyes",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Beautiful,_Beautiful_Brown_Eyes",
+        "externalFact": "The Swedish text and melody are credited to Olle Bergman, and the song is a standard of the dansband genre. Vikingarna recorded it for the 1977 album Kramgoa låtar 5, with Stefan Borsch singing; the band later re-recorded it with Christer Sjögren.",
+        "spotifyUri": "spotify:track:4FOhTy0LCaIQ9e27cpUE7I",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Leende guldbruna ögon — Vikingarna, album Kramgoa låtar 5 (2:33); documented 1977 recording with Stefan Borsch."
+      },
+      {
+        "candidateId": "dansband-de-sista-ljuva-aren",
+        "title": "De sista ljuva åren",
+        "artist": "Lasse Stefanz & Christina Lindberg",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/De_sista_ljuva_%C3%A5ren",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/De_sista_ljuva_%C3%A5ren",
+        "externalFact": "The 1988 duet was first issued as a B-side but entered Svensktoppen in February 1989 and stayed 65 editions through September 1990, then a chart record. Its intro later served as the signature tune for Sveriges Radio P4 Jönköping’s dansband programme Dansgolvet.",
+        "spotifyUri": "spotify:track:0pE865GpZhnAw0yeFvyRKM",
+        "spotifyLookup": "Spotify Web UI exact-title and both-artist result: De sista ljuva åren — Lasse Stefanz, Christina Lindberg, Livets ljusa sida (3:50); album matches the original 1988 issue."
+      },
+      {
+        "candidateId": "dansband-jag-vill-vara-din-margareta",
+        "title": "Jag vill vara din, Margareta",
+        "artist": "Sten & Stanley",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Jag_vill_vara_din,_Margareta",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Jag_vill_vara_din,_Margareta",
+        "externalFact": "Jan-Eric Karlzon wrote the 1976 hit specifically for a woman named Margareta, who lived in Karlskoga with her son. It spent ten weeks on Svensktoppen, seven at number one.",
+        "spotifyUri": "spotify:track:3KDLyp0cMrWeEZI1PTHYm5",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Jag vill vara din, Margareta — Sten & Stanley, original-named album (3:41); first result."
+      },
+      {
+        "candidateId": "dansband-tva-morka-ogon",
+        "title": "Två mörka ögon",
+        "artist": "Sven-Ingvars",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Tv%C3%A5_m%C3%B6rka_%C3%B6gon_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Tv%C3%A5_m%C3%B6rka_%C3%B6gon_(s%C3%A5ng)",
+        "externalFact": "Written by Bert Månson, the song appeared on Sven-Ingvars’ 1991 album of the same name and spent 71 weeks on Svensktoppen from November 1991 to June 1993.",
+        "spotifyUri": "spotify:track:2hbEANVMzwrOparPvTy8iW",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Två mörka ögon — Sven-Ingvars (2:58), album Två Mörka Ögon."
+      },
+      {
+        "candidateId": "dansband-grat-inga-tarar",
+        "title": "Gråt inga tårar",
+        "artist": "Thorleifs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Gr%C3%A5t_inga_t%C3%A5rar",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Gr%C3%A5t_inga_t%C3%A5rar",
+        "externalFact": "Åke Hallgren wrote the song for the Hede dansband Pippis. Thorleifs’ version entered Svensktoppen in March 1975 and spent 11 weeks there, peaking at third place. In 2000, Sveriges Radio P4 listeners voted it the 20th century’s biggest dansband song.",
+        "spotifyUri": "spotify:track:4UOyU7W9EiEyQrXdvhNmP2",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Gråt inga tårar — Thorleifs (3:21), first result."
+      },
+      {
+        "candidateId": "dansband-till-mitt-eget-blue-hawaii",
+        "title": "Till mitt eget Blue Hawaii",
+        "artist": "Vikingarna",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Till_mitt_eget_Blue_Hawaii",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Till_mitt_eget_Blue_Hawaii",
+        "externalFact": "Rose-Marie Stråhle wrote the song about Hawaii. Vikingarna recorded it for Kramgoa låtar 18 in 1989; it won Hänt’s melody competition in October 1989 and spent 23 weeks on Svensktoppen in 1990, including its first nine weeks at number one.",
+        "spotifyUri": "spotify:track:18j5YyQgSMpF5DrgUrtFt7",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Till mitt eget Blue Hawaii — Vikingarna (2:40), album Kramgoa Låtar 18; album and chronology align with the documented first recording."
+      },
+      {
+        "candidateId": "dansband-kan-man-alska-nan-pa-avstand",
+        "title": "Kan man älska nå'n på avstånd?",
+        "artist": "Vikingarna",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Kan_man_%C3%A4lska_n%C3%A5%27n_p%C3%A5_avst%C3%A5nd%3F",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Kan_man_%C3%A4lska_n%C3%A5%27n_p%C3%A5_avst%C3%A5nd%3F",
+        "externalFact": "The song was first recorded for Ragnar Dahlberg’s TV programme På turné in July 1998 and appeared on Kramgoa låtar 1998. It entered Svensktoppen directly at number one in August and stayed there for 25 consecutive weeks.",
+        "spotifyUri": "spotify:track:78iq6Ok02LAIqB4Ca9mF8V",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Kan man älska nå’n på avstånd — Vikingarna (3:20), album Kramgoa låtar 1998; earliest album match."
+      },
+      {
+        "candidateId": "dansband-dra-dit-pepparn-vaxer",
+        "title": "Dra dit pepparn växer",
+        "artist": "Sten & Stanley",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Dra_dit_pepparn_v%C3%A4xer",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Dra_dit_pepparn_v%C3%A4xer",
+        "externalFact": "Ulf Nordquist’s 1985 lyric accuses a partner of being unfaithful with people in five named Swedish towns: Landskrona, Karlskrona, Växjö, Lund and Östersund. It spent ten weeks on Svensktoppen, peaking at second place.",
+        "spotifyUri": "spotify:track:5wGJ5BU30eARtaFccmzoCL",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Dra dit pepparn växer — Sten & Stanley, Musik, dans & party (2:54); first result."
+      },
+      {
+        "candidateId": "dansband-en-liten-angel",
+        "title": "En liten ängel",
+        "artist": "Thorleifs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/En_liten_%C3%A4ngel_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/En_liten_%C3%A4ngel_(s%C3%A5ng)",
+        "externalFact": "Jan-Erik Knudsen and Per Hermansson wrote the 1996 song about a father-daughter relationship; Thorleif Torstensson used his daughter Daniella to illustrate that relationship during a performance. The song spent 15 weeks on Svensktoppen and reached number one.",
+        "spotifyUri": "spotify:track:3fMGFM0n3u3qSatKbX4Dp4",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: En liten ängel — Thorleifs (3:42), album En liten ängel; first result."
+      },
+      {
+        "candidateId": "dansband-varldens-lyckligaste-par",
+        "title": "Världens lyckligaste par",
+        "artist": "Lasse Stefanz & Lotta Engberg",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/V%C3%A4rldens_lyckligaste_par",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/V%C3%A4rldens_lyckligaste_par",
+        "externalFact": "The song was written by Christer Ericsson and first released in 1986 by Lasse Stefanz, with Olle Jönsson and Lotta Engberg singing a duet. It spent 17 weeks on Svensktoppen in 1987; its intro later became the signature tune for P4 Jönköping’s Dansgolvet.",
+        "spotifyUri": "spotify:track:3EKx0B9NcM7LiPJDCOsUXP",
+        "spotifyLookup": "Spotify Web UI exact-title/both-artist result: Världens lyckligaste par — Lasse Stefanz, Lotta Engberg, Upp till dans 1 (3:21); earliest album match shown."
+      }
+    ],
+    "Svenska melodifestivalen": [
+      {
+        "candidateId": "mello-fangad-i-en-drom",
+        "title": "Fångad i en dröm",
+        "artist": "Björn Skifs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/F%C3%A5ngad_i_en_dr%C3%B6m",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/F%C3%A5ngad_i_en_dr%C3%B6m",
+        "externalFact": "Björn Skifs and Bengt Palmers wrote the song for the musical Spök, then chose it for Melodifestivalen 1981. It won the selection and became the first Swedish entry to receive a 12-point score at Eurovision.",
+        "spotifyUri": "spotify:track:5Vu25xkAIliFJTMpkXHPGh",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Fångad i en dröm — Björn Skifs (2:57), Skifs Hits!; exact track title and artist."
+      },
+      {
+        "candidateId": "mello-framling",
+        "title": "Främling",
+        "artist": "Carola",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Fr%C3%A4mling_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Fr%C3%A4mling_(s%C3%A5ng)",
+        "externalFact": "The 1983 entry received the maximum score from all eleven Swedish regional juries, for 88 points, before placing third at Eurovision in Munich.",
+        "spotifyUri": "spotify:track:17zFOtbuquEAAxSttpfWWl",
+        "spotifyLookup": "Spotify Web UI exact-title result: Främling — Carola (2:57), Främling 25 år; same Swedish studio song as the original single."
+      },
+      {
+        "candidateId": "mello-som-en-vind",
+        "title": "Som en vind",
+        "artist": "Edin-Ådahl",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Som_en_vind",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Som_en_vind",
+        "externalFact": "Mikael Wendt wrote the song that won Melodifestivalen 1990. It received 24 points and finished 16th at Eurovision; the same song reached number one on Svensktoppen.",
+        "spotifyUri": "spotify:track:0dqJUslB8qUmD0z1cUu8St",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Som en vind — Edin-Ådahl (3:02), Mellovinnare; exact studio song."
+      },
+      {
+        "candidateId": "mello-fangad-av-en-stormvind",
+        "title": "Fångad av en stormvind",
+        "artist": "Carola",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/F%C3%A5ngad_av_en_stormvind",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1991",
+        "externalFact": "During the 1991 Eurovision performance, a wind machine drew too much power and blew the fuses, briefly silencing the sound. Sweden ultimately tied France on points and 12-point votes, then won on the 10-point countback.",
+        "spotifyUri": "spotify:track:06xX9E1BTTwyOwyaBuszSK",
+        "spotifyLookup": "Spotify Web UI exact-title search showed Fångad av en stormvind — Swedish Version by Carola (3:00), Främling 25 år; Swedish-language studio recording."
+      },
+      {
+        "candidateId": "mello-i-morgon-ar-en-annan-dag",
+        "title": "I morgon är en annan dag",
+        "artist": "Christer Björkman",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/I_morgon_%C3%A4r_en_annan_dag",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/I_morgon_%C3%A4r_en_annan_dag",
+        "externalFact": "Niklas Strömstedt wrote the winning 1992 entry. It placed 22nd with nine points at Eurovision; when Strömstedt recorded it himself later that year, he retitled it Näst sist.",
+        "spotifyUri": "spotify:track:7DqyeESnaKCwDjgmA45UFZ",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: I morgon är en annan dag — Christer Björkman (3:10), matching the original contest performer."
+      },
+      {
+        "candidateId": "mello-karleken-ar",
+        "title": "Kärleken är",
+        "artist": "Jill Johnson",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/K%C3%A4rleken_%C3%A4r",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/K%C3%A4rleken_%C3%A4r",
+        "externalFact": "The song’s lyrics were inspired by the atmosphere after Princess Diana died in a car crash in France in 1997. It won the 1998 Swedish selection and placed tenth at Eurovision.",
+        "spotifyUri": "spotify:track:69o3qL8watZsJZJPS6cuuR",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Kärleken är — Jill Johnson (3:08), När hela världen ser på; Swedish-language studio recording."
+      },
+      {
+        "candidateId": "mello-tusen-och-en-natt",
+        "title": "Tusen och en natt",
+        "artist": "Charlotte Perrelli",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Tusen_och_en_natt_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Tusen_och_en_natt_(s%C3%A5ng)",
+        "externalFact": "The Swedish-language song won Melodifestivalen in 1999, but its English version represented Sweden at Eurovision and won with 163 points.",
+        "spotifyUri": "spotify:track:6JIwvW8ioos5KFp0Q0mS3Y",
+        "spotifyLookup": "Spotify Web UI exact-title result: Tusen och en natt — Charlotte Perrelli (3:02), Take Me To Your Heaven; Swedish version recording."
+      },
+      {
+        "candidateId": "mello-nar-vindarna-viskar-mitt-namn",
+        "title": "När vindarna viskar mitt namn",
+        "artist": "Roger Pontare",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/N%C3%A4r_vindarna_viskar_mitt_namn",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/N%C3%A4r_vindarna_viskar_mitt_namn",
+        "externalFact": "The song’s composers said they drew inspiration for the lyrics from a film about Geronimo. At Eurovision 2000, the English-language performance finished seventh with 88 points.",
+        "spotifyUri": "spotify:track:1nSyBcZr8IS9wZcFyvqqE7",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: När vindarna viskar mitt namn — Roger Pontare (3:04), original song, not singback."
+      },
+      {
+        "candidateId": "mello-evighet",
+        "title": "Evighet",
+        "artist": "Carola",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Evighet_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Evighet_(s%C3%A5ng)",
+        "externalFact": "Carola won Melodifestivalen 2006 with the Swedish song, then performed it in English as Invincible at Eurovision. It qualified through the semifinal and finished fifth with 170 points.",
+        "spotifyUri": "spotify:track:6XGIQNU8VmOBRIdL5OBYKp",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Evighet — Carola (3:01), Från nu till evighet; Swedish-language studio recording, not instrumental."
+      },
+      {
+        "candidateId": "mello-the-worrying-kind",
+        "title": "The Worrying Kind",
+        "artist": "The Ark",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/The_Worrying_Kind",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/The_Worrying_Kind",
+        "externalFact": "Ola Salo wrote the winning 2007 song. The Ark scored 248 points in the Melodifestivalen final; at Eurovision in Helsinki, it finished 18th with 51 points.",
+        "spotifyUri": "spotify:track:5zIxRPGxiOBNRDBu2Upk4i",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: The Worrying Kind — The Ark (2:55), Prayer For The Weekend; original album recording."
+      },
+      {
+        "candidateId": "mello-if-i-were-sorry",
+        "title": "If I Were Sorry",
+        "artist": "Frans",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/If_I_Were_Sorry",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/If_I_Were_Sorry",
+        "externalFact": "Frans won the 2016 final with 156 points, represented Sweden at Eurovision and placed fifth. The song also won a Grammis for Song of the Year in 2017.",
+        "spotifyUri": "spotify:track:6oDkCmfVcSd9NXAKk1b4Ll",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: If I Were Sorry — Frans (3:04), original studio version, not one of the listed remixes."
+      }
+    ],
+    "Kärringjumpa": [
+      {
+        "candidateId": "workout-physical",
+        "title": "Physical",
+        "artist": "Olivia Newton-John",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Physical_(Olivia_Newton-John_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Physical_(Olivia_Newton-John_song)",
+        "externalFact": "The 1981 promotional music video depicts Newton-John leading a gym workout: she tries to help several men lose weight through exercise. The single spent ten weeks at number one on the US Billboard Hot 100.",
+        "spotifyUri": "spotify:track:4ieIpNdaMOkZ6nn5ZaVIo8",
+        "spotifyLookup": "Spotify Web UI exact track result: Physical — Olivia Newton-John (3:41)."
+      },
+      {
+        "candidateId": "workout-maniac",
+        "title": "Maniac",
+        "artist": "Michael Sembello",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Maniac_(Michael_Sembello_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Maniac_(Michael_Sembello_song)",
+        "externalFact": "The 1983 song was rewritten for Flashdance to fit the story of an aspiring dancer; it accompanies a montage of the protagonist's home workout routine. It later reached number one on the Billboard Hot 100.",
+        "spotifyUri": "spotify:track:0QKfiqpEU4h9ycPSzIFwYe",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Maniac — Michael Sembello (4:04); standard recording selected, not re-recorded or alternate soundtrack listings."
+      },
+      {
+        "candidateId": "workout-flashdance-what-a-feeling",
+        "title": "Flashdance... What a Feeling",
+        "artist": "Irene Cara",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Flashdance..._What_a_Feeling",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Flashdance..._What_a_Feeling",
+        "externalFact": "Irene Cara and Keith Forsey wrote the lyrics after seeing the film's climactic audition scene; Cara said they used dance as a metaphor for achieving a goal. The recording is used for the audition performance and opening credits.",
+        "spotifyUri": "spotify:track:5HR1T1Vr7P6tYqzEh0OiaL",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Flashdance...What A Feeling — Irene Cara (4:06); chose the non-remix, non-rerecorded studio version."
+      },
+      {
+        "candidateId": "workout-eye-of-the-tiger",
+        "title": "Eye of the Tiger",
+        "artist": "Survivor",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Eye_of_the_Tiger",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Eye_of_the_Tiger",
+        "externalFact": "Written as the theme song for Rocky III, the band shaped its riff around the timing of punches in boxing scenes. Guitarist Frankie Sullivan later described the song's message as motivating people to get out of bed and go to the gym.",
+        "spotifyUri": "spotify:track:2HHtWyy5CgaQbC7XSoOb0e",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Eye of the Tiger — Survivor, 4:03."
+      },
+      {
+        "candidateId": "workout-gonna-fly-now",
+        "title": "Gonna Fly Now",
+        "artist": "Bill Conti",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Gonna_Fly_Now",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Gonna_Fly_Now",
+        "externalFact": "The Rocky theme became associated with the film's training sequence, in which its main character runs up the 72 steps to the Philadelphia Museum of Art. The Conti version reached number one on the Billboard Hot 100 in 1977.",
+        "spotifyUri": "spotify:track:5dulYd9AKIprMoF837OTDb",
+        "spotifyLookup": "Spotify Web UI result: Gonna Fly Now - From Rocky Soundtrack / Remastered 2006 — Bill Conti (2:48); selected soundtrack/remastered version."
+      },
+      {
+        "candidateId": "workout-burning-heart",
+        "title": "Burning Heart",
+        "artist": "Survivor",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Burning_Heart_(song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Burning_Heart_(song)",
+        "externalFact": "Sylvester Stallone personally commissioned the song for Rocky IV. Its lyrics frame the boxing match as an East-versus-West Cold War confrontation; the single peaked at number two on the Billboard Hot 100.",
+        "spotifyUri": "spotify:track:2avaSeKHI5l4sLruVfLdi2",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Burning Heart - From Rocky IV Soundtrack — Survivor (3:50)."
+      },
+      {
+        "candidateId": "workout-hearts-on-fire",
+        "title": "Heart's on Fire",
+        "artist": "John Cafferty",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Heart%27s_on_Fire_(John_Cafferty_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Heart%27s_on_Fire_(John_Cafferty_song)",
+        "externalFact": "The 1985 Rocky IV soundtrack song accompanies a training sequence. Billboard reviewer Nancy Ehrlich described it as high-adrenaline rock and roll over pounding percussion.",
+        "spotifyUri": "spotify:track:5vI0C3TDTxySR6Oq8NWjE0",
+        "spotifyLookup": "Spotify Web UI exact artist result: Hearts On Fire - From the film, Rocky IV — John Cafferty (4:12). Selected soundtrack performance."
+      },
+      {
+        "candidateId": "workout-youre-the-best",
+        "title": "You're the Best",
+        "artist": "Joe Esposito",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/You%27re_the_Best",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/You%27re_the_Best",
+        "externalFact": "Written originally for the Rocky III soundtrack and later rejected for Flashdance, this track was ultimately used over the All-Valley Karate Championships montage in The Karate Kid.",
+        "spotifyUri": "spotify:track:4zXa17K83Pp6N2yXdVc2sv",
+        "spotifyLookup": "Spotify Web UI exact-title result: You're The Best — Joe \"Bean\" Esposito (2:59), as on The Karate Kid soundtrack."
+      },
+      {
+        "candidateId": "workout-breakdance",
+        "title": "Breakdance",
+        "artist": "Irene Cara",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Breakdance_(song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Breakdance_(song)",
+        "externalFact": "Cara said the lyrics drew on her childhood in the South Bronx, where she watched young people develop hip-hop and breakdance moves in her neighborhood. The song peaked at number eight on the Billboard Hot 100.",
+        "spotifyUri": "spotify:track:5Y11OSMr5hqiEu8ZJoXU17",
+        "spotifyLookup": "Spotify Web UI exact-title result: Breakdance - Radio Edit — Irene Cara (3:27), original song recording."
+      },
+      {
+        "candidateId": "workout-fame",
+        "title": "Fame",
+        "artist": "Irene Cara",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Fame_(Irene_Cara_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Fame_(Irene_Cara_song)",
+        "externalFact": "Cara performed the song in the film Fame as Coco Hernandez, a student at a New York performing-arts high school. The recording later served as the theme song for the television series Fame.",
+        "spotifyUri": "spotify:track:0ryKcLwHBonJgSVvE0IblU",
+        "spotifyLookup": "Spotify Web UI exact title/artist result: Fame — Irene Cara, 4:02."
+      },
+      {
+        "candidateId": "workout-call-on-me",
+        "title": "Call on Me",
+        "artist": "Eric Prydz",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Call_on_Me_(Eric_Prydz_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Call_on_Me_(Eric_Prydz_song)",
+        "externalFact": "The 2004 video shows a man taking part in a women's aerobics class; its director said the concept began as a deliberately throwaway idea about sexualized aerobics. The single topped charts in Sweden and the UK.",
+        "spotifyUri": "spotify:track:1xNcBAoUw8Hz6LqK2jt4Ff",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Call on Me - Radio Mix — Eric Prydz (2:51)."
+      }
+    ],
+    "Svenskt 2010-tal": [
+      {
+        "candidateId": "sv10-wake-me-up",
+        "title": "Wake Me Up",
+        "artist": "Avicii",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Wake_Me_Up_(Avicii_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Wake_Me_Up_(Avicii_song)",
+        "externalFact": "The single was released in June 2013. It was the lead single from True, features vocals by Aloe Blacc, and became Avicii's largest international hit.",
+        "spotifyUri": "spotify:track:0nrRP2bk19rLc0orkWPQk2",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Wake Me Up — Avicii."
+      },
+      {
+        "candidateId": "sv10-jag-kommer",
+        "title": "Jag kommer",
+        "artist": "Veronica Maggio",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Jag_kommer",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Jag_kommer",
+        "externalFact": "Released as a single on 11 February 2011 from Satan i gatan. Maggio described the phrase as deliberately double-meaning: 'one is on the way'. It reached number one in Sweden.",
+        "spotifyUri": "spotify:track:5M2y8QdDepGYMsWyxhoxQU",
+        "spotifyLookup": "Spotify Web UI showed exact title and Veronica Maggio; selected exact-title result."
+      },
+      {
+        "candidateId": "sv10-some-die-young",
+        "title": "Some Die Young",
+        "artist": "Laleh",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Some_Die_Young",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Some_Die_Young",
+        "externalFact": "Released in January 2012 from Sjung; Laleh sang it for the victims of the 2011 terrorist attacks in Norway. It reached number one on Norway's singles chart.",
+        "spotifyUri": "spotify:track:2bfRfAO1RNWcpNtWJv042o",
+        "spotifyLookup": "Spotify Web UI showed exact title and Laleh; selected exact-title studio recording result."
+      },
+      {
+        "candidateId": "sv10-habits-stay-high",
+        "title": "Habits (Stay High)",
+        "artist": "Tove Lo",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Habits_(Stay_High)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Habits_(Stay_High)",
+        "externalFact": "The song began as an independently released single in March 2013. Tove Lo later described writing its chorus in a New York studio during Hurricane Sandy; the process took around three years and involved several chorus versions.",
+        "spotifyUri": "spotify:track:18AJRdgUoO9EYn11N7xzaT",
+        "spotifyLookup": "Spotify Web UI showed exact title and Tove Lo; selected exact-title recording result."
+      },
+      {
+        "candidateId": "sv10-euphoria",
+        "title": "Euphoria",
+        "artist": "Loreen",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Euphoria_(Loreen_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Euphoria_(Loreen_song)",
+        "externalFact": "The Swedish entry won Eurovision 2012 with 372 points and received eighteen sets of maximum (12) points, then a record for the contest.",
+        "spotifyUri": "spotify:track:2knr7ikPt4l7bk92qS4ZXW",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Euphoria — Loreen."
+      },
+      {
+        "candidateId": "sv10-heroes",
+        "title": "Heroes",
+        "artist": "Måns Zelmerlöw",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Heroes_(M%C3%A5ns_Zelmerl%C3%B6w_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Heroes_(M%C3%A5ns_Zelmerl%C3%B6w_song)",
+        "externalFact": "The song won Melodifestivalen 2015 with 288 points, a record under the then-current voting system, and later won Eurovision with 365 points.",
+        "spotifyUri": "spotify:track:4ciaNqHWA2IzHphZaVRzHI",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Heroes — Måns Zelmerlöw."
+      },
+      {
+        "candidateId": "sv10-lush-life",
+        "title": "Lush Life",
+        "artist": "Zara Larsson",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Lush_Life_(Zara_Larsson_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Lush_Life_(Zara_Larsson_song)",
+        "externalFact": "The Swedish single was released in June 2015; it was written at a Stockholm songwriting camp. It received the Gaffa Award for Best Swedish Song and was nominated for a 2016 Grammis Song of the Year.",
+        "spotifyUri": "spotify:track:1rIKgCH4H52lrvDcz50hS8",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Lush Life — Zara Larsson."
+      },
+      {
+        "candidateId": "sv10-fran-och-med-du",
+        "title": "Från och med du",
+        "artist": "Oskar Linnros",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Fr%C3%A5n_och_med_du",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Fr%C3%A5n_och_med_du",
+        "externalFact": "The second single from the 2010 debut album Vilja bli reached number one on the Swedish singles chart. It was co-written by Oskar Linnros and Christian Olsson.",
+        "spotifyUri": "spotify:track:6sjGsKuInpaK3uoaWGe22W",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Från och med Du — Oskar Linnros."
+      },
+      {
+        "candidateId": "sv10-hela-huset",
+        "title": "Hela huset",
+        "artist": "Veronica Maggio & Håkan Hellström",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Hela_huset",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Hela_huset",
+        "externalFact": "Released as a limited 7-inch vinyl single in January 2014, it features a duet between both performers and reached number eight in Sweden. It was certified triple platinum and won a Rockbjörnen as Song of the Year.",
+        "spotifyUri": "spotify:track:71CFZjdSm2WSh5S6TPd69A",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Hela huset — Veronica Maggio, Håkan Hellström."
+      },
+      {
+        "candidateId": "sv10-sergels-torg",
+        "title": "Sergels torg",
+        "artist": "Veronica Maggio",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Sergels_torg_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Sergels_torg_(s%C3%A5ng)",
+        "externalFact": "The first single from Handen i fickan fast jag bryr mig was released in August 2013 and reached number six on Sweden's singles chart and Svensktoppen; it was certified platinum.",
+        "spotifyUri": "spotify:track:48ubkDBO9GAFRkn3hXFHVt",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Sergels torg — Veronica Maggio."
+      },
+      {
+        "candidateId": "sv10-dancing-on-my-own",
+        "title": "Dancing on My Own",
+        "artist": "Robyn",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Dancing_on_My_Own",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Dancing_on_My_Own",
+        "externalFact": "The single was released on 20 April 2010 as the lead single from Body Talk Pt. 1. The article describes it as Robyn's first Swedish number one and notes it won Best Song at Grammisgalan.",
+        "spotifyUri": "spotify:track:2UT3iEU7uQAXNUxCKfiZAj",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Dancing on My Own — Robyn; selected the album version, not the radio edit or cover."
+      }
+    ],
+    "Svenskt 2020-tal": [
+      {
+        "candidateId": "sv20-svag",
+        "title": "Svag",
+        "artist": "Victor Leksell",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Svag",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Svag",
+        "externalFact": "Released 17 January 2020 after a performance at Musikhjälpen in December 2019; topped the Swedish chart for 14 non-consecutive weeks and became the most-streamed Swedish-language song on Spotify in October 2020.",
+        "spotifyUri": "spotify:track:4SS4YfDAEQG0fZAe1xfgn3",
+        "spotifyLookup": "Spotify Web UI exact-title results showed Svag — Victor Leksell; selected original single result, not later compilation edit."
+      },
+      {
+        "candidateId": "sv20-hold-me-closer",
+        "title": "Hold Me Closer",
+        "artist": "Cornelia Jakobs",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Hold_Me_Closer_(Cornelia_Jakobs_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Hold_Me_Closer_(Cornelia_Jakobs_song)",
+        "externalFact": "Won Melodifestivalen 2022 with 146 points; at Eurovision it finished fourth with 438 points, then the most points ever received by a Swedish entry in the final.",
+        "spotifyUri": "spotify:track:697bFWgzBRm6bmnYWd8GyD",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Hold Me Closer — Cornelia Jakobs, separate from the Eurovision-version edit."
+      },
+      {
+        "candidateId": "sv20-tattoo",
+        "title": "Tattoo",
+        "artist": "Loreen",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Tattoo_(Loreen_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Tattoo_(Loreen_song)",
+        "externalFact": "Won Eurovision 2023 with 583 points; the victory made Loreen the first woman to win the contest twice.",
+        "spotifyUri": "spotify:track:1DmW5Ep6ywYwxc2HMT5BG6",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Tattoo — Loreen."
+      },
+      {
+        "candidateId": "sv20-voices",
+        "title": "Voices",
+        "artist": "Tusse",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Voices_(Tusse_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Voices_(Tusse_song)",
+        "externalFact": "Won Melodifestivalen 2021 with 175 points, 57 ahead of the runner-up; it later represented Sweden at Eurovision and finished 14th.",
+        "spotifyUri": "spotify:track:5zxZ7M4RgWZUHlMEwac8vt",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Voices — Tusse; excluded separate French version."
+      },
+      {
+        "candidateId": "sv20-unforgettable",
+        "title": "Unforgettable",
+        "artist": "Marcus & Martinus",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Unforgettable_(Marcus_%26_Martinus_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Unforgettable_(Marcus_%26_Martinus_song)",
+        "externalFact": "Won Melodifestivalen 2024 and represented Sweden at Eurovision, where the duo placed ninth with 174 points; the single reached number one on Sweden's chart.",
+        "spotifyUri": "spotify:track:5L8C1PZGCpZf8STcN79H5j",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Unforgettable — Marcus & Martinus."
+      },
+      {
+        "candidateId": "sv20-bara-bada-bastu",
+        "title": "Bara bada bastu",
+        "artist": "KAJ",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Bara_bada_bastu",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Bara_bada_bastu",
+        "externalFact": "The song celebrates Finnish sauna culture and uses the Vörå dialect, an Ostrobothnian variety of Finland Swedish, with some Finnish words; it represented Sweden at Eurovision 2025.",
+        "spotifyUri": "spotify:track:2gThkoApt6B7ajBWZRLAVv",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Bara Bada Bastu — KAJ; selected original title recording."
+      },
+      {
+        "candidateId": "sv20-en-sang-av-rosor",
+        "title": "En säng av rosor",
+        "artist": "Darin",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/En_s%C3%A4ng_av_rosor",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/En_s%C3%A4ng_av_rosor",
+        "externalFact": "Written by Darin and Peter Kvint, released on 7 February 2020, and entered Svensktoppen on 23 February 2020.",
+        "spotifyUri": "spotify:track:07lrQgjirEbzcbIDghngJa",
+        "spotifyLookup": "Spotify Web UI exact-title result showed En säng av rosor — Darin."
+      },
+      {
+        "candidateId": "sv20-cant-tame-her",
+        "title": "Can't Tame Her",
+        "artist": "Zara Larsson",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Can%27t_Tame_Her",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Can%27t_Tame_Her",
+        "externalFact": "Released in January 2023 as the lead single from Venus; the music video was shot in Prague. The song peaked at number five in Sweden.",
+        "spotifyUri": "spotify:track:1G1kKHczSz6Xqv5dCmtkL4",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Can't Tame Her — Zara Larsson; selected standard song, not alternate cut or remix."
+      },
+      {
+        "candidateId": "sv20-gamora",
+        "title": "Gamora",
+        "artist": "Hov1 feat. Einár",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Barn_av_v%C3%A5r_tid",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Barn_av_v%C3%A5r_tid",
+        "externalFact": "The second single from Hov1's 2021 album Barn av vår tid features rapper Einár; its title comes from the comic-book character of the same name.",
+        "spotifyUri": "spotify:track:2Gd0oV24QsH0zb9nKFx7s5",
+        "spotifyLookup": "Spotify Web UI exact-title match displayed Gamora with both Hov1 and Einár credited."
+      },
+      {
+        "candidateId": "sv20-ge-upp-igen",
+        "title": "Ge upp igen",
+        "artist": "Miriam Bryant & Yasin",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Miriam_Bryant",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Miriam_Bryant",
+        "externalFact": "The Miriam Bryant and Yasin collaboration was released in 2020 and reached number one on Sweden's singles chart.",
+        "spotifyUri": "spotify:track:5IONrCRMaQomlgoKpIoI8O",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Ge upp igen — Miriam Bryant, Yasin."
+      },
+      {
+        "candidateId": "sv20-mitten-av-september",
+        "title": "Mitten av september",
+        "artist": "Hov1",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Hov1",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Hov1",
+        "externalFact": "Released as a single in 2020 from Montague; it reached number one on the Swedish singles chart and was certified triple platinum.",
+        "spotifyUri": "spotify:track:7jjLKYImKi4sXsvPKwLoRq",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Mitten av september — Hov1."
+      }
+    ],
+    "Allsångslåtar": [
+      {
+        "candidateId": "allsang-stockholm-i-mitt-hjarta",
+        "title": "Stockholm i mitt hjärta",
+        "artist": "Lasse Berghagen",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Stockholm_i_mitt_hj%C3%A4rta",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Stockholm_i_mitt_hj%C3%A4rta",
+        "externalFact": "Written at the request of Ulf Adelsohn, who wanted a new Stockholm song before becoming county governor in 1992; it later became Allsång på Skansen's signature tune.",
+        "spotifyUri": "spotify:track:7GW8gHSaruetBuMbRSdma9",
+        "spotifyLookup": "Spotify Web UI exact-title results showed Lasse Berghagen; selected the top exact-title studio recording."
+      },
+      {
+        "candidateId": "allsang-sjosala-vals",
+        "title": "Sjösala vals",
+        "artist": "Evert Taube",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Sj%C3%B6sala_vals",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Sj%C3%B6sala_vals",
+        "externalFact": "Described as one of Evert Taube's most sung and loved songs; first published separately in 1941, and the first recording was made by Sven-Olof Sandberg in October 1941.",
+        "spotifyUri": "spotify:track:5rTZToEwovN6JEBcPps7Ph",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Evert Taube; selected the top studio recording result."
+      },
+      {
+        "candidateId": "allsang-teddybjornen-fredriksson",
+        "title": "Teddybjörnen Fredriksson",
+        "artist": "Lasse Berghagen",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Teddybj%C3%B6rnen_Fredriksson",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Teddybj%C3%B6rnen_Fredriksson",
+        "externalFact": "Written and introduced in 1969; Ann-Louise Hanson recorded the first version, before Lasse Berghagen's own recording later that year. It is commonly sung in Swedish preschool and primary school settings.",
+        "spotifyUri": "spotify:track:4HecwIfui1kQYNC2q2d1Mu",
+        "spotifyLookup": "Spotify Web UI showed exact title and Lasse Berghagen; selected first exact-title studio track."
+      },
+      {
+        "candidateId": "allsang-idas-sommarvisa",
+        "title": "Idas sommarvisa",
+        "artist": "Mimmi Kapell",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Idas_sommarvisa",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Idas_sommarvisa",
+        "externalFact": "Astrid Lindgren wrote the lyrics and Georg Riedel the melody for the 1973 film Emil och griseknoen; Lena Wisborg sang it as Ida. It is a well-loved non-religious alternative at Swedish school-end ceremonies.",
+        "spotifyUri": "spotify:track:5aOh8lUg7VVP1zzhPyUZkC",
+        "spotifyLookup": "Spotify Web UI showed the exact title and Mimmi Kapell; selected an exact-title recording. External trivia concerns the song's origins and established school-singalong role, not the cover performer."
+      },
+      {
+        "candidateId": "allsang-en-kvall-i-juni",
+        "title": "En kväll i juni",
+        "artist": "Lasse Berghagen",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/En_kv%C3%A4ll_i_juni",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/En_kv%C3%A4ll_i_juni",
+        "externalFact": "Lasse Berghagen wrote the song after a midsummer evening in Svärdsjö in the late 1960s; its story is about a girl's dancing leading her grandfather to recall his youth.",
+        "spotifyUri": "spotify:track:6xYeTISkTw4S9K9hJgr1KJ",
+        "spotifyLookup": "Spotify Web UI exact-title result showed En kväll i juni — Lasse Berghagen."
+      },
+      {
+        "candidateId": "allsang-dansen-pa-sunnano",
+        "title": "Dansen på Sunnanö",
+        "artist": "Evert Taube",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Dansen_p%C3%A5_Sunnan%C3%B6",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Dansen_p%C3%A5_Sunnan%C3%B6",
+        "externalFact": "The song is identified as commonly sung as allsång. It was first published in Dagens Nyheter on 5 April 1953 and depicts a dance at a boarding-house ball.",
+        "spotifyUri": "spotify:track:3orez8anlB9nkWyrFM18Km",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Dansen på Sunnanö — Evert Taube."
+      },
+      {
+        "candidateId": "allsang-visa-vid-midsommartid",
+        "title": "Visa vid midsommartid",
+        "artist": "Margareta Kjellberg",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Visa_vid_midsommartid",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Visa_vid_midsommartid",
+        "externalFact": "A well-known song in the Swedish visa tradition; written by Rune Lindström to Håkan Norlén's melody, published in 1946, and first recorded by Margareta Kjellberg that year.",
+        "spotifyUri": "spotify:track:6FUIxtTbFaenb4gU1RnCiX",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Visa vid midsommartid — Margareta Kjellberg."
+      },
+      {
+        "candidateId": "allsang-fattig-bonddrang",
+        "title": "Fattig bonddräng",
+        "artist": "Tommy Körberg",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Fattig_bonddr%C3%A4ng",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Fattig_bonddr%C3%A4ng",
+        "externalFact": "Astrid Lindgren wrote the lyrics and Georg Riedel the music for the 1971 film Emil i Lönneberga, where it is sung by Alfred, played by Björn Gustafson.",
+        "spotifyUri": "spotify:track:7oDhs8wtgIlbncVNDDaYs6",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Fattig bonddräng — Tommy Körberg; this is a later cover recording of the externally sourced song."
+      },
+      {
+        "candidateId": "allsang-du-kare-lille-snickerbo",
+        "title": "Du käre lille snickerbo",
+        "artist": "Jakob Hellman",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Du_k%C3%A4re_lille_snickerbo",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Du_k%C3%A4re_lille_snickerbo",
+        "externalFact": "Astrid Lindgren and Georg Riedel created the children's song for the 1972 film Nya hyss av Emil i Lönneberga; Emil sings it while his father chases him.",
+        "spotifyUri": "spotify:track:4xYJIzhY8nD7Rm8QT8D3au",
+        "spotifyLookup": "Spotify Web UI exact-title result showed a cover by Jakob Hellman; question facts apply to the externally verified composition, not the cover's original film context."
+      },
+      {
+        "candidateId": "allsang-den-blomstertid-nu-kommer",
+        "title": "Den blomstertid nu kommer",
+        "artist": "Stockholms Kammarkör",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Den_blomstertid_nu_kommer",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Den_blomstertid_nu_kommer",
+        "externalFact": "A familiar Swedish summer hymn often sung at school-end ceremonies; the text first appeared as Sommar-Wisa in July 1694. Its traditional folk melody was already known in 1693.",
+        "spotifyUri": "spotify:track:22IQncqNtRqgbp8rh2Bv7m",
+        "spotifyLookup": "Spotify Web UI exact-title result showed a Stockholms Kammarkör recording; trivia source confirms the hymn's school-ceremony singalong tradition."
+      }
+    ],
+    "Sportlåtar": [
+      {
+        "candidateId": "sport-nar-vi-graver-guld",
+        "title": "När vi gräver guld i USA",
+        "artist": "Glenmark Eriksson Strömstedt",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/N%C3%A4r_vi_gr%C3%A4ver_guld_i_USA",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/N%C3%A4r_vi_gr%C3%A4ver_guld_i_USA",
+        "externalFact": "The 1994 football song served as the men's national team's anthem at the World Cup in the United States, where Sweden placed third; the song won Grammis Song of the Year.",
+        "spotifyUri": "spotify:track:3iAJRvvn8pywXZtvBNNP71",
+        "spotifyLookup": "Spotify Web UI exact-title result showed GES, Anders Glenmark, Orup and Niklas Strömstedt; selected top studio track."
+      },
+      {
+        "candidateId": "sport-den-glider-in",
+        "title": "Den glider in",
+        "artist": "Tre Kronor & Nick Borgen",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Den_glider_in",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Den_glider_in",
+        "externalFact": "The song was Sweden's men's ice hockey team's anthem during the 1995 World Championship hosted by Sweden; its title echoes Lennart Hyland's famous 1962 radio call.",
+        "spotifyUri": "spotify:track:1vbaVUGd4mAwJRYZZC5IPS",
+        "spotifyLookup": "Spotify Web UI exact-title match displayed Tre Kronor and Nick Borgen."
+      },
+      {
+        "candidateId": "sport-mera-mal",
+        "title": "Mera mål",
+        "artist": "Markoolio",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Mera_m%C3%A5l",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Mera_m%C3%A5l",
+        "externalFact": "The song was an unofficial rallying song for Sweden's men's team at Euro 2000 in Belgium and the Netherlands; it topped the Swedish singles chart.",
+        "spotifyUri": "spotify:track:08oSaHoJ7jrFv1kd74ZRT2",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Mera mål — Markoolio; selected top studio recording."
+      },
+      {
+        "candidateId": "sport-in-med-bollen",
+        "title": "In med bollen",
+        "artist": "Markoolio",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/In_med_bollen",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/In_med_bollen",
+        "externalFact": "The official Swedish rallying song for Euro 2004 in Portugal; football coach Tommy Söderberg appeared on the recording and Shirley Clamp sang backing vocals.",
+        "spotifyUri": "spotify:track:6hyZFHw6G9GIhKLiN3Xj6j",
+        "spotifyLookup": "Spotify Web UI exact-title result and artist match recorded during earlier 2000s category lookup; candidate independently fact-checked first."
+      },
+      {
+        "candidateId": "sport-vi-ar-pa-gang",
+        "title": "Vi är på gång - VM 2006",
+        "artist": "Tomas Ledin",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Vi_%C3%A4r_p%C3%A5_g%C3%A5ng",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Vi_%C3%A4r_p%C3%A5_g%C3%A5ng",
+        "externalFact": "The 2006 version was chosen as the men's football team's rallying song for the World Cup in Germany; it reached number five on Sweden's singles chart.",
+        "spotifyUri": "spotify:track:33NrmbPxtetCwK72aX22SX",
+        "spotifyLookup": "Spotify Web UI exact title and Tomas Ledin credit; selected standard 2006 version, not arena version."
+      },
+      {
+        "candidateId": "sport-fotbollsfest",
+        "title": "Fotbollsfest",
+        "artist": "Frans Jeppsson-Wall & Elias",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Fotbollsfest",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Fotbollsfest",
+        "externalFact": "Recorded to support Sweden before the men's Euro 2008 in Switzerland and Austria; the single reached number one in Sweden.",
+        "spotifyUri": "spotify:track:6e71KefJQBYhdYwDG012EU",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Frans feat Elias."
+      },
+      {
+        "candidateId": "sport-vi-ska-till-vm",
+        "title": "Vi ska till VM",
+        "artist": "Magnus Uggla",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Vi_ska_till_VM",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Vi_ska_till_VM",
+        "externalFact": "The song was the rallying anthem for Sweden's men's team at the 2002 World Cup in Japan and South Korea; the single topped Sweden's chart.",
+        "spotifyUri": "spotify:track:0SXD2SYalWpZ1xlqmv4IDV",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Vi ska till VM — Magnus Uggla."
+      },
+      {
+        "candidateId": "sport-gula-bla",
+        "title": "Gula & blå (tjejernas år i år)",
+        "artist": "Popbandet & Svenska damlandslaget",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Gula_%26_bl%C3%A5_(tjejernas_%C3%A5r_i_%C3%A5r)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Gula_%26_bl%C3%A5_(tjejernas_%C3%A5r_i_%C3%A5r)",
+        "externalFact": "The 2003 rally song for Sweden's women's team at the World Cup was sung by the footballers themselves; Sweden finished second.",
+        "spotifyUri": null,
+        "spotifyLookup": "Spotify Web UI search for the exact official team release did not yield an exact recording result; exclude from question data until resolved."
+      },
+      {
+        "candidateId": "sport-just-idag-ar-jag-stark",
+        "title": "Just idag är jag stark",
+        "artist": "Kenta Gustafsson",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Just_idag_%C3%A4r_jag_stark",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Just_idag_%C3%A4r_jag_stark",
+        "externalFact": "Released in 1979; it later became Hammarby IF's entrance song, sung when the players walk onto the pitch before home matches.",
+        "spotifyUri": "spotify:track:3ZU4snGrEqdpWWBYTp6Sp2",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Kenta; selected top studio result."
+      },
+      {
+        "candidateId": "sport-heja-blavitt",
+        "title": "Heja Blåvitt",
+        "artist": "Schytts",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Heja_Bl%C3%A5vitt",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Heja_Bl%C3%A5vitt",
+        "externalFact": "Recorded in 1976 for the album Änglalåtar; it was IFK Göteborg's entrance song for home games until 2009 and its chorus still plays after home goals.",
+        "spotifyUri": "spotify:track:6x6Hru3l6QRslmAXgiZoXK",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Heja Blåvitt — Schytts."
+      },
+      {
+        "candidateId": "sport-nu-tar-vi-dom",
+        "title": "Nu tar vi dom",
+        "artist": "Håkan Södergren & Sveriges herrlandslag i ishockey",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Nu_tar_vi_dom",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Nu_tar_vi_dom",
+        "externalFact": "The Swedish team anthem for the 1989 men's Ice Hockey World Championship was sung by the players themselves, with Håkan Södergren as lead singer; it was written by Lasse Holm.",
+        "spotifyUri": "spotify:track:4mkdS0Ff5EFJPn692PNuAt",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Håkan Södergren and Ishockeylandslaget; Spotify title punctuation includes an exclamation mark."
+      },
+      {
+        "candidateId": "sport-pa-den-skold-du-klar",
+        "title": "På den sköld du klär",
+        "artist": "Färjestad",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/P%C3%A5_den_sk%C3%B6ld_du_kl%C3%A4r",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/P%C3%A5_den_sk%C3%B6ld_du_kl%C3%A4r",
+        "externalFact": "Written and performed by Micael Hellberg; Färjestad BK has used it when players enter the ice since 2006. It is a tribute to former club chairman Kjell Glennert.",
+        "spotifyUri": "spotify:track:3DXEzU4VBQEkIntBQ0006a",
+        "spotifyLookup": "Spotify Web UI exact-title track displayed title and credited performer Färjestad."
+      }
+    ],
+    "Hästlåtar": [
+      {
+        "candidateId": "horse-min-ponny",
+        "title": "Min ponny",
+        "artist": "Gullan Bornemark",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Min_ponny",
+        "factSourceUrl": "https://www.rabensjogren.se/forfattare-illustratorer/gullan-bornemark",
+        "externalFact": "A Swedish children's song with both lyrics and music by Gullan Bornemark. The publisher names it among her well-known animal songs and notes that her children's songs became well-loved repertoire in daycare and schools.",
+        "spotifyUri": "spotify:track:17C6B4nr5REW4tWOr23ejy",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Min Ponny — Gullan Bornemark; selected the top title/artist match."
+      },
+      {
+        "candidateId": "horse-min-hast-har-blivit-sjuk",
+        "title": "Min häst har blivit sjuk",
+        "artist": "Ola Magnell",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Nya_perspektiv",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Nya_perspektiv",
+        "externalFact": "A track on Ola Magnell's second studio album, released in October 1975; the album reached number one on the Swedish chart for two weeks. Its absurd lyrics put a sick horse among a surreal sequence of problems, establishing a genuine animal theme beyond the title.",
+        "spotifyUri": "spotify:track:1rt5RloXDbirnv1lUxXpi0",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Min häst har blivit sjuk — Ola Magnell; selected top song result."
+      },
+      {
+        "candidateId": "horse-en-hast-utan-namn",
+        "title": "En häst utan namn",
+        "artist": "Family Four",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Picknick_(musikalbum)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/A_Horse_with_No_Name",
+        "externalFact": "A Swedish-language cover of America's A Horse with No Name, translated by Beppe Wolgers and included on Family Four's 1972 album Picknick. Dewey Bunnell said the source song was inspired by childhood travels through Arizona and New Mexico deserts; its horse offers a metaphor for escaping life's confusion.",
+        "spotifyUri": "spotify:track:2h66ji2THW6PVAMkCIraX9",
+        "spotifyLookup": "Spotify Web UI exact-title search for translated title plus Family Four showed exact version; selected top song result."
+      },
+      {
+        "candidateId": "horse-wildfire",
+        "title": "Wildfire",
+        "artist": "Michael Murphey",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Wildfire_(Michael_Martin_Murphey_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Wildfire_(Michael_Martin_Murphey_song)",
+        "externalFact": "Michael Murphey and Larry Cansler wrote the song in 1968; Murphey said he dreamed it in its entirety while a UCLA student working on a concept album. The 1975 single became his highest-charting U.S. pop hit, reaching No. 3 on the Billboard Hot 100. Its story concerns a young Nebraska woman who dies searching for her escaped pony in a blizzard.",
+        "spotifyUri": "spotify:track:737c89v3Zdit8EUyNJ7KeS",
+        "spotifyLookup": "Spotify Web UI exact-title search returned Wildfire by Michael Martin Murphey; selected the original recording rather than a later duet."
+      },
+      {
+        "candidateId": "horse-tennessee-stud",
+        "title": "Tennessee Stud",
+        "artist": "Jimmy Driftwood",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Tennessee_Stud",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Tennessee_Stud",
+        "externalFact": "Jimmy Driftwood wrote, first recorded and released the song in 1959. Eddy Arnold's later cover became a country Top 5 hit and received Grammy nominations in both country and folk. The narrative follows a man and his stallion through adventures over more than twenty years, ending after the 1844 flood.",
+        "spotifyUri": "spotify:track:4zN1BHI2AxHsQdvCjzOhAn",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result showed Tennessee Stud — Jimmy Driftwood; selected original recording."
+      },
+      {
+        "candidateId": "horse-chestnut-mare",
+        "title": "Chestnut Mare",
+        "artist": "The Byrds",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Chestnut_Mare",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Chestnut_Mare",
+        "externalFact": "Roger McGuinn and Jacques Levy wrote the song for their never-staged country-rock musical Gene Tryp, a loose reworking of Peer Gynt. It was meant for a scene where the hero attempts to catch and tame a wild horse; instead, it appeared on the Byrds' 1970 album (Untitled) and as a single, reaching No. 19 in the UK.",
+        "spotifyUri": "spotify:track:14tdsr2ZBQwPqW7UwfowyB",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Chestnut Mare — The Byrds; selected original album version."
+      },
+      {
+        "candidateId": "horse-heavy-horses",
+        "title": "Heavy Horses",
+        "artist": "Jethro Tull",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Heavy_Horses_(song)",
+        "factSourceUrl": "https://www.loudersound.com/features/ian-anderson-s-favourite-jethro-tull-songs",
+        "externalFact": "Ian Anderson described the 1978 title track as social observation about a changing world, with working horses displaced by machines; he called its music pastoral British folk rock, coming late in the punk era just before synth-pop.",
+        "spotifyUri": "spotify:track:3Ki1XRwvSJ9UREfeFldVdB",
+        "spotifyLookup": "Spotify Web UI exact-title search returned the 2003 remaster of the original Jethro Tull album recording, not a live track."
+      },
+      {
+        "candidateId": "horse-run-for-the-roses",
+        "title": "Run for the Roses",
+        "artist": "Dan Fogelberg",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Run_for_the_Roses_(song)",
+        "factSourceUrl": "https://www.uoflnews.com/post/uofltoday/uofls-red-barn-marks-50-years-as-student-hub/",
+        "externalFact": "ABC commissioned the song for its 1980 Kentucky Derby broadcast. It premiered the night before on a Derby preview special, from the University of Louisville's Red Barn, and became a recurring Derby song.",
+        "spotifyUri": "spotify:track:7lFy3n6Ljb9rFKGEuyHHlO",
+        "spotifyLookup": "Spotify Web UI exact-title result showed Run for the Roses — Dan Fogelberg."
+      },
+      {
+        "candidateId": "horse-strawberry-roan",
+        "title": "The Strawberry Roan",
+        "artist": "Paul Hamblin",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/The_Strawberry_Roan_(song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/The_Strawberry_Roan_(song)",
+        "externalFact": "Curley Fletcher wrote this cowboy song and first published it as a poem called The Outlaw Broncho in 1915. It tells of a boastful horse breaker who meets his match in a strawberry-roan horse; it became well known by the early 1930s, and Paul Hamblin recorded it in 1930.",
+        "spotifyUri": "spotify:track:2RmDkn23XnbpHs24T1Tf05",
+        "spotifyLookup": "Spotify Web UI exact-title search returned The Strawberry Roan — Paul Hamblin."
+      },
+      {
+        "candidateId": "horse-pretty-little-horses",
+        "title": "All the Pretty Little Horses",
+        "artist": "Pete Seeger",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/All_the_Pretty_Little_Horses",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/All_the_Pretty_Little_Horses",
+        "externalFact": "A traditional American lullaby commonly associated with African-American origins. A published 1903 version appears in Maud McKnight Lindsay's kindergarten story A White Dove, where a girl sings it to her baby brother; Dorothy Scarborough later documented variants in 1925. The Ballad Index identifies Pete Seeger among its recording artists.",
+        "spotifyUri": "spotify:track:1r6bo6OU21b7fXV58PpPu1",
+        "spotifyLookup": "Spotify Web UI exact-title search returned All the Pretty Little Horses — Pete Seeger."
+      },
+      {
+        "candidateId": "horse-camptown-races",
+        "title": "Camptown Races",
+        "artist": "Dave Brubeck",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Camptown_Races",
+        "factSourceUrl": "https://songofamerica.net/song/camptown-races/",
+        "externalFact": "Stephen Foster published this song about a horse race in February 1850 in Plantation Melodies. Song of America notes it quickly became a hit and its tune was later adapted into a political campaign song.",
+        "spotifyUri": "spotify:track:43zWhMhLFqE02gAtiDN3ua",
+        "spotifyLookup": "Spotify Web UI query for Camptown Races plus Dave Brubeck returned exact title and artist; selected a jazz instrumental arrangement of the documented composition."
+      }
+    ],
+    "Svenskt 2000-tal": [
+      {
+        "candidateId": "sv00-kom-igen-lena",
+        "title": "Kom igen Lena!",
+        "artist": "Håkan Hellström",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Kom_igen_Lena!",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Kom_igen_Lena!",
+        "externalFact": "The single was first issued on 7 October 2002. That release was withdrawn because its B-side was judged too similar to Andrew Lloyd Webber's Pie Jesu; a replacement edition appeared in November. The single reached number two in Sweden and won a 2002 Rockbjörnen for Swedish Song of the Year.",
+        "spotifyUri": "spotify:track:4UDaVq5tm2mQ6tNgWydhUX",
+        "spotifyLookup": "Spotify Web UI showed exact title and Håkan Hellström."
+      },
+      {
+        "candidateId": "sv00-dom-andra",
+        "title": "Dom andra",
+        "artist": "Kent",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Dom_andra",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Dom_andra",
+        "externalFact": "The single was released 18 March 2002 and topped the Swedish singles chart. It was named Song of the Year at both the Grammis and P3 Guld awards in 2003.",
+        "spotifyUri": "spotify:track:1yU51sZHtxvZHlni32lgxM",
+        "spotifyLookup": "Spotify Web UI showed exact title and Kent; selected studio recording."
+      },
+      {
+        "candidateId": "sv00-it-takes-a-fool",
+        "title": "It Takes a Fool to Remain Sane",
+        "artist": "The Ark",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/The_Ark",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/The_Ark",
+        "externalFact": "A 2000 single from the debut album We Are the Ark; it became one of the band's Trackslistan number-one singles.",
+        "spotifyUri": "spotify:track:5S8EZuiSNFR2N5eG58oISQ",
+        "spotifyLookup": "Spotify Web UI showed exact title and The Ark."
+      },
+      {
+        "candidateId": "sv00-hate-to-say-i-told-you-so",
+        "title": "Hate to Say I Told You So",
+        "artist": "The Hives",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Hate_to_Say_I_Told_You_So",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Hate_to_Say_I_Told_You_So",
+        "externalFact": "The Swedish single was released on 20 November 2000 from Veni Vidi Vicious; it was the group's first single from that album and later reached number six on Billboard's Alternative Airplay chart.",
+        "spotifyUri": "spotify:track:20j7B6mL9gnNvG3ic6Vwh5",
+        "spotifyLookup": "Spotify Web UI showed exact title and The Hives; selected original studio recording."
+      },
+      {
+        "candidateId": "sv00-det-gor-ont",
+        "title": "Det gör ont",
+        "artist": "Lena Philipsson",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Det_g%C3%B6r_ont",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Det_g%C3%B6r_ont",
+        "externalFact": "Won Melodifestivalen 2004 and the Swedish-language single reached number one on the Swedish chart and Svensktoppen; the English contest version finished fifth at Eurovision.",
+        "spotifyUri": "spotify:track:2aeVGqdsF7WbKZkwhcCeqm",
+        "spotifyLookup": "Spotify Web UI showed exact title and Lena Philipsson."
+      },
+      {
+        "candidateId": "sv00-in-med-bollen",
+        "title": "In med bollen",
+        "artist": "Markoolio",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/In_med_bollen",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/In_med_bollen",
+        "externalFact": "The 2004 football song was Sweden's official supporters' song for the European Championship in Portugal. Tommy Söderberg appeared in the recording and Shirley Clamp sang backing vocals; the single reached number one in Sweden.",
+        "spotifyUri": "spotify:track:6hyZFHw6G9GIhKLiN3Xj6j",
+        "spotifyLookup": "Spotify Web UI showed exact title and Markoolio."
+      },
+      {
+        "candidateId": "sv00-om-du-lamnade-grammis",
+        "title": "Om du lämnade mig nu",
+        "artist": "Lars Winnerbäck & Miss Li",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Om_du_l%C3%A4mnade_mig_nu",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Om_du_l%C3%A4mnade_mig_nu",
+        "externalFact": "The 2007 duet won a Grammis in the Årets låt category and also received a Rockbjörnen as årets svenska låt.",
+        "spotifyUri": "spotify:track:17q9gSD214wClyCjqrhmgH",
+        "spotifyLookup": "Spotify Web UI exact-title result previously recorded in the final question data; exact title and both performers match."
+      },
+      {
+        "candidateId": "sv00-en-midsommarnattsdrom",
+        "title": "En midsommarnattsdröm",
+        "artist": "Håkan Hellström",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/H%C3%A5kan_Hellstr%C3%B6m",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/H%C3%A5kan_Hellstr%C3%B6m",
+        "externalFact": "The song was released on the 2002 album Det är så jag säger det. Hellström returned to Brazil with his band before working on the album.",
+        "spotifyUri": "spotify:track:2PD70CPXPOsnTxJdoaaN95",
+        "spotifyLookup": "Spotify Web UI exact-title result recorded in final question data; title and artist match."
+      },
+      {
+        "candidateId": "sv00-driving-one-of-your-cars",
+        "title": "Driving One of Your Cars",
+        "artist": "Lisa Miskovsky",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Driving_One_of_Your_Cars",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Driving_One_of_Your_Cars",
+        "externalFact": "The 2001 single was written by Lisa Miskovsky with Fredrik Rinman and Malcolm Pardon. It was the first single from her self-titled debut album and peaked at number six on Trackslistan.",
+        "spotifyUri": "spotify:track:7oEpzNM8XApzdHzjT6NYRT",
+        "spotifyLookup": "Spotify Web UI showed exact title and Lisa Miskovsky."
+      },
+      {
+        "candidateId": "sv00-varsta-schlagern",
+        "title": "Värsta schlagern",
+        "artist": "Linda Bengtzing & Markoolio",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/V%C3%A4rsta_schlagern",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/V%C3%A4rsta_schlagern",
+        "externalFact": "The 2007 duet is a playful pastiche of typical Melodifestivalen lyrics and structures. It was submitted to Melodifestivalen 2006 but not selected, and topped the Swedish singles chart after release.",
+        "spotifyUri": "spotify:track:05B2RicVswcCU2To7wPVtw",
+        "spotifyLookup": "Spotify Web UI showed Värsta schlagern - Radio Version by Markoolio and Linda Bengtzing."
+      }
+    ],
+    "Svenskt 1960-tal": [
+      {
+        "candidateId": "sv60-sakta-vi-gar",
+        "title": "Sakta vi gå genom stan",
+        "artist": "Monica Zetterlund",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Walkin%27_My_Baby_Back_Home",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Walkin%27_My_Baby_Back_Home",
+        "externalFact": "The Swedish text by Beppe Wolgers is a free adaptation of a 1930 song by Fred E. Ahlert and Roy Turk; Zetterlund recorded it in 1961 with a Georg Riedel arrangement.",
+        "spotifyUri": "spotify:track:5gBWGTO2prExy9yVwhUbOU",
+        "spotifyLookup": "Spotify Web UI showed exact title and Monica Zetterlund performer."
+      },
+      {
+        "candidateId": "sv60-en-gang-i-stockholm",
+        "title": "En gång i Stockholm",
+        "artist": "Monica Zetterlund",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/En_g%C3%A5ng_i_Stockholm",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/En_g%C3%A5ng_i_Stockholm",
+        "externalFact": "Monica Zetterlund and Carli Tornehave won Melodifestivalen 1963 with the song; she performed it alone at Eurovision, where Sweden received no points.",
+        "spotifyUri": "spotify:track:76EIGbnLwTNRjoqtDDE4lE",
+        "spotifyLookup": "Spotify Web UI showed exact title and Monica Zetterlund performer."
+      },
+      {
+        "candidateId": "sv60-leva-livet",
+        "title": "Leva livet",
+        "artist": "Lill-Babs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/It%27s_My_Party_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/It%27s_My_Party_(s%C3%A5ng)",
+        "externalFact": "Stikkan Anderson wrote the Swedish lyrics for Lesley Gore's 1963 US hit It's My Party; Lill-Babs recorded the Swedish version in 1963, which stayed on Svensktoppen four weeks into 1964.",
+        "spotifyUri": "spotify:track:6htE3RapzBlVxx2DVddjm9",
+        "spotifyLookup": "Spotify Web UI showed exact title and Lill-Babs performer."
+      },
+      {
+        "candidateId": "sv60-slit-och-slang",
+        "title": "Slit och släng",
+        "artist": "Siw Malmkvist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Lucky_Lips",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Lucky_Lips",
+        "externalFact": "The Swedish lyrics by Åke Gerhard adapt Lucky Lips, originally recorded by Ruth Brown in 1957; Malmkvist's version spent nine weeks on Svensktoppen from November 1966 to January 1967.",
+        "spotifyUri": "spotify:track:5uyJsYglYL3bjPE9CGeNhm",
+        "spotifyLookup": "Spotify Web UI showed exact title and Siw Malmkvist performer."
+      },
+      {
+        "candidateId": "sv60-mamma-ar-lik-sin-mamma",
+        "title": "Mamma är lik sin mamma",
+        "artist": "Siw Malmkvist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Sadie_(The_Cleaning_Lady)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Sadie_(The_Cleaning_Lady)",
+        "externalFact": "Stikkan Anderson wrote the Swedish lyrics to Johnny Farnham's 1967 single Sadie (The Cleaning Lady); Malmkvist's Swedish version topped Svensktoppen and stayed six weeks in autumn 1968.",
+        "spotifyUri": "spotify:track:0rSzRFVb5pkDsOtKKA8Z7J",
+        "spotifyLookup": "Spotify Web UI showed exact title and Siw Malmkvist performer."
+      },
+      {
+        "candidateId": "sv60-dra-anda-in-i-halsingland",
+        "title": "Dra ända in i Hälsingland",
+        "artist": "Thore Skogman",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Thore_Skogman",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Thore_Skogman",
+        "externalFact": "The song was launched in Lennart Hyland's television program Hylands hörna in 1962 and became a success.",
+        "spotifyUri": "spotify:track:2GbauawdY70CYDd6foLl2O",
+        "spotifyLookup": "Spotify Web UI showed exact title and Thore Skogman performer."
+      },
+      {
+        "candidateId": "sv60-wilma",
+        "title": "Wilma!",
+        "artist": "Owe Thörnqvist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Wilma!",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Wilma!",
+        "externalFact": "Thörnqvist wrote and released this 1962 single; after a dispute over a Flintstones catchphrase, it was included in the 1963 episode Swedish Visitors.",
+        "spotifyUri": "spotify:track:1wXV6EAHnkUFWLeffurdjB",
+        "spotifyLookup": "Spotify Web UI returned the recording titled 'Wilma' by Owe Thörnqvist; punctuation-normalized to the cited single."
+      },
+      {
+        "candidateId": "sv60-froken-fraken",
+        "title": "Fröken Fräken",
+        "artist": "Sven-Ingvars",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Fr%C3%B6ken_Fr%C3%A4ken",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Fr%C3%B6ken_Fr%C3%A4ken",
+        "externalFact": "Sven-Ingvars released their recording as a single in 1964; it spent six weeks on Svensktoppen and reached number one.",
+        "spotifyUri": "spotify:track:7dYHFjUaV00o0eqATMEC14",
+        "spotifyLookup": "Spotify Web UI showed exact title and Sven-Ingvars performer."
+      },
+      {
+        "candidateId": "sv60-min-gitarr",
+        "title": "Min gitarr",
+        "artist": "Sven-Ingvars",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Min_gitarr",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Min_gitarr",
+        "externalFact": "Written by Thore Skogman, this was created as the B-side to a 1964 single; its melody is based on Guldgrävarsången, which was in Lapp-Lisa's repertoire.",
+        "spotifyUri": "spotify:track:7LWlTsstqndxyA4k8V0Gkm",
+        "spotifyLookup": "Spotify Web UI showed exact title and Sven-Ingvars performer."
+      },
+      {
+        "candidateId": "sv60-lyckliga-gatan",
+        "title": "Lyckliga gatan",
+        "artist": "Anna-Lena Löfgren",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Anna-Lena_L%C3%B6fgren",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Anna-Lena_L%C3%B6fgren",
+        "externalFact": "Britt Lindeborg wrote the Swedish lyrics for the Italian song Il ragazzo della via Gluck; Löfgren's 1967 hit stayed on Svensktoppen 14 weeks, nine at number one, and sold more than 150,000 copies in Sweden.",
+        "spotifyUri": "spotify:track:1F0Y1B3oUWg4ojZqjOiias",
+        "spotifyLookup": "Spotify Web UI showed exact title and Anna-Lena Löfgren performer."
+      }
+    ],
+    "Svenskt 1970-tal": [
+      {
+        "candidateId": "sv70-jag-vill-ha-en-egen-mane",
+        "title": "Jag vill ha en egen måne",
+        "artist": "Ted Gärdestad",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Jag_vill_ha_en_egen_m%C3%A5ne",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Jag_vill_ha_en_egen_m%C3%A5ne",
+        "externalFact": "Single released April 1972; lyrics by Kenneth Gärdestad, music by Ted; first hit and stayed 14 weeks on Svensktoppen in summer 1972.",
+        "spotifyUri": "spotify:track:4LqNNFPl9lfT5deIQiRPwI",
+        "spotifyLookup": "Spotify Web UI showed exact title and Ted Gärdestad performer."
+      },
+      {
+        "candidateId": "sv70-sol-vind-vatten",
+        "title": "Sol, vind och vatten",
+        "artist": "Ted Gärdestad",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Sol,_vind_och_vatten_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Sol,_vind_och_vatten_(s%C3%A5ng)",
+        "externalFact": "The single was first released by Lena Andersson in October 1972; Ted Gärdestad's own performance appeared on his 1973 album. Kenneth wrote the lyrics, Ted composed the music.",
+        "spotifyUri": "spotify:track:0lwJH1BDr8Z4wfXvi6yC9y",
+        "spotifyLookup": "Spotify Web UI search for the externally documented song and artist showed the exact title and Ted Gärdestad performance."
+      },
+      {
+        "candidateId": "sv70-anglamark",
+        "title": "Änglamark",
+        "artist": "Sven-Bertil Taube",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/%C3%84nglamark",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/%C3%84nglamark",
+        "externalFact": "Evert Taube wrote this 1971 song as a commissioned work for the film Äppelkriget; Sven-Bertil Taube recorded the first released version with Gunnar Svensson's orchestra.",
+        "spotifyUri": "spotify:track:6cFtFZDbBmKedqwoFCAYv3",
+        "spotifyLookup": "Spotify Web UI showed exact title and Sven-Bertil Taube performer."
+      },
+      {
+        "candidateId": "sv70-sommarn-som-aldrig-sager-nej",
+        "title": "Sommar'n som aldrig säger nej",
+        "artist": "Malta (Nova)",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Sommar%27n_som_aldrig_s%C3%A4ger_nej",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Sommar%27n_som_aldrig_s%C3%A4ger_nej",
+        "externalFact": "Won Melodifestivalen 1973; Monica and Carl-Axel Dominique wrote music, Lars Forssell the Swedish lyric; represented Sweden at Eurovision as Nova with English lyrics.",
+        "spotifyUri": "spotify:track:6lBltO6iigVctC6LjVyViA",
+        "spotifyLookup": "Spotify Web UI showed exact title and credited artist Malta."
+      },
+      {
+        "candidateId": "sv70-jennie-jennie",
+        "title": "Jennie, Jennie",
+        "artist": "Lasse Berghagen",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Jennie,_Jennie",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Jennie,_Jennie",
+        "externalFact": "Won Melodifestivalen 1975; Lasse Berghagen wrote it and represented Sweden at Eurovision, finishing eighth with the English version.",
+        "spotifyUri": "spotify:track:3BdAVTDazl0jW9Jpxz0VYh",
+        "spotifyLookup": "Spotify Web UI showed exact title and Lasse Berghagen performer."
+      },
+      {
+        "candidateId": "sv70-michelangelo",
+        "title": "Michelangelo",
+        "artist": "Björn Skifs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Michelangelo_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Michelangelo_(s%C3%A5ng)",
+        "externalFact": "A 1975 Melodifestivalen entry written by Bengt Palmers and Björn Skifs; it reached fifth place and later spent seven weeks at number one on Svensktoppen.",
+        "spotifyUri": "spotify:track:7aleO65wxmrijCugl55XJz",
+        "spotifyLookup": "Spotify Web UI returned the exact 1975 Melodifestivalen version titled 'Michelangelo (Men så svara då!)' credited to Björn Skifs."
+      },
+      {
+        "candidateId": "sv70-vem-kan-man-lita-pa",
+        "title": "Vem kan man lita på?",
+        "artist": "Hoola Bandoola Band",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Vem_kan_man_lita_p%C3%A5%3F",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Vem_kan_man_lita_p%C3%A5%3F",
+        "externalFact": "Track on Hoola Bandoola Band's second studio album, released November 1972 and recorded in August; the song and album are associated with Swedish progg rock.",
+        "spotifyUri": "spotify:track:4GDeQFEK2oyPzSAUTTFRKo",
+        "spotifyLookup": "Spotify Web UI showed exact song title and Hoola Bandoola Band performer."
+      },
+      {
+        "candidateId": "sv70-keops-pyramid",
+        "title": "Keops pyramid",
+        "artist": "Hoola Bandoola Band",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Vem_kan_man_lita_p%C3%A5%3F",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Vem_kan_man_lita_p%C3%A5%3F",
+        "externalFact": "Track on the 1972 album Vem kan man lita på?; Mikael Wiehe is credited as its writer on the album track listing.",
+        "spotifyUri": "spotify:track:0ktKImJjoL2qzrosNMcLUs",
+        "spotifyLookup": "Spotify Web UI showed exact title and Hoola Bandoola Band performer."
+      },
+      {
+        "candidateId": "sv70-sos",
+        "title": "S.O.S.",
+        "artist": "ABBA",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Abba",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Abba",
+        "externalFact": "Released as an ABBA single in 1975 and on the album ABBA; it was one of the songs that helped renew the group's international chart success after Waterloo.",
+        "spotifyUri": "spotify:track:6yZv0Nl6BXABbXoPVpfF5y",
+        "spotifyLookup": "Spotify Web UI showed exact song title and ABBA performer."
+      },
+      {
+        "candidateId": "sv70-satellit",
+        "title": "Satellit",
+        "artist": "Ted Gärdestad",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Satellit_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Satellit_(s%C3%A5ng)",
+        "externalFact": "Released in February 1979, written by Ted and Kenneth Gärdestad; the Melodifestivalen winner represented Sweden at Eurovision and placed 17th with eight points.",
+        "spotifyUri": "spotify:track:10AwlsmVEASSiWORkKcgRo",
+        "spotifyLookup": "Spotify Web UI showed exact title and Ted Gärdestad performer."
+      },
+      {
+        "candidateId": "sv70-det-blir-alltid-varre",
+        "title": "Det blir alltid värre framåt natten",
+        "artist": "Björn Skifs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Sveriges_bidrag_i_Eurovision_Song_Contest",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Sveriges_bidrag_i_Eurovision_Song_Contest",
+        "externalFact": "Sweden's 1978 Eurovision entry; it finished fourteenth and is listed in Swedish Eurovision history as Björn Skifs's song.",
+        "spotifyUri": "spotify:track:21Ko7CH62N6s0sq2nfttv2",
+        "spotifyLookup": "Spotify Web UI showed exact title and Björn Skifs performer."
+      }
+    ],
+    "Svenskt 1980-tal": [
+      {
+        "candidateId": "sv80-sommartider",
+        "title": "Sommartider",
+        "artist": "Gyllene Tider",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Sommartider",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Sommartider",
+        "externalFact": "The single was released 18 June 1982; the original version peaked at number six on Sweden's singles chart. Per Gessle later said the song grew in stature over the years.",
+        "spotifyUri": "spotify:track:1d1BeKPNgaQ36wcxGqnfU3",
+        "spotifyLookup": "Spotify Web UI search showed exact title and Gyllene Tider; selected studio track result."
+      },
+      {
+        "candidateId": "sv80-nar-vi-tva-blir-en",
+        "title": "När vi två blir en",
+        "artist": "Gyllene Tider",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/N%C3%A4r_vi_tv%C3%A5_blir_en",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/N%C3%A4r_vi_tv%C3%A5_blir_en",
+        "externalFact": "Released as a single on 29 October 1980. It topped the Swedish singles chart for 16 weeks; Per Gessle wrote it and Göran Fritzson created its Farfisa intro and hook.",
+        "spotifyUri": "spotify:track:2EKzS2s2VKnbQ7jxyk2WHi",
+        "spotifyLookup": "Spotify Web UI search showed exact title and Gyllene Tider; selected studio track result."
+      },
+      {
+        "candidateId": "sv80-framling",
+        "title": "Främling",
+        "artist": "Carola Häggkvist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Fr%C3%A4mling_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Fr%C3%A4mling_(s%C3%A5ng)",
+        "externalFact": "Carola's 1983 Melodifestivalen entry received maximum points from all 11 juries (88 points total) and placed third at Eurovision in Munich.",
+        "spotifyUri": "spotify:track:17zFOtbuquEAAxSttpfWWl",
+        "spotifyLookup": "Spotify Web UI search showed exact title and Carola; selected studio track result."
+      },
+      {
+        "candidateId": "sv80-diggi-loo-diggi-ley",
+        "title": "Diggi-Loo Diggi-Ley",
+        "artist": "Herreys",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Diggi-Loo_Diggi-Ley",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Herreys",
+        "externalFact": "Herreys won Eurovision 1984 with 145 points, ahead of Ireland on 137; Sweden received 12 points from five countries.",
+        "spotifyUri": "spotify:track:4NzirQ4BrNkVaPEla2ipG4",
+        "spotifyLookup": "Spotify Web UI showed normalized exact title Diggiloo Diggiley and Herreys performer."
+      },
+      {
+        "candidateId": "sv80-bra-vibrationer",
+        "title": "Bra vibrationer",
+        "artist": "Kikki Danielsson",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Bra_vibrationer_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Bra_vibrationer_(s%C3%A5ng)",
+        "externalFact": "The 1985 Swedish Eurovision entry finished third with 103 points; Lasse Holm later said the style was inspired by Wham! rather than copying a specific song.",
+        "spotifyUri": "spotify:track:0FSlaiuv4eBrrjz05jpxz6",
+        "spotifyLookup": "Spotify Web UI showed exact title and Kikki Danielsson; selected studio track result."
+      },
+      {
+        "candidateId": "sv80-just-nu",
+        "title": "Just nu!",
+        "artist": "Tomas Ledin",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Just_nu!",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Just_nu!",
+        "externalFact": "The song won Melodifestivalen 1980, represented Sweden in The Hague and finished tenth; it also topped the Swedish singles chart and spent seven weeks on Svensktoppen.",
+        "spotifyUri": "spotify:track:5hgoRnFr53BMRdW90PnIoY",
+        "spotifyLookup": "Spotify Web UI result showed Just Nu by Tomas Ledin; selected original artist track rather than later orchestral recording."
+      },
+      {
+        "candidateId": "sv80-vill-ha-dej",
+        "title": "Vill ha dej",
+        "artist": "Freestyle",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Vill_ha_dej",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Vill_ha_dej",
+        "externalFact": "The Freestyle EP was released in 1981; its single was number one in Sweden and sold over 300,000 copies.",
+        "spotifyUri": "spotify:track:1ecJdAizaDklfgCVtEUQsG",
+        "spotifyLookup": "Spotify Web UI showed the exact Freestyle recording under the normalized spelling Vill ha dig."
+      },
+      {
+        "candidateId": "sv80-ooa-hela-natten",
+        "title": "Ooa hela natten",
+        "artist": "Attack",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Ooa_hela_natten",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Ooa_hela_natten",
+        "externalFact": "Attack released the single in 1981. Its writers improvised it as a humorous idea with a drum machine for accompaniment; the single sold 70,000 copies.",
+        "spotifyUri": "spotify:track:2pa73fbZD7ltJ09AB0Teox",
+        "spotifyLookup": "Spotify Web UI showed exact title and Attack; selected top studio recording result."
+      },
+      {
+        "candidateId": "sv80-neverending-love",
+        "title": "Neverending Love",
+        "artist": "Roxette",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Neverending_Love",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Neverending_Love",
+        "externalFact": "Released in July 1986, it was the duo's first single. Per Gessle had first written the song as 'Svarta glas' for Pernilla Wahlgren; it later reached number two on Sommartoppen.",
+        "spotifyUri": "spotify:track:76tqQy0jGPC7lwaVk1Ndgz",
+        "spotifyLookup": "Spotify Web UI showed exact title and Roxette; selected studio track result."
+      },
+      {
+        "candidateId": "sv80-sommaren-ar-kort",
+        "title": "Sommaren är kort",
+        "artist": "Tomas Ledin",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Sommaren_%C3%A4r_kort",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Sommaren_%C3%A4r_kort",
+        "externalFact": "The single was released in May 1982 and peaked at number seven on the Swedish singles chart; the song appeared on the album Gränslös.",
+        "spotifyUri": "spotify:track:2W7tzqjAPXG97RthXx6pNR",
+        "spotifyLookup": "Spotify Web UI showed exact title and Tomas Ledin; selected studio track result."
+      },
+      {
+        "candidateId": "sv80-final-countdown",
+        "title": "The Final Countdown",
+        "artist": "Europe",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/The_Final_Countdown_(song)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/The_Final_Countdown_(song)",
+        "externalFact": "Europe released the single in 1986; it became a number-one hit in 25 countries. Candidate verified by the band's official discography and established music-history sources before lookup.",
+        "spotifyUri": "spotify:track:3MrRksHupTVEQ7YbA0FsZK",
+        "spotifyLookup": "Spotify Web UI showed exact title and Europe."
+      }
+    ],
+    "Svenskt 1990-tal": [
+      {
+        "candidateId": "sv90-joyride",
+        "title": "Joyride",
+        "artist": "Roxette",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Joyride_(Roxette_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Joyride_(Roxette_song)",
+        "externalFact": "Released as the lead single from the album of the same name in February 1991. Per Gessle said the opening lyric was inspired by a note his girlfriend left on his piano: 'Hej, din tok, jag älskar dig'. The single became Roxette's first number one in Sweden and fourth US Billboard Hot 100 number one.",
+        "spotifyUri": "spotify:track:6gRrBRrtwSB9CYbHJx4MIe",
+        "spotifyLookup": "Spotify Web UI showed exact title and Roxette; selected studio song result."
+      },
+      {
+        "candidateId": "sv90-the-sign",
+        "title": "The Sign",
+        "artist": "Ace of Base",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/The_Sign_(song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/The_Sign_(song)",
+        "externalFact": "European single release was 1 November 1993. It topped the US Billboard Hot 100 for six non-consecutive weeks and was Billboard's year-end number-one song of 1994.",
+        "spotifyUri": "spotify:track:0hrBpAOgrt8RXigk83LLNE",
+        "spotifyLookup": "Spotify Web UI showed exact title and Ace of Base; selected studio recording."
+      },
+      {
+        "candidateId": "sv90-fangad-av-en-stormvind",
+        "title": "Fångad av en stormvind",
+        "artist": "Carola Häggkvist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/F%C3%A5ngad_av_en_stormvind",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/F%C3%A5ngad_av_en_stormvind",
+        "externalFact": "Carola's 1991 Swedish entry tied France on points and number of 12-point votes in the Eurovision final, but won the countback by receiving more 10-point votes. It received 146 points.",
+        "spotifyUri": "spotify:track:7yWCxpivUiPsfrxPGU1vhE",
+        "spotifyLookup": "Spotify Web UI showed exact Swedish-language title and Carola; selected studio track result."
+      },
+      {
+        "candidateId": "sv90-vem-vet",
+        "title": "Vem vet?",
+        "artist": "Lisa Ekdahl",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Lisa_Ekdahl",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Lisa_Ekdahl",
+        "externalFact": "The song appeared on Ekdahl's 1994 debut album, which became a major Nordic commercial success and sold about 450,000 copies; the album earned three Swedish Grammis awards.",
+        "spotifyUri": "spotify:track:0oKOAL9nhFMieApXNLYkZ8",
+        "spotifyLookup": "Spotify Web UI showed exact title and Lisa Ekdahl."
+      },
+      {
+        "candidateId": "sv90-kram",
+        "title": "Kräm (så nära får ingen gå)",
+        "artist": "Kent",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Kr%C3%A4m_(s%C3%A5_n%C3%A4ra_f%C3%A5r_ingen_g%C3%A5)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Kr%C3%A4m_(s%C3%A5_n%C3%A4ra_f%C3%A5r_ingen_g%C3%A5)",
+        "externalFact": "Released in February 1996 as the lead single from the band's second album; it peaked at number four and became Kent's first single to appear on a national chart.",
+        "spotifyUri": "spotify:track:6mwzXxkU8SLbIcOCqCVuOg",
+        "spotifyLookup": "Spotify Web UI showed exact title and Kent."
+      },
+      {
+        "candidateId": "sv90-lovefool",
+        "title": "Lovefool",
+        "artist": "The Cardigans",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Lovefool",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Lovefool",
+        "externalFact": "Written by Peter Svensson and Nina Persson for the 1996 album First Band on the Moon; its later use in Baz Luhrmann's Romeo + Juliet helped the track gain international recognition.",
+        "spotifyUri": "spotify:track:7aQjPecQdIuNd1sz3KCDhD",
+        "spotifyLookup": "Spotify Web UI showed exact title and The Cardigans."
+      },
+      {
+        "candidateId": "sv90-show-me-love",
+        "title": "Show Me Love",
+        "artist": "Robyn",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Show_Me_Love_(Robyn_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Show_Me_Love_(Robyn_song)",
+        "externalFact": "The Swedish single was released in February 1997, written by Robyn and Max Martin, with production by Martin and Denniz Pop. It reached number seven on the US Billboard Hot 100 and number eight in the UK.",
+        "spotifyUri": "spotify:track:6SluaPiV04KOaRTOIScoff",
+        "spotifyLookup": "Spotify Web UI showed Robyn's 'Show Me Love - Radio Version'; this is distinct from Robin S.'s song."
+      },
+      {
+        "candidateId": "sv90-my-favourite-game",
+        "title": "My Favourite Game",
+        "artist": "The Cardigans",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/My_Favourite_Game",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/My_Favourite_Game",
+        "externalFact": "The lead single from Gran Turismo was released in September 1998. Its music video was censored in some markets because of car-crash imagery and depictions of reckless driving; the track also featured in the 1999 game Gran Turismo 2.",
+        "spotifyUri": "spotify:track:7gjm1sq5ALU5svBSi9g178",
+        "spotifyLookup": "Spotify Web UI showed exact title and The Cardigans; selected track result."
+      },
+      {
+        "candidateId": "sv90-save-tonight",
+        "title": "Save Tonight",
+        "artist": "Eagle-Eye Cherry",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Save_Tonight",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Save_Tonight",
+        "externalFact": "Released in 1997 as the lead single from the debut album Desireless; it peaked at number two in Sweden and won Rockbjörnen for Swedish Song of the Year.",
+        "spotifyUri": "spotify:track:7v02Sn9vYRQ6pc1lqhnkWY",
+        "spotifyLookup": "Spotify Web UI showed exact title and Eagle-Eye Cherry; selected studio song result."
+      },
+      {
+        "candidateId": "sv90-beautiful-life",
+        "title": "Beautiful Life",
+        "artist": "Ace of Base",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Beautiful_Life_(Ace_of_Base_song)",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Beautiful_Life_(Ace_of_Base_song)",
+        "externalFact": "Released in October 1995 as the North American lead single from The Bridge; the article says Jonas Berggren wrote it after hearing the song in his head while on holiday in the Canary Islands. It topped the Canadian RPM Dance/Urban chart and Billboard's Hot Dance Club Play chart.",
+        "spotifyUri": "spotify:track:74jTexO94dFGyXGyeu8krd",
+        "spotifyLookup": "Spotify Web UI showed exact title and Ace of Base; selected studio version."
+      }
+    ],
+    "Svenskt 1950-tal": [
+      {
+        "candidateId": "sv50-rumba-engelska-parken",
+        "title": "Rumba i Engelska parken",
+        "artist": "Owe Thörnqvist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Rumba_i_Engelska_parken",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Rumba_i_Engelska_parken",
+        "externalFact": "The song was recorded at Metronome Studio in Stockholm on 8 November 1955 and the single was released in December 1955; its story is set in Uppsala's Engelska parken.",
+        "spotifyUri": "spotify:track:5qYFXl5TUbmWC8WkXac4Sb",
+        "spotifyLookup": "Spotify Web UI showed exact title and Owe Thörnqvist as recording artist."
+      },
+      {
+        "candidateId": "sv50-varm-korv-boogie",
+        "title": "Varm korv boogie",
+        "artist": "Owe Thörnqvist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Varm_korv_boogie",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Varm_korv_boogie",
+        "externalFact": "Thörnqvist recorded the song at Metronome Studio on 20 February 1959; it is about a hot-dog seller at Fyristorg and is described as an early Swedish rock song.",
+        "spotifyUri": "spotify:track:2huvYgcL2c9ortiXWtHOIx",
+        "spotifyLookup": "Spotify Web UI showed exact title and Owe Thörnqvist as recording artist."
+      },
+      {
+        "candidateId": "sv50-storfiskarvalsen",
+        "title": "Storfiskarvalsen",
+        "artist": "Thore Skogman",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Thore_Skogman",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Thore_Skogman",
+        "externalFact": "The biography identifies this as one of the songs that boosted Skogman's popularity in 1959; his career began with a 1955 record debut.",
+        "spotifyUri": "spotify:track:0BuDX28jWYDV71JcBJLCVL",
+        "spotifyLookup": "Spotify Web UI showed exact song title and Thore Skogman credit."
+      },
+      {
+        "candidateId": "sv50-klas-goran",
+        "title": "Är du kär i mej ännu Klas-Göran?",
+        "artist": "Lill-Babs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/%C3%84r_du_k%C3%A4r_i_mej_%C3%A4nnu_Klas-G%C3%B6ran%3F",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/%C3%84r_du_k%C3%A4r_i_mej_%C3%A4nnu_Klas-G%C3%B6ran%3F",
+        "externalFact": "The single was recorded in 1959, written by Stikkan Anderson, sold more than 125,000 copies and became a breakthrough for both singer and songwriter.",
+        "spotifyUri": "spotify:track:6jH2bGkqObmpTweySxs5Bh",
+        "spotifyLookup": "Spotify Web UI showed exact song title and Lill-Babs artist credit."
+      },
+      {
+        "candidateId": "sv50-augustin",
+        "title": "Augustin",
+        "artist": "Siw Malmkvist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Augustin_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Augustin_(s%C3%A5ng)",
+        "externalFact": "The single was released in 1959. It won Melodifestivalen with 105 points, but Brita Borg had already been selected to represent Sweden at Eurovision.",
+        "spotifyUri": "spotify:track:3kZaidlYjwUb2Kgw2LKtHA",
+        "spotifyLookup": "Spotify Web UI showed exact title and Siw Malmkvist performer."
+      },
+      {
+        "candidateId": "sv50-tweedle-dee",
+        "title": "Tweedle Dee",
+        "artist": "Siw Malmkvist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Siw_Malmkvist",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Siw_Malmkvist",
+        "externalFact": "Malmkvist's first record was a 1955 recording of Tweedle Dee after winning a vocal competition; this is a Swedish performer version of a US hit.",
+        "spotifyUri": "spotify:track:6XzwJn4V2UIVuZSfy3SqAS",
+        "spotifyLookup": "Spotify Web UI showed exact title and Siw Malmkvist performer."
+      },
+      {
+        "candidateId": "sv50-kare-john",
+        "title": "Käre John",
+        "artist": "Alice Babs and Charlie Norman",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Alice_Babs",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Alice_Babs",
+        "externalFact": "Alice Babs and Charlie Norman received Sweden's first gold record in 1954 for this song, which sold over 100,000 copies.",
+        "spotifyUri": "spotify:track:1IcPqFC60dnHbKrH5C1pzi",
+        "spotifyLookup": "Spotify Web UI showed exact title and credited artists Alice Babs and Charlie Norman."
+      },
+      {
+        "candidateId": "sv50-flottarkarlek",
+        "title": "Flottarkärlek",
+        "artist": "Gösta 'Snoddas' Nordgren",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Flottark%C3%A4rlek",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Flottark%C3%A4rlek",
+        "externalFact": "Snoddas performed the song on radio's Karusellen on 26 January 1952; his gramophone recording followed two days later and became a national hit.",
+        "spotifyUri": "spotify:track:6ejdnjhJyvXRO6qQROjaLV",
+        "spotifyLookup": "Spotify Web UI showed exact title with Gösta 'Snoddas' Nordgren credit."
+      },
+      {
+        "candidateId": "sv50-nu-tandas-ljusen",
+        "title": "Nu tändas åter ljusen i min lilla stad",
+        "artist": "Gunnar Wiklund",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Nu_t%C3%A4ndas_%C3%A5ter_ljusen_i_min_lilla_stad",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Nu_t%C3%A4ndas_%C3%A5ter_ljusen_i_min_lilla_stad",
+        "externalFact": "The song was written in 1944 by Per-Martin Hamberg about Östersund; Gunnar Wiklund's recording was a later 1960s release and hit Svensktoppen in 1975. Exclude from 1950s.",
+        "spotifyUri": null,
+        "spotifyLookup": "Not eligible for Svenskt 1950-tal; Spotify Web UI search not performed."
+      },
+      {
+        "candidateId": "sv50-min-mammas-boogie",
+        "title": "Min mammas boogie",
+        "artist": "Lill-Babs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Lill-Babs",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Lill-Babs",
+        "externalFact": "The biography states that Lill-Babs's first record was released in 1954 as a two-sided single with this song and 'Svar till Ung och kär'.",
+        "spotifyUri": "spotify:track:5RXGErynF3Wd34VLFLiqpW",
+        "spotifyLookup": "Spotify Web UI showed exact song title and Lill-Babs as performer."
+      },
+      {
+        "candidateId": "sv50-svar-till-ung-och-kar",
+        "title": "Svar till Ung och kär",
+        "artist": "Lill-Babs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Lill-Babs",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Lill-Babs",
+        "externalFact": "The biography names this as the reverse side of Lill-Babs's first record, released in 1954 with 'Min mammas boogie'.",
+        "spotifyUri": "spotify:track:5UsH8IwjWOwjEh97hjDvz0",
+        "spotifyLookup": "Spotify Web UI showed exact title and Lill-Babs as performer."
+      },
+      {
+        "candidateId": "sv50-ensam-jag-ar",
+        "title": "Ensam jag är",
+        "artist": "Thore Skogman",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Thore_Skogman",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Thore_Skogman",
+        "externalFact": "Skogman's first composition was called 'Hemlängtan' when performed in a 1950 local revue; it was later retitled 'Ensam jag är' and became one of his major record successes. Include only if Spotify result resolves to the 1950s version.",
+        "spotifyUri": "spotify:track:4q5CBDthY3SkI6LDSBFT0b",
+        "spotifyLookup": "Spotify Web UI showed exact title and Thore Skogman performer; selected for the category based on documented 1950 revue origin."
+      },
+      {
+        "candidateId": "sv50-rotmosrock",
+        "title": "Rotmosrock",
+        "artist": "Owe Thörnqvist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Owe_Th%C3%B6rnqvist",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Owe_Th%C3%B6rnqvist",
+        "externalFact": "The biography calls the 1956 song the first song written by a Swedish artist to use the word 'rock' in its title.",
+        "spotifyUri": "spotify:track:7iRLpFHgKg4HFAFlGnFWJa",
+        "spotifyLookup": "Spotify Web UI normalized the title to 'Rotmos rock' and showed Owe Thörnqvist as performer."
+      },
+      {
+        "candidateId": "sv50-karleksdrom",
+        "title": "Kärleksdröm",
+        "artist": "Gunnar Wiklund",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Gunnar_Wiklund",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Gunnar_Wiklund",
+        "externalFact": "Wiklund's debut record was released in 1954, pairing Kärleksdröm with That's Amore under Simon Brehm's direction.",
+        "spotifyUri": "spotify:track:44rKRklOJY4Vuz8fPUzgov",
+        "spotifyLookup": "Spotify Web UI showed exact title and Gunnar Wiklund performer."
+      },
+      {
+        "candidateId": "sv50-tunna-skivor",
+        "title": "Tunna skivor",
+        "artist": "Siw Malmkvist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Everybody%27s_Somebody%27s_Fool",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Everybody%27s_Somebody%27s_Fool",
+        "externalFact": "Malmkvist's Swedish-language version of the 1960 US song Everybody's Somebody's Fool; her Swedish hit was recorded/released in 1960, not 1950s. Excluded from decade category.",
+        "spotifyUri": "spotify:track:1JXHw32Tg3s6YjjBC1BGdm",
+        "spotifyLookup": "Spotify Web UI confirmed the exact Swedish title and Siw Malmkvist, but this specific recording is 1960 and excluded from category."
+      }
+    ],
+    "Svenskt 1940-tal": [
+      {
+        "candidateId": "sv40-min-soldat",
+        "title": "Min soldat",
+        "artist": "Ulla Billquist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Min_soldat",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Min_soldat",
+        "externalFact": "The song is from 1940; Billquist recorded it on 8 May 1940 for Sonora 3630. It originated in the revue Det kommer en vår, where Naemi Briese sang it.",
+        "spotifyUri": "spotify:track:0u8rf9YemfFucw7U8g3O1W",
+        "spotifyLookup": "Spotify Web search confirmed exact song title and Ulla Billquist performer."
+      },
+      {
+        "candidateId": "sv40-swing-it-magistern",
+        "title": "Swing It, Magistern",
+        "artist": "Alice Babs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Alice_Babs",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Alice_Babs",
+        "externalFact": "Alice Babs's breakthrough as a swing singer came in the film Swing it, magistern! (1940); exact standalone theme-song match in Spotify Web UI remains uncertain, exclude from use pending a precise recording identity.",
+        "spotifyUri": "spotify:track:4M1W1O05Kzfa9bJT6CQKhX",
+        "spotifyLookup": "Spotify Web search result displayed title and Alice Babs, but exact soundtrack-versus-film-title track identity unconfirmed; do not count yet."
+      },
+      {
+        "candidateId": "sv40-braennobrygga",
+        "title": "De' ä' dans på Brännö brygga",
+        "artist": "Lasse Dahlquist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/De%27_%C3%A4%27_dans_p%C3%A5_Br%C3%A4nn%C3%B6_brygga",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/De%27_%C3%A4%27_dans_p%C3%A5_Br%C3%A4nn%C3%B6_brygga",
+        "externalFact": "Dahlquist recorded the waltz in Stockholm on 24 March 1941; Odeon released the single in May 1941.",
+        "spotifyUri": "spotify:track:1CBwpcIribVoRppdNrDUCo",
+        "spotifyLookup": "Spotify Web search showed exact title and Lasse Dahlquist as performer."
+      },
+      {
+        "candidateId": "sv40-kring-sma-husen",
+        "title": "Kring de små husen i gränderna vid hamnen",
+        "artist": "Ulla Billquist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Ulla_Billquist",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Ulla_Billquist",
+        "externalFact": "The cited biography lists this among Billquist's recordings from 1942.",
+        "spotifyUri": "spotify:track:4j4jJPbOUnxZj0tz7oWLw6",
+        "spotifyLookup": "Spotify Web search returned exact title and Ulla Billquist performer."
+      },
+      {
+        "candidateId": "sv40-kop-rosor",
+        "title": "Köp rosor, Monsieur",
+        "artist": "Ulla Billquist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Ulla_Billquist",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Ulla_Billquist",
+        "externalFact": "The cited discography lists Billquist's recording in 1942; her stage breakthrough with the number was earlier, in 1929.",
+        "spotifyUri": "spotify:track:5iqau0SNTgZ9UbeAZPGmZ0",
+        "spotifyLookup": "Spotify Web search returned exact title and Ulla Billquist performer."
+      },
+      {
+        "candidateId": "sv40-rakna-lyckliga",
+        "title": "Räkna de lyckliga stunderna blott",
+        "artist": "Ulla Billquist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Ulla_Billquist",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Ulla_Billquist",
+        "externalFact": "The cited discography lists this Billquist recording in 1944.",
+        "spotifyUri": "spotify:track:0PotrXLKJyxjq0PPpmjq9C",
+        "spotifyLookup": "Spotify Web search showed exact title and Ulla Billquist performer."
+      },
+      {
+        "candidateId": "sv40-pa-aterseende",
+        "title": "På återseende",
+        "artist": "Ulla Billquist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Ulla_Billquist",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Ulla_Billquist",
+        "externalFact": "The cited discography lists this Billquist recording in 1945.",
+        "spotifyUri": "spotify:track:3HfRIptRroq4rbjUEbidDL",
+        "spotifyLookup": "Spotify Web search showed exact title and Ulla Billquist performer."
+      },
+      {
+        "candidateId": "sv40-chickery-chick",
+        "title": "Chickery Chick",
+        "artist": "Ulla Billquist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Ulla_Billquist",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Ulla_Billquist",
+        "externalFact": "Billquist's final recording, made with Willard Ringstrand's orchestra three days before her death in July 1946.",
+        "spotifyUri": "spotify:track:3wFVXuUFxaFOe5xEFuzGIp",
+        "spotifyLookup": "Spotify Web search showed the version credited to Ulla Billquist and Willard Ringstrands Orkester."
+      },
+      {
+        "candidateId": "sv40-dancing-together",
+        "title": "Dancing Together",
+        "artist": "Alice Babs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Alice_Babs",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Alice_Babs",
+        "externalFact": "Alice Babs presented her first own musical composition in 1942; the Swedish biography gives its title as Dancing Together.",
+        "spotifyUri": "spotify:track:5WxuCCYMkp5F26kQw0HSKC",
+        "spotifyLookup": "Spotify Web search displayed exact title and Alice Babs performer."
+      },
+      {
+        "candidateId": "sv40-swing-fula-fluga",
+        "title": "Swing, fula fluga, swing",
+        "artist": "Alice Babs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/En_trallande_j%C3%A4nta",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/En_trallande_j%C3%A4nta",
+        "externalFact": "Listed as an Alice Babs performance in the soundtrack of the Swedish film En trallande jänta, which premiered in 1942.",
+        "spotifyUri": "spotify:track:2KyBIe16cIB0XvAy7cTVCE",
+        "spotifyLookup": "Spotify Web search displayed exact (punctuation-normalized) title and Alice Babs performer."
+      },
+      {
+        "candidateId": "sv40-lat-mig-bli-med",
+        "title": "Låt mig bli med i erat gäng",
+        "artist": "Alice Babs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/V%C3%A5rat_g%C3%A4ng_(film)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/V%C3%A5rat_g%C3%A4ng_(film)",
+        "externalFact": "The film's soundtrack lists this as an Alice Babs performance; the film premiered in 1942.",
+        "spotifyUri": "spotify:track:36gsZ2SBNzFoPvnFW8UbHD",
+        "spotifyLookup": "Spotify Web search displayed exact title and Alice Babs performer."
+      }
+    ],
+    "Eurovision": [
+      {
+        "candidateId": "eurovision-1958-lilla-stjarna",
+        "title": "Lilla stjärna",
+        "artist": "Alice Babs",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Sweden_in_the_Eurovision_Song_Contest",
+        "factSourceUrl": "https://www.eurovisionworld.com/eurovision/1958",
+        "externalFact": "Sweden debuted in 1958; the entry placed fourth.",
+        "spotifyUri": "spotify:track:5jaPX2VglcZJXghJey87O8",
+        "spotifyLookup": "Spotify Web search: Lilla stjärna Alice Babs; result metadata showed Lilla Stjärna — Alice Babs."
+      },
+      {
+        "candidateId": "eurovision-1966-nygammal-vals",
+        "title": "Nygammal vals",
+        "artist": "Lill Lindfors and Svante Thuresson (contest performers); Svante Thuresson and Ulla Hallin (1966 Spotify studio recording)",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Sweden_in_the_Eurovision_Song_Contest",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1966",
+        "externalFact": "The 1966 Swedish entry placed second. Spotify Web UI album page confirms a 1966 studio single on Metronome Records, credited to Thuresson and Ulla Hallin; the contest entry was performed by Lindfors and Thuresson.",
+        "spotifyUri": "spotify:track:57lotHqsHagUzeQTV4QVoK",
+        "spotifyLookup": "Spotify Web UI search showed the 1966 single Nygammal vals with studio track credited to Svante Thuresson and Ulla Hallin; album page showed 1966 ℗ Metronome Records."
+      },
+      {
+        "candidateId": "eurovision-1974-waterloo",
+        "title": "Waterloo",
+        "artist": "ABBA",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Sweden_in_the_Eurovision_Song_Contest",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1974",
+        "externalFact": "Sweden won its first Eurovision in 1974; the contest took place in Brighton, United Kingdom.",
+        "spotifyUri": "spotify:track:3Dy4REq8O09IlgiwuHQ3sk",
+        "spotifyLookup": "Spotify Web search: Waterloo ABBA; search results identified the recording as ABBA, with the corresponding 1974 release listed."
+      },
+      {
+        "candidateId": "eurovision-1984-diggi-loo-diggi-ley",
+        "title": "Diggi-Loo Diggi-Ley",
+        "artist": "Herreys",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Sweden_in_the_Eurovision_Song_Contest",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1984",
+        "externalFact": "Sweden's second contest win came exactly ten years after its first.",
+        "spotifyUri": "spotify:track:4NzirQ4BrNkVaPEla2ipG4",
+        "spotifyLookup": "Spotify Web search: Diggi-Loo Diggi-Ley Herreys; result displayed Diggiloo Diggiley — Herreys."
+      },
+      {
+        "candidateId": "eurovision-1991-fangad-av-en-stormvind",
+        "title": "Fångad av en stormvind",
+        "artist": "Carola",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Sweden_in_the_Eurovision_Song_Contest",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1991",
+        "externalFact": "Sweden and France tied for first; the result was decided by countback after both had four 12-point scores.",
+        "spotifyUri": "spotify:track:06xX9E1BTTwyOwyaBuszSK",
+        "spotifyLookup": "Spotify Web search: Fångad av en stormvind Carola; result metadata showed Swedish Version — Carola."
+      },
+      {
+        "candidateId": "eurovision-1999-take-me-to-your-heaven",
+        "title": "Take Me to Your Heaven",
+        "artist": "Charlotte Perrelli (then Charlotte Nilsson)",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Sweden_in_the_Eurovision_Song_Contest",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1999",
+        "externalFact": "The 1999 contest winner; it was the first contest since 1977 that let countries perform in a language of their choice.",
+        "spotifyUri": "spotify:track:0Z6y9qCkkfESLiEOuBWhAZ",
+        "spotifyLookup": "Spotify Web search: Take Me to Your Heaven Charlotte Perrelli; exact title, credited artist and 1999 album shown."
+      },
+      {
+        "candidateId": "eurovision-2012-euphoria",
+        "title": "Euphoria",
+        "artist": "Loreen",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Sweden_in_the_Eurovision_Song_Contest",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2012",
+        "externalFact": "The 2012 winner received 372 points, winning both the jury vote and televote.",
+        "spotifyUri": "spotify:track:2knr7ikPt4l7bk92qS4ZXW",
+        "spotifyLookup": "Spotify Web search: Euphoria Loreen; result metadata showed Euphoria — Loreen."
+      },
+      {
+        "candidateId": "eurovision-2014-undo",
+        "title": "Undo",
+        "artist": "Sanna Nielsen",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Sweden_in_the_Eurovision_Song_Contest",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2014",
+        "externalFact": "Sweden finished third in Copenhagen, behind Austria and the Netherlands.",
+        "spotifyUri": "spotify:track:3XhlY1x0LcIyHpZJB1g6WS",
+        "spotifyLookup": "Spotify Web search: Undo Sanna Nielsen; result metadata showed Undo — Sanna Nielsen."
+      },
+      {
+        "candidateId": "eurovision-2015-heroes",
+        "title": "Heroes",
+        "artist": "Måns Zelmerlöw",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Sweden_in_the_Eurovision_Song_Contest",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2015",
+        "externalFact": "Sweden won its sixth contest in Vienna, and this edition was the contest's 60th anniversary.",
+        "spotifyUri": "spotify:track:4ciaNqHWA2IzHphZaVRzHI",
+        "spotifyLookup": "Spotify Web search: Heroes Måns Zelmerlöw; result metadata showed Heroes — Måns Zelmerlöw."
+      },
+      {
+        "candidateId": "eurovision-2023-tattoo",
+        "title": "Tattoo",
+        "artist": "Loreen",
+        "candidateSourceUrl": "https://en.wikipedia.org/wiki/Sweden_in_the_Eurovision_Song_Contest",
+        "factSourceUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2023",
+        "externalFact": "Sweden won its seventh contest in Liverpool; Loreen became the first woman to win twice.",
+        "spotifyUri": "spotify:track:1DmW5Ep6ywYwxc2HMT5BG6",
+        "spotifyLookup": "Spotify Web search: Tattoo Loreen; result metadata showed Tattoo — Loreen."
+      }
+    ],
+    "Disney-favoriter": [
+      {
+        "candidateId": "disney-en-varld-full-av-liv",
+        "title": "En värld full av liv",
+        "artist": "Meta Roos",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/En_v%C3%A4rld_full_av_liv",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/En_v%C3%A4rld_full_av_liv",
+        "externalFact": "The Swedish version of Circle of Life is sung by Meta Roos. In the film, the song accompanies the animals gathering at Pride Rock for the presentation of the newborn Simba.",
+        "spotifyUri": "spotify:track:5TiOMo7ExhD7FHw6mk2kqK",
+        "spotifyLookup": "Spotify Web UI exact-title result: En värld full av liv — Meta Roos, Lebo M.; Swedish film-version recording."
+      },
+      {
+        "candidateId": "disney-kann-en-doft-av-karleken",
+        "title": "Känn en doft av kärleken",
+        "artist": "Lejonkungen - Cast",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Lejonkungen",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Lejonkungen",
+        "externalFact": "The Swedish-language version is performed by Meta Roos, Peter Rangmar, Jan Rippe, Frank Ådahl and Kayo Shekoni. The English song won the Academy Award for Best Original Song.",
+        "spotifyUri": "spotify:track:30hSsAWOVaZtNnWUWuETMl",
+        "spotifyLookup": "Spotify Web UI exact-title result: Känn en doft av kärleken — Meta Roos, Jan Rippe, Peter Ragmar, Frank Adahl and Kayo; Swedish film version."
+      },
+      {
+        "candidateId": "disney-hakuna-matata",
+        "title": "Hakuna Matata",
+        "artist": "Lejonkungen - Cast",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Lejonkungen",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Lejonkungen",
+        "externalFact": "The Swedish film version is sung by Peter Rangmar, Jan Rippe, Johan Halldén and Frank Ådahl. The phrase is Swahili and is glossed as “no worries”.",
+        "spotifyUri": "spotify:track:2GUFGAsD35p1fEFo3g1RRr",
+        "spotifyLookup": "Spotify Web UI exact-title result: Hakuna Matata — Johan Halldén, Jan Rippe, Peter Ragmar and Frank Adahl; Swedish film version."
+      },
+      {
+        "candidateId": "disney-var-beredd",
+        "title": "Var beredd",
+        "artist": "Rikard Wolff",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Lejonkungen",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Lejonkungen",
+        "externalFact": "In the Swedish version, Rikard Wolff voices Scar in this number. Scar uses the song to recruit the hyenas into his plan to seize the throne.",
+        "spotifyUri": "spotify:track:7v2U9e2QGmquKhY6XO6uWT",
+        "spotifyLookup": "Spotify Web UI exact-title result: Var Beredd — Kör, Rikard Wolff; Swedish film version."
+      },
+      {
+        "candidateId": "disney-en-van-som-jag",
+        "title": "En vän som jag",
+        "artist": "Dan Ekborg",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Aladdin_(film,_1992)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Aladdin_(film,_1992)",
+        "externalFact": "Dan Ekborg performs the Swedish version of Friend Like Me as the Genie. In the story, the Genie appears when Aladdin rubs the lamp and offers to grant three wishes.",
+        "spotifyUri": "spotify:track:5yBnxRtGNRXvnu2uMMgjB9",
+        "spotifyLookup": "Spotify Web UI exact-title result: En Vän Som Jag — Dan Ekborg; Swedish film-version recording."
+      },
+      {
+        "candidateId": "disney-en-helt-ny-varld",
+        "title": "En helt ny värld",
+        "artist": "Peter Jöback & Myrra Malmberg",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/A_Whole_New_World",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/A_Whole_New_World",
+        "externalFact": "The Swedish film version is performed by Peter Jöback and Myrra Malmberg. The original song won the 1994 Grammy Award for Song of the Year.",
+        "spotifyUri": "spotify:track:7gdOcIUeaoiOdXxBLnNhs1",
+        "spotifyLookup": "Spotify Web UI exact-title result: En helt ny värld — Myrra Malmberg and Peter Jöback; Swedish film-version recording."
+      },
+      {
+        "candidateId": "disney-farger-i-en-vind",
+        "title": "Färger i en vind",
+        "artist": "Helene Lundström",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Colors_of_the_Wind",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Colors_of_the_Wind",
+        "externalFact": "Monica Forsberg wrote the Swedish lyrics, performed by Helene Lundström. The original song won the Academy Award for Best Original Song in 1996.",
+        "spotifyUri": "spotify:track:49hQxOE9BaPw6OeklwIg3u",
+        "spotifyLookup": "Spotify Web UI exact-title result: Färger i en vind — Heléne Lundström; Swedish film version."
+      },
+      {
+        "candidateId": "disney-havet-ar-djupt",
+        "title": "Havet är djupt",
+        "artist": "Per Myrberg",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Under_the_Sea",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Under_the_Sea",
+        "externalFact": "Per Myrberg sings the Swedish version, with Swedish lyrics by Ingela Forsman. The original song won the Academy Award for Best Original Song.",
+        "spotifyUri": "spotify:track:4t8JKz4JV91CEaIIdKd8oc",
+        "spotifyLookup": "Spotify Web UI exact-title result: Havet är djupt — Per Myrberg; Swedish film-version recording."
+      },
+      {
+        "candidateId": "disney-hela-min-varld",
+        "title": "Hela min värld",
+        "artist": "Sissel Kyrkjebø",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Hela_min_v%C3%A4rld",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Hela_min_v%C3%A4rld",
+        "externalFact": "Sissel Kyrkjebø recorded Ariel’s Swedish vocal version. Songwriter Howard Ashman argued the number was essential as Ariel’s “I Want” song after studio executives initially considered cutting it.",
+        "spotifyUri": "spotify:track:1YmxOSCU06noo9QHAXOxvB",
+        "spotifyLookup": "Spotify Web UI exact-title result: Hela Min Värld — Sissel, from Den Lilla Sjöjungfrun."
+      },
+      {
+        "candidateId": "disney-sla-dig-fri",
+        "title": "Slå dig fri",
+        "artist": "Annika Herlitz",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Let_It_Go_(Disney)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Let_It_Go_(Disney)",
+        "externalFact": "The Swedish-dubbed song has lyrics by Sharon Dyall and is sung by Annika Herlitz. The original recording won the Academy Award for Best Original Song in 2014.",
+        "spotifyUri": "spotify:track:5V2oYvfPrbIFeRRFs3qFQN",
+        "spotifyLookup": "Spotify Web UI exact-title result: Slå Dig Fri — Annika Herlitz, Swedish Original Soundtrack from Frost."
+      },
+      {
+        "candidateId": "disney-en-dag-ar-prinsen-har",
+        "title": "En dag är prinsen här",
+        "artist": "Adriana Caselotti",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Someday_My_Prince_Will_Come",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Someday_My_Prince_Will_Come",
+        "externalFact": "Adriana Caselotti originally sang the number as Snow White. The song ranked 19th on the American Film Institute’s list of the 100 greatest movie songs.",
+        "spotifyUri": null,
+        "spotifyLookup": "Excluded from the question set: the cited performer is the English original singer, and a reliable Swedish-version recording was not resolved in Spotify Web UI."
+      },
+      {
+        "candidateId": "disney-en-spegelbild",
+        "title": "En spegelbild",
+        "artist": "Divina Sarkany",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Mulan_(film,_1998)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Mulan_(film,_1998)",
+        "externalFact": "Divina Sarkany performs the Swedish version of Reflection. In the film, Mulan sings it while struggling with the expectations placed on her before meeting the matchmaker.",
+        "spotifyUri": "spotify:track:4LhMhtmHfEf4ldgjAVreKJ",
+        "spotifyLookup": "Spotify Web UI exact-title result: En Spegelbild — Divina Sarkany, Swedish Original Soundtrack from Mulan."
+      }
+    ],
+    "Svenska TV-serier": [
+      {
+        "candidateId": "tv-macken-theme-bjorn-skifs",
+        "title": "Macken",
+        "artist": "Björn Skifs",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Macken",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Macken",
+        "externalFact": "The song is the theme for the Swedish television series Macken. In the first episode it is performed by Björn Skifs; six episodes feature the same theme sung by six different well-known singers.",
+        "spotifyUri": "spotify:track:2wyQDJDg5iXeT8EiZbkOCZ",
+        "spotifyLookup": "Spotify Web UI result: Macken (feat. Björn Skifs) — Galenskaparna & After Shave, on Macken (Låtarna ur TV-serien); this is the guest-singer version matching the first episode."
+      },
+      {
+        "candidateId": "tv-macken-husvagn",
+        "title": "Husvagn",
+        "artist": "Per Fritzell",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Husvagn_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Husvagn_(s%C3%A5ng)",
+        "externalFact": "Per Fritzell performs the song as Milton in the fourth episode of Macken. The character visits to explain the kind of caravan his family takes on holiday.",
+        "spotifyUri": "spotify:track:4DqJI0EZ9sTOLEmROiE9D5",
+        "spotifyLookup": "Spotify Web UI exact-title result: Husvagn — Galenskaparna & After Shave, on Macken (Låtarna ur TV-serien)."
+      },
+      {
+        "candidateId": "tv-macken-vattenpumpen-gerd",
+        "title": "Det är vattenpumpen, Gerd",
+        "artist": "Per Fritzell",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Det_%C3%A4r_vattenpumpen,_Gerd",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Det_%C3%A4r_vattenpumpen,_Gerd",
+        "externalFact": "In Macken, Per Fritzell’s character Edvard sings the song while calling his wife to explain why he is late: his car’s water pump has failed.",
+        "spotifyUri": "spotify:track:7hxnyKl9miHlil8LPc9Agn",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Det är vattenpumpen, Gerd — Galenskaparna & After Shave."
+      },
+      {
+        "candidateId": "tv-macken-raggarkungen",
+        "title": "Raggarkungen",
+        "artist": "Anders Eriksson & Jan Rippe",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Rock_Around_the_Clock",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Rock_Around_the_Clock",
+        "externalFact": "In the final episode of Macken, Roy and Roger perform a Swedish-language version of Rock Around the Clock under this title; it was also included on the 1986 Macken album.",
+        "spotifyUri": "spotify:track:42h9ZedkmtYgE0mLRqzCqB",
+        "spotifyLookup": "Spotify Web UI exact-title result: Raggarkungen — Galenskaparna & After Shave, on Macken (Låtarna ur TV-serien)."
+      },
+      {
+        "candidateId": "tv-macken-konfirmationspresenten",
+        "title": "Konfirmationspresenten",
+        "artist": "Knut Agnred",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Macken",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Macken",
+        "externalFact": "Knut Agnred performs the number as Turbo Jr. in Macken. The song is also known by the title Jag vill ha en synt.",
+        "spotifyUri": null,
+        "spotifyLookup": "Not counted: exact Spotify Web UI recording was not resolved; the category already has eleven other distinct eligible matches."
+      },
+      {
+        "candidateId": "tv-berts-alskade-angel",
+        "title": "Älskade ängel",
+        "artist": "Lill-Babs & Heman Hunters",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/%C3%84lskade_%C3%A4ngel",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/%C3%84lskade_%C3%A4ngel",
+        "externalFact": "The 1994 recording was used as the theme for SVT’s Bert. Its chorus was played after the opening, while Bert danced by a mirror and episode titles appeared.",
+        "spotifyUri": "spotify:track:6Fts4orfmnYB8K2VaVqh8D",
+        "spotifyLookup": "Spotify Web UI exact-title result: Älskade ängel — Lill-Babs and the cast credited as Sören & Anders, Bert & Heman Hunters."
+      },
+      {
+        "candidateId": "tv-sparvoga",
+        "title": "Sparvöga",
+        "artist": "Marie Fredriksson",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Sparv%C3%B6ga",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Sparv%C3%B6ga",
+        "externalFact": "Marie Fredriksson sang the theme for the six-part 1989 SVT adaptation of Ann-Charlotte Alverfors’s novel. The novel begins a trilogy whose sequels are Hjärteblodet and Snabelros.",
+        "spotifyUri": "spotify:track:09SH9PQT59JPHIWM4DWQLs",
+        "spotifyLookup": "Spotify Web UI exact-title result: Sparvöga — Marie Fredriksson, studio recording."
+      },
+      {
+        "candidateId": "tv-min-soldat",
+        "title": "Min soldat",
+        "artist": "Ulla Billquist",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Min_soldat",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Min_soldat",
+        "externalFact": "Ulla Billquist’s 1940 recording became the theme for the wartime television series Någonstans i Sverige in 1973, reviving the song’s popularity.",
+        "spotifyUri": "spotify:track:0u8rf9YemfFucw7U8g3O1W",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Min Soldat — Ulla Billquist."
+      },
+      {
+        "candidateId": "tv-en-sondag-i-april",
+        "title": "En söndag i april",
+        "artist": "Vikingarna",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/En_s%C3%B6ndag_i_april",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/En_s%C3%B6ndag_i_april",
+        "externalFact": "Vikingarna’s song was used as the theme for Tre Kronor; its lyrics refer to life in Mälarviken, the fictional setting of the series.",
+        "spotifyUri": "spotify:track:49lCAFW3xpGIlBCdyhq1F8",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: En söndag i april — Vikingarna, Kramgoa Låtar 1998."
+      },
+      {
+        "candidateId": "tv-heart-lat-hjartat-va-me",
+        "title": "Låt hjärtat va' me'",
+        "artist": "Sonya Hedenbratt",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Heart_(s%C3%A5ng)",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Heart_(s%C3%A5ng)",
+        "externalFact": "Sonya Hedenbratt recorded the Swedish version in 1968 as the theme for the TV series Låt hjärtat va’ me’. The underlying song was written by Richard Adler and Jerry Ross for the musical Damn Yankees.",
+        "spotifyUri": "spotify:track:7H3T0H0tK4bq8kyNfyGmSs",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: Låt Hjärtat Va' Me' — Sonya Hedenbratt."
+      },
+      {
+        "candidateId": "tv-rosa-to-win-my-love",
+        "title": "To Win My Love",
+        "artist": "Anna Maria Espinosa",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/To_Win_My_Love",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/To_Win_My_Love",
+        "externalFact": "Moneybrother wrote and Anna Maria Espinosa sang the title song for the television series Livet enligt Rosa. The single reached number three in Sweden.",
+        "spotifyUri": "spotify:track:1VNqJDMNp1kOlDpa5F5O4e",
+        "spotifyLookup": "Spotify Web UI result: To Win My Love - Radio Version — Anna Maria Espinosa, from To Win My Love (från Livet Enligt Rosa)."
+      },
+      {
+        "candidateId": "tv-lorry-in-the-stone",
+        "title": "In the Stone",
+        "artist": "Earth, Wind & Fire",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Lorry",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Lorry",
+        "externalFact": "Earth, Wind & Fire’s song served as the theme music for the Swedish television series Lorry, which premiered on SVT in 1989.",
+        "spotifyUri": "spotify:track:3qZHUZTQiTMfJXcUYzY5mT",
+        "spotifyLookup": "Spotify Web UI exact-title/artist result: In the Stone — Earth, Wind & Fire, original studio recording on I Am."
+      },
+      {
+        "candidateId": "tv-macken-rucker",
+        "title": "En som heter Okvin",
+        "artist": "Galenskaparna och After Shave",
+        "candidateSourceUrl": "https://sv.wikipedia.org/wiki/Galenskaparna_och_After_Shave",
+        "factSourceUrl": "https://sv.wikipedia.org/wiki/Galenskaparna_och_After_Shave",
+        "externalFact": "A song created for the group’s television and revue repertoire. This candidate is held as a lead only pending an authoritative, song-specific confirmation of its series use.",
+        "spotifyUri": null,
+        "spotifyLookup": null
+      }
+    ]
+  }
+}

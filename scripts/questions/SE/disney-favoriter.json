@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "disney-favoriter",
+  "language": "SE",
+  "title": "Disney-favoriter",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "disney-circle-of-life-opening-scene",
+      "spotifyUri": "spotify:track:5TiOMo7ExhD7FHw6mk2kqK",
+      "title": "En värld full av liv",
+      "artist": "Meta Roos",
+      "question": "Vilken händelse i djurriket ackompanjeras av sången i filmens första scen?",
+      "answer": "Djurens samling vid Prideklippan för att fira Simbas födelse",
+      "choices": ["Djurens samling vid Prideklippan för att fira Simbas födelse", "Lejonungarnas första jakt i savannen", "Simba återvänder till Lejonriket som vuxen", "Regnet återvänder efter en lång torka", "Lejonen utser en ny ledare efter Mufasas död"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/En_v%C3%A4rld_full_av_liv",
+      "triviaComment": "Sången hörs i filmens öppningsscen när djuren samlas inför Simbas födelseceremoni."
+    },
+    {
+      "id": "disney-love-tonight-oscar",
+      "spotifyUri": "spotify:track:30hSsAWOVaZtNnWUWuETMl",
+      "title": "Känn en doft av kärleken",
+      "artist": "Lejonkungen - Cast",
+      "question": "Vilket internationellt filmpris vann den engelska originalsången?",
+      "answer": "Oscar för bästa sång",
+      "choices": ["Oscar för bästa sång", "Oscar för bästa filmmusik", "Golden Globe för bästa filmmusik", "Grammy för årets album", "BAFTA för bästa ljud"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Hakuna_matata_(s%C3%A5ng)",
+      "triviaComment": "Den engelska originalsången vann en Oscar för bästa sång."
+    },
+    {
+      "id": "disney-hakuna-language",
+      "spotifyUri": "spotify:track:2GUFGAsD35p1fEFo3g1RRr",
+      "title": "Hakuna Matata",
+      "artist": "Lejonkungen - Cast",
+      "question": "Vilket språk kommer uttrycket i refrängen från, och vad betyder det ungefär?",
+      "answer": "Swahili – inga bekymmer",
+      "choices": ["Swahili – inga bekymmer", "Zulu – gå hem i fred", "Amhariska – lejonets styrka", "Arabiska – en ny dag", "Somaliska – följ din dröm"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Lejonkungen",
+      "triviaComment": "Uttrycket är swahili och brukar översättas med ungefär ”inga bekymmer”."
+    },
+    {
+      "id": "disney-be-prepared-scar-plan",
+      "spotifyUri": "spotify:track:7v2U9e2QGmquKhY6XO6uWT",
+      "title": "Var beredd",
+      "artist": "Rikard Wolff",
+      "question": "Vad försöker den sjungande lejonkungen få hyenorna att hjälpa honom med?",
+      "answer": "Att ta över tronen",
+      "choices": ["Att ta över tronen", "Att lämna savannen för gott", "Att hitta en försvunnen lejonunge", "Att skydda vattenhålet från torkan", "Att bygga ett nytt hem åt flocken"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Lejonkungen",
+      "triviaComment": "Scar använder numret för att värva hyenorna till sin plan att ta över tronen."
+    },
+    {
+      "id": "disney-friend-like-me-three-wishes",
+      "spotifyUri": "spotify:track:5yBnxRtGNRXvnu2uMMgjB9",
+      "title": "En vän som jag",
+      "artist": "Dan Ekborg",
+      "question": "Vad erbjuder anden Aladdin när han släpps ur lampan?",
+      "answer": "Att uppfylla tre önskningar",
+      "choices": ["Att uppfylla tre önskningar", "Att ge honom en kungakrona", "Att visa vägen till en skattkammare", "Att göra honom osynlig en dag", "Att låta honom resa genom tiden"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Aladdin_(film,_1992)",
+      "triviaComment": "Efter att Aladdin gnider lampan dyker anden upp och erbjuder sig att uppfylla tre önskningar."
+    },
+    {
+      "id": "disney-whole-new-world-grammy",
+      "spotifyUri": "spotify:track:7gdOcIUeaoiOdXxBLnNhs1",
+      "title": "En helt ny värld",
+      "artist": "Peter Jöback & Myrra Malmberg",
+      "question": "Vilket ovanligt stort amerikanskt musikpris vann sångens original?",
+      "answer": "Grammy för årets låt",
+      "choices": ["Grammy för årets låt", "Grammy för bästa nya artist", "American Music Award för bästa popalbum", "Billboard Music Award för bästa soundtrack", "Tony Award för bästa musikal"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/A_Whole_New_World",
+      "triviaComment": "Originalsången blev den enda Disneylåten som vunnit Grammy i kategorin Song of the Year."
+    },
+    {
+      "id": "disney-colors-of-wind-oscar-year",
+      "spotifyUri": "spotify:track:49hQxOE9BaPw6OeklwIg3u",
+      "title": "Färger i en vind",
+      "artist": "Helene Lundström",
+      "question": "Vilket år vann sångens engelska original en Oscar för bästa sång?",
+      "answer": "1996",
+      "choices": ["1996", "1992", "1994", "1998", "2000"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Colors_of_the_Wind",
+      "triviaComment": "Sången från Pocahontas vann Academy Award for Best Original Song vid galan 1996."
+    },
+    {
+      "id": "disney-under-the-sea-calypso",
+      "spotifyUri": "spotify:track:4t8JKz4JV91CEaIIdKd8oc",
+      "title": "Havet är djupt",
+      "artist": "Per Myrberg",
+      "question": "Vilken karibisk musikstil nämns som en tydlig influens i originalsången?",
+      "answer": "Calypso",
+      "choices": ["Calypso", "Flamenco", "Tango", "Bluegrass", "Polka"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Under_the_Sea",
+      "triviaComment": "Originalet blandar bland annat calypsoinfluenser från Karibien med reggae."
+    },
+    {
+      "id": "disney-part-of-your-world-i-want-song",
+      "spotifyUri": "spotify:track:1YmxOSCU06noo9QHAXOxvB",
+      "title": "Hela min värld",
+      "artist": "Sissel Kyrkjebø",
+      "question": "Vilken dramaturgisk funktion ansåg textförfattaren att sångnumret fyllde för huvudpersonen?",
+      "answer": "En ”I Want”-sång som visar hennes längtan och driver berättelsen",
+      "choices": ["En ”I Want”-sång som visar hennes längtan och driver berättelsen", "En återblick som förklarar kungarikets historia", "En komisk paus utan koppling till handlingen", "En duett som avslöjar skurkens plan", "En vaggvisa som markerar filmens slut"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Hela_min_v%C3%A4rld",
+      "triviaComment": "Howard Ashman beskrev den som Ariels ”I Want”-sång: ett nummer som låter publiken förstå hennes drömmar."
+    },
+    {
+      "id": "disney-let-it-go-oscar-year",
+      "spotifyUri": "spotify:track:5V2oYvfPrbIFeRRFs3qFQN",
+      "title": "Slå dig fri",
+      "artist": "Annika Herlitz",
+      "question": "Vilket år vann originalsången en Oscar för bästa sång?",
+      "answer": "2014",
+      "choices": ["2014", "2011", "2012", "2016", "2018"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Let_It_Go",
+      "triviaComment": "Originalsången från Frozen vann Oscar vid galan 2014."
+    },
+    {
+      "id": "disney-reflection-singer",
+      "spotifyUri": "spotify:track:4LhMhtmHfEf4ldgjAVreKJ",
+      "title": "En spegelbild",
+      "artist": "Divina Sarkany",
+      "question": "Vilken situation möter huvudpersonen när hon sjunger om sin identitet?",
+      "answer": "Hon kämpar med andras förväntningar inför mötet med äktenskapsmäklaren",
+      "choices": ["Hon kämpar med andras förväntningar inför mötet med äktenskapsmäklaren", "Hon övar inför sin första dag som soldat", "Hon försöker övertyga kejsaren att stoppa en invasion", "Hon firar att familjen fått en ny medlem", "Hon letar efter sin far i ett bergspass"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Mulan_(film,_1998)",
+      "triviaComment": "I filmen sjunger Mulan om sin oro inför familjens förväntningar och det kommande mötet med äktenskapsmäklaren."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "eurovision",
+  "language": "SE",
+  "title": "Eurovision",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "esc-1958-debut-placement",
+      "spotifyUri": "spotify:track:5jaPX2VglcZJXghJey87O8",
+      "title": "Lilla stjärna",
+      "artist": "Alice Babs",
+      "question": "Vilken placering fick Sveriges allra första bidrag i Eurovision Song Contest?",
+      "answer": "Fjärde plats",
+      "choices": ["Första plats", "Andra plats", "Tredje plats", "Fjärde plats", "Femte plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Alice_Babs",
+      "triviaComment": "Sverige gjorde debut 1958 och slutade fyra av tio deltagande länder."
+    },
+    {
+      "id": "esc-1966-second-place-duet",
+      "spotifyUri": "spotify:track:57lotHqsHagUzeQTV4QVoK",
+      "title": "Nygammal vals",
+      "artist": "Svante Thuresson and Ulla Hallin",
+      "question": "Vilken placering fick Sveriges bidrag i tävlingen 1966?",
+      "answer": "Andra plats",
+      "choices": ["Första plats", "Andra plats", "Tredje plats", "Fjärde plats", "Femte plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Sveriges_bidrag_i_Eurovision_Song_Contest",
+      "triviaComment": "Det var Sveriges bästa placering fram till dess."
+    },
+    {
+      "id": "esc-1974-host-city",
+      "spotifyUri": "spotify:track:3Dy4REq8O09IlgiwuHQ3sk",
+      "title": "Waterloo",
+      "artist": "ABBA",
+      "question": "I vilken brittisk kuststad hölls tävlingen där Sverige tog sin första seger?",
+      "answer": "Brighton",
+      "choices": ["Brighton", "Blackpool", "Bournemouth", "Southampton", "Liverpool"],
+      "triviaSourceUrl": "https://www.eurovision.com/event/brighton-1974/",
+      "triviaComment": "BBC stod som värd i Brighton efter att Luxemburg och Spanien avböjt värdskapet."
+    },
+    {
+      "id": "esc-1984-victory-count",
+      "spotifyUri": "spotify:track:4NzirQ4BrNkVaPEla2ipG4",
+      "title": "Diggi-Loo Diggi-Ley",
+      "artist": "Herreys",
+      "question": "Vilken historisk betydelse hade Sveriges seger i tävlingen 1984?",
+      "answer": "Det var landets andra seger",
+      "choices": ["Det var landets första final", "Det var landets andra seger", "Det var landets första topp-tre-placering", "Det var landets första värdskap", "Det var landets tredje seger"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Sveriges_bidrag_i_Eurovision_Song_Contest",
+      "triviaComment": "Segern kom tio år efter landets första vinst."
+    },
+    {
+      "id": "esc-1991-tiebreak",
+      "spotifyUri": "spotify:track:06xX9E1BTTwyOwyaBuszSK",
+      "title": "Fångad av en stormvind",
+      "artist": "Carola",
+      "question": "När två länder stod lika efter lika många tolvor 1991, vilken regel avgjorde till slut segern?",
+      "answer": "Flest tiopoängare",
+      "choices": ["Flest tiopoängare", "Flest åttapoängare", "Flest länder i finalen", "Publikens applådlängd", "Lottning mellan bidragen"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Eurovision_Song_Contest_1991",
+      "triviaComment": "Sverige och Frankrike hade båda fyra tolvor; Sverige vann jämförelsen av tiopoängare med fem mot två."
+    },
+    {
+      "id": "esc-1999-language-rule",
+      "spotifyUri": "spotify:track:0Z6y9qCkkfESLiEOuBWhAZ",
+      "title": "Take Me to Your Heaven",
+      "artist": "Charlotte Nilsson",
+      "question": "Vilken regeländring gjorde att artister åter fick framföra bidragen på valfritt språk?",
+      "answer": "Länder fick välja tävlingsbidragets språk",
+      "choices": ["Länder fick välja tävlingsbidragets språk", "Orkestern avskaffades", "Finalen delades i två semifinaler", "Publiken fick ensam utse vinnaren", "Bidragen fick vara högst fem minuter"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Eurovision_Song_Contest_1999",
+      "triviaComment": "Från 1977 till 1998 behövde bidragen framföras på ett officiellt språk i landet."
+    },
+    {
+      "id": "esc-2012-point-total",
+      "spotifyUri": "spotify:track:2knr7ikPt4l7bk92qS4ZXW",
+      "title": "Euphoria",
+      "artist": "Loreen",
+      "question": "Hur många poäng fick vinnaren i Baku 2012?",
+      "answer": "372 poäng",
+      "choices": ["272 poäng", "322 poäng", "352 poäng", "372 poäng", "402 poäng"],
+      "triviaSourceUrl": "https://www.eurovision.com/event/baku-2012/",
+      "triviaComment": "Det var 42 deltagande länder och vinnaren fick poäng från jury och tittare."
+    },
+    {
+      "id": "esc-2014-sweden-placement",
+      "spotifyUri": "spotify:track:3XhlY1x0LcIyHpZJB1g6WS",
+      "title": "Undo",
+      "artist": "Sanna Nielsen",
+      "question": "Vilken placering fick Sverige i finalen i Köpenhamn 2014?",
+      "answer": "Tredje plats",
+      "choices": ["Första plats", "Andra plats", "Tredje plats", "Fjärde plats", "Femte plats"],
+      "triviaSourceUrl": "https://www.eurovision.com/event/copenhagen-2014/",
+      "triviaComment": "Vinnaren var Conchita Wurst från Österrike."
+    },
+    {
+      "id": "esc-2015-australia-debut",
+      "spotifyUri": "spotify:track:4ciaNqHWA2IzHphZaVRzHI",
+      "title": "Heroes",
+      "artist": "Måns Zelmerlöw",
+      "question": "Vilket land gjorde sin debut som särskilt inbjuden finalist 2015?",
+      "answer": "Australien",
+      "choices": ["Australien", "Kanada", "Japan", "Brasilien", "Sydafrika"],
+      "triviaSourceUrl": "https://www.eurovision.com/event/vienna-2015/",
+      "triviaComment": "Australien deltog som engångsinbjuden för tävlingens 60-årsjubileum."
+    },
+    {
+      "id": "esc-2023-ireland-record",
+      "spotifyUri": "spotify:track:1DmW5Ep6ywYwxc2HMT5BG6",
+      "title": "Tattoo",
+      "artist": "Loreen",
+      "question": "Vilket land hade också vunnit tävlingen sju gånger när Sverige tog sin sjunde seger?",
+      "answer": "Irland",
+      "choices": ["Irland", "Storbritannien", "Luxemburg", "Frankrike", "Nederländerna"],
+      "triviaSourceUrl": "https://www.eurovision.com/event/liverpool-2023/",
+      "triviaComment": "Loreen blev samtidigt den första kvinnan att vinna tävlingen två gånger."
+    }
+  ]
+}

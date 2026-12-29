@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "svenskt-1960-tal",
+  "language": "SE",
+  "title": "Svenskt 1960-tal",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "sv60-sakta-original-year",
+      "spotifyUri": "spotify:track:5gBWGTO2prExy9yVwhUbOU",
+      "title": "Sakta vi gå genom stan",
+      "artist": "Monica Zetterlund",
+      "question": "Vilket år skrevs den amerikanska förlagan till den här svenska stadsskildringen?",
+      "answer": "1930",
+      "choices": ["1928", "1930", "1932", "1935", "1940"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Walkin%27_My_Baby_Back_Home",
+      "triviaComment": "Beppe Wolgers gjorde en fri svensk text med handlingen förlagd till Stockholm; Zetterlund spelade in den 1961."
+    },
+    {
+      "id": "sv60-en-gang-eurovision-points",
+      "spotifyUri": "spotify:track:76EIGbnLwTNRjoqtDDE4lE",
+      "title": "En gång i Stockholm",
+      "artist": "Monica Zetterlund",
+      "question": "Hur många poäng fick Sveriges bidrag i den internationella finalen 1963?",
+      "answer": "Noll",
+      "choices": ["Noll", "En", "Två", "Tre", "Fyra"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/En_g%C3%A5ng_i_Stockholm",
+      "triviaComment": "Vinnaren i den svenska uttagningen sjöngs av två artister; i Eurovision framförde Zetterlund den ensam."
+    },
+    {
+      "id": "sv60-leva-livet-original-performer",
+      "spotifyUri": "spotify:track:6htE3RapzBlVxx2DVddjm9",
+      "title": "Leva livet",
+      "artist": "Lill-Babs",
+      "question": "Vilken amerikansk sångerska slog igenom med den engelskspråkiga originalversionen 1963?",
+      "answer": "Lesley Gore",
+      "choices": ["Lesley Gore", "Connie Francis", "Brenda Lee", "Petula Clark", "Dusty Springfield"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/It%27s_My_Party_(s%C3%A5ng)",
+      "triviaComment": "Stikkan Anderson skrev den svenska texten, och Lill-Babs spelade in den samma år."
+    },
+    {
+      "id": "sv60-slit-och-slang-original-singer",
+      "spotifyUri": "spotify:track:5uyJsYglYL3bjPE9CGeNhm",
+      "title": "Slit och släng",
+      "artist": "Siw Malmkvist",
+      "question": "Vem spelade in den engelskspråkiga förlagan Lucky Lips först?",
+      "answer": "Ruth Brown",
+      "choices": ["Ruth Brown", "Lesley Gore", "Connie Francis", "Beverly Bivens", "Pat Boone"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Lucky_Lips",
+      "triviaComment": "Åke Gerhard skrev den svenska texten; Malmkvists version låg nio veckor på Svensktoppen 1966–67."
+    },
+    {
+      "id": "sv60-mamma-original-title",
+      "spotifyUri": "spotify:track:0rSzRFVb5pkDsOtKKA8Z7J",
+      "title": "Mamma är lik sin mamma",
+      "artist": "Siw Malmkvist",
+      "question": "Vad heter den engelskspråkiga 1967-förlagan av Johnny Farnham som fick en svensk text?",
+      "answer": "Sadie (The Cleaning Lady)",
+      "choices": ["Sadie (The Cleaning Lady)", "Lucky Lips", "It's My Party", "Everybody's Somebody's Fool", "Puppet on a String"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Sadie_(The_Cleaning_Lady)",
+      "triviaComment": "Stikkan Anderson skrev den svenska texten; den toppade Svensktoppen hösten 1968."
+    },
+    {
+      "id": "sv60-dra-anda-first-tv",
+      "spotifyUri": "spotify:track:2GbauawdY70CYDd6foLl2O",
+      "title": "Dra ända in i Hälsingland",
+      "artist": "Thore Skogman",
+      "question": "I vilket tv-underhållningsprogram lanserades låten 1962?",
+      "answer": "Hylands hörna",
+      "choices": ["Hylands hörna", "Kvitt eller dubbelt", "Drop-In", "Kärlekens språk", "Söndagsbilagan"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Thore_Skogman",
+      "triviaComment": "Låten blev en framgång efter lanseringen i Lennart Hylands program."
+    },
+    {
+      "id": "sv60-wilma-flintstones-episode",
+      "spotifyUri": "spotify:track:1wXV6EAHnkUFWLeffurdjB",
+      "title": "Wilma!",
+      "artist": "Owe Thörnqvist",
+      "question": "I vilken amerikansk animerad tv-serie användes låten efter en upphovsrättstvist?",
+      "answer": "Familjen Flinta",
+      "choices": ["Familjen Flinta", "Scooby-Doo", "Jetsons", "Tom och Jerry", "Musse Pigg"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Wilma!",
+      "triviaComment": "Låten hade först en konflikt om ett uttryck som förknippas med Fred Flintas familj."
+    },
+    {
+      "id": "sv60-froken-fraken-chart-peak",
+      "spotifyUri": "spotify:track:7dYHFjUaV00o0eqATMEC14",
+      "title": "Fröken Fräken",
+      "artist": "Sven-Ingvars",
+      "question": "Vilken placering nådde singeln som högst på Svensktoppen?",
+      "answer": "Första plats",
+      "choices": ["Första plats", "Andra plats", "Tredje plats", "Fjärde plats", "Femte plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Fr%C3%B6ken_Fr%C3%A4ken",
+      "triviaComment": "Gruppen släppte sin version 1964; den stannade på listan i sex veckor."
+    },
+    {
+      "id": "sv60-min-gitarr-source-melody",
+      "spotifyUri": "spotify:track:7LWlTsstqndxyA4k8V0Gkm",
+      "title": "Min gitarr",
+      "artist": "Sven-Ingvars",
+      "question": "Vilken äldre visa ligger till grund för melodin som Thore Skogman gav ny text?",
+      "answer": "Guldgrävarsången",
+      "choices": ["Guldgrävarsången", "Värmlandsvisan", "Sakta vi gå genom stan", "Flottarkärlek", "Sjung om studentens lyckliga dag"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Min_gitarr",
+      "triviaComment": "Den blev B-sida på gruppens 1964-singel och blev senare något av deras signaturmelodi."
+    },
+    {
+      "id": "sv60-lyckliga-gatan-sales",
+      "spotifyUri": "spotify:track:1F0Y1B3oUWg4ojZqjOiias",
+      "title": "Lyckliga gatan",
+      "artist": "Anna-Lena Löfgren",
+      "question": "Ungefär hur många exemplar såldes av 1967 års svenska singel i Sverige?",
+      "answer": "Över 150 000",
+      "choices": ["Över 50 000", "Över 75 000", "Över 100 000", "Över 150 000", "Över 250 000"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Anna-Lena_L%C3%B6fgren",
+      "triviaComment": "Britt Lindeborg skrev den svenska texten till en italiensk melodi; Löfgrens version låg 14 veckor på Svensktoppen."
+    }
+  ]
+}

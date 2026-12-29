@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "svenska-tv-serier",
+  "language": "SE",
+  "title": "Svenska TV-serier",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "tv-macken-opening-singer",
+      "spotifyUri": "spotify:track:2wyQDJDg5iXeT8EiZbkOCZ",
+      "title": "Macken",
+      "artist": "Björn Skifs",
+      "question": "Vilken artist framförde signaturmelodin i seriens första avsnitt?",
+      "answer": "Björn Skifs",
+      "choices": ["Björn Skifs", "Lasse Lönndahl", "Lill Lindfors", "Nils Landgren", "Susanne Alfvengren"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Macken",
+      "triviaComment": "Signaturmelodin framfördes av olika välkända artister; i premiäravsnittet sjöng Björn Skifs."
+    },
+    {
+      "id": "tv-husvagn-episode",
+      "spotifyUri": "spotify:track:4DqJI0EZ9sTOLEmROiE9D5",
+      "title": "Husvagn",
+      "artist": "Per Fritzell",
+      "question": "I vilket av seriens sex avsnitt framförs numret om familjens semesterfordon?",
+      "answer": "Avsnitt fyra",
+      "choices": ["Avsnitt fyra", "Avsnitt ett", "Avsnitt två", "Avsnitt fem", "Avsnitt sex"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Husvagn_(s%C3%A5ng)",
+      "triviaComment": "Milton sjunger numret i seriens fjärde avsnitt när han kommer in för att tanka."
+    },
+    {
+      "id": "tv-waterpump-car-part",
+      "spotifyUri": "spotify:track:7hxnyKl9miHlil8LPc9Agn",
+      "title": "Det är vattenpumpen, Gerd",
+      "artist": "Per Fritzell",
+      "question": "Vilken bildel säger kunden har gått sönder när han ringer hem och förklarar sin försening?",
+      "answer": "Bilens vattenpump",
+      "choices": ["Bilens vattenpump", "Bilens generator", "Bilens koppling", "Bilens kylare", "Bilens startmotor"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Det_%C3%A4r_vattenpumpen,_Gerd",
+      "triviaComment": "Edvard ringer sin fru och berättar att han blivit försenad eftersom bilens vattenpump gått sönder."
+    },
+    {
+      "id": "tv-raggarkungen-original-song",
+      "spotifyUri": "spotify:track:42h9ZedkmtYgE0mLRqzCqB",
+      "title": "Raggarkungen",
+      "artist": "Anders Eriksson & Jan Rippe",
+      "question": "Vilken internationell rocklåt ligger till grund för den svenska versionen i seriens final?",
+      "answer": "Rock Around the Clock",
+      "choices": ["Rock Around the Clock", "Jailhouse Rock", "Great Balls of Fire", "Blue Suede Shoes", "See You Later, Alligator"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Rock_Around_the_Clock",
+      "triviaComment": "Roy och Roger framför en svensk textad version av Rock Around the Clock i det sista avsnittet."
+    },
+    {
+      "id": "tv-alskade-angel-svensktoppen",
+      "spotifyUri": "spotify:track:6Fts4orfmnYB8K2VaVqh8D",
+      "title": "Älskade ängel",
+      "artist": "Lill-Babs & Heman Hunters",
+      "question": "Vilken var melodins bästa placering på Svensktoppen?",
+      "answer": "Andraplats",
+      "choices": ["Andraplats", "Förstaplats", "Tredjeplats", "Femteplats", "Åttondeplats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/%C3%84lskade_%C3%A4ngel",
+      "triviaComment": "Signaturmelodin låg nio veckor på Svensktoppen under vintern 1994–1995 och nådde som bäst andraplats."
+    },
+    {
+      "id": "tv-sparvoga-episodes",
+      "spotifyUri": "spotify:track:09SH9PQT59JPHIWM4DWQLs",
+      "title": "Sparvöga",
+      "artist": "Marie Fredriksson",
+      "question": "Hur många avsnitt omfattade SVT:s dramatisering av romanen?",
+      "answer": "Sex avsnitt",
+      "choices": ["Sex avsnitt", "Fyra avsnitt", "Fem avsnitt", "Åtta avsnitt", "Tio avsnitt"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Sparv%C3%B6ga",
+      "triviaComment": "TV-versionen visades 1989 i sex avsnitt."
+    },
+    {
+      "id": "tv-min-soldat-series-year",
+      "spotifyUri": "spotify:track:0u8rf9YemfFucw7U8g3O1W",
+      "title": "Min soldat",
+      "artist": "Ulla Billquist",
+      "question": "Vilket år användes inspelningen som signatur till krigsdramat som gav låten ny popularitet?",
+      "answer": "1973",
+      "choices": ["1973", "1968", "1970", "1976", "1981"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Min_soldat",
+      "triviaComment": "Ulla Billquists inspelning användes som signaturmelodi till Någonstans i Sverige 1973."
+    },
+    {
+      "id": "tv-sunday-in-april-fictional-place",
+      "spotifyUri": "spotify:track:49lCAFW3xpGIlBCdyhq1F8",
+      "title": "En söndag i april",
+      "artist": "Vikingarna",
+      "question": "Vilken fiktiv ort nämns i texten och utgör seriens miljö?",
+      "answer": "Mälarviken",
+      "choices": ["Mälarviken", "Lindköping", "Björkudden", "Sjöstad", "Västerhamn"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/En_s%C3%B6ndag_i_april",
+      "triviaComment": "Texten handlar om livet i Mälarviken, den fiktiva orten där Tre Kronor utspelar sig."
+    },
+    {
+      "id": "tv-heart-original-musical",
+      "spotifyUri": "spotify:track:7H3T0H0tK4bq8kyNfyGmSs",
+      "title": "Låt hjärtat va' me'",
+      "artist": "Sonya Hedenbratt",
+      "question": "Till vilken amerikansk musikal skrevs sångens engelska original?",
+      "answer": "Damn Yankees",
+      "choices": ["Damn Yankees", "Oklahoma!", "Guys and Dolls", "The Music Man", "West Side Story"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Heart_(s%C3%A5ng)",
+      "triviaComment": "Richard Adler och Jerry Ross skrev originalet till musikalen Damn Yankees; den svenska versionen blev senare TV-signatur."
+    },
+    {
+      "id": "tv-to-win-my-love-chart-peak",
+      "spotifyUri": "spotify:track:1VNqJDMNp1kOlDpa5F5O4e",
+      "title": "To Win My Love",
+      "artist": "Anna Maria Espinosa",
+      "question": "Vilken placering nådde singeln som högst på den svenska listan?",
+      "answer": "Tredje plats",
+      "choices": ["Tredje plats", "Första plats", "Andra plats", "Femte plats", "Tionde plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/To_Win_My_Love",
+      "triviaComment": "Titellåten från Livet enligt Rosa nådde tredje plats i Sverige."
+    },
+    {
+      "id": "tv-lorry-premiere-year",
+      "spotifyUri": "spotify:track:3qZHUZTQiTMfJXcUYzY5mT",
+      "title": "In the Stone",
+      "artist": "Earth, Wind & Fire",
+      "question": "Vilket år hade humorserien som använde låten som signaturmelodi premiär?",
+      "answer": "1989",
+      "choices": ["1989", "1986", "1987", "1991", "1993"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Lorry",
+      "triviaComment": "Lorry hade premiär på SVT den 19 oktober 1989; dess signaturmelodi var denna inspelning."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "svenskt-1940-tal",
+  "language": "SE",
+  "title": "Svenskt 1940-tal",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "sv40-min-soldat-recording-date",
+      "spotifyUri": "spotify:track:0u8rf9YemfFucw7U8g3O1W",
+      "title": "Min soldat",
+      "artist": "Ulla Billquist",
+      "question": "Vilket datum gjorde sångerskan sin inspelning för skivbolaget Sonora?",
+      "answer": "8 maj 1940",
+      "choices": ["8 maj 1939", "8 maj 1940", "8 maj 1941", "8 maj 1942", "8 maj 1943"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Min_soldat",
+      "triviaComment": "Inspelningen gjordes i Stockholm och gavs först ut på Sonora 3630."
+    },
+    {
+      "id": "sv40-braennobrygga-recording-city",
+      "spotifyUri": "spotify:track:1CBwpcIribVoRppdNrDUCo",
+      "title": "De' ä' dans på Brännö brygga",
+      "artist": "Lasse Dahlquist",
+      "question": "I vilken stad spelade viskompositören in sin vals den 24 mars 1941?",
+      "answer": "Stockholm",
+      "choices": ["Stockholm", "Göteborg", "Malmö", "Oslo", "Helsingfors"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/De%27_%C3%A4%27_dans_p%C3%A5_Br%C3%A4nn%C3%B6_brygga",
+      "triviaComment": "Odeon gav ut singeln i maj samma år."
+    },
+    {
+      "id": "sv40-kring-sma-husen-original-district",
+      "spotifyUri": "spotify:track:4j4jJPbOUnxZj0tz7oWLw6",
+      "title": "Kring de små husen i gränderna vid hamnen",
+      "artist": "Ulla Billquist",
+      "question": "Vilken stadsdel i Hamburg nämns i den tyska förlagans titel?",
+      "answer": "St. Pauli",
+      "choices": ["St. Pauli", "Altona", "Eimsbüttel", "HafenCity", "Blankenese"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Unter_der_roten_Laterne_von_St._Pauli",
+      "triviaComment": "Den svenska versionen skrevs av Gunilla Sandberg och spelades senare även in av Anita Lindblom."
+    },
+    {
+      "id": "sv40-kop-rosor-first-recording-city",
+      "spotifyUri": "spotify:track:5iqau0SNTgZ9UbeAZPGmZ0",
+      "title": "Köp rosor, Monsieur",
+      "artist": "Ulla Billquist",
+      "question": "Vilket år fick sångerskan ett stort publikt genombrott med ett sångnummer i Cirkusrevyn?",
+      "answer": "1929",
+      "choices": ["1927", "1928", "1929", "1930", "1931"],
+      "triviaSourceUrl": "https://skbl.se/sv/artikel/UllaBillquist",
+      "triviaComment": "Hon reste till Paris samma år för att göra sina tre första skivinspelningar för Pathé; den här specifika inspelningen är från 1942."
+    },
+    {
+      "id": "sv40-rakna-composer",
+      "spotifyUri": "spotify:track:0PotrXLKJyxjq0PPpmjq9C",
+      "title": "Räkna de lyckliga stunderna blott",
+      "artist": "Ulla Billquist",
+      "question": "Vem komponerade melodin som också hörs i det svenska filmdramat från 1944 med samma namn?",
+      "answer": "Jules Sylvain",
+      "choices": ["Jules Sylvain", "Kai Gullmar", "Nils Perne", "Thore Ehrling", "Gunnar Johansson"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/R%C3%A4kna_de_lyckliga_stunderna_blott",
+      "triviaComment": "Filmen hade premiär den 8 augusti 1944; i filmen framförs melodin av Britt Leonard."
+    },
+    {
+      "id": "sv40-chickery-chick-last-recording-orchestra",
+      "spotifyUri": "spotify:track:3wFVXuUFxaFOe5xEFuzGIp",
+      "title": "Chickery Chick",
+      "artist": "Ulla Billquist",
+      "question": "Vilken orkester medverkade vid sångerskans sista inspelning, gjord bara några dagar före hennes död?",
+      "answer": "Willard Ringstrands orkester",
+      "choices": ["Willard Ringstrands orkester", "Sven Arefeldts orkester", "Thore Ehrlings orkester", "Sune Waldimirs orkester", "Nisse Linds Hot-Trio"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Ulla_Billquist",
+      "triviaComment": "Inspelningen gjordes tre dagar före hennes död i juli 1946."
+    },
+    {
+      "id": "sv40-dancing-together-composition-year",
+      "spotifyUri": "spotify:track:5WxuCCYMkp5F26kQw0HSKC",
+      "title": "Dancing Together",
+      "artist": "Alice Babs",
+      "question": "Vilket år presenterade sångerskan sin första egna komposition?",
+      "answer": "1942",
+      "choices": ["1940", "1941", "1942", "1943", "1944"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Alice_Babs",
+      "triviaComment": "Biografin identifierar den som hennes första egna musikkomposition."
+    },
+    {
+      "id": "sv40-swing-fula-fluga-composer",
+      "spotifyUri": "spotify:track:2KyBIe16cIB0XvAy7cTVCE",
+      "title": "Swing, fula fluga, swing",
+      "artist": "Alice Babs",
+      "question": "Vem skrev musiken till jazznumret som förekommer i filmen En trallande jänta?",
+      "answer": "Kai Gullmar",
+      "choices": ["Kai Gullmar", "Jules Sylvain", "Nils Perne", "Thore Ehrling", "Gunnar Johansson"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/En_trallande_j%C3%A4nta",
+      "triviaComment": "Filmen hade premiär 1942 och innehåller flera nummer framförda av Alice Babs."
+    },
+    {
+      "id": "sv40-lat-mig-bli-med-radio-origin",
+      "spotifyUri": "spotify:track:36gsZ2SBNzFoPvnFW8UbHD",
+      "title": "Låt mig bli med i erat gäng",
+      "artist": "Alice Babs",
+      "question": "Vilket år började radioserien som senare också blev en film och revyserie?",
+      "answer": "1939",
+      "choices": ["1937", "1938", "1939", "1940", "1941"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/V%C3%A5rat_g%C3%A4ng_(film)",
+      "triviaComment": "Filmen med samma programnamn hade premiär 1942; Alice Babs framförde flera låtar i den."
+    },
+    {
+      "id": "sv40-pa-aterseende-discography-year",
+      "spotifyUri": "spotify:track:3HfRIptRroq4rbjUEbidDL",
+      "title": "På återseende",
+      "artist": "Ulla Billquist",
+      "question": "Vilket år anges för den här inspelningen i sångerskans urvalsdiskografi?",
+      "answer": "1945",
+      "choices": ["1942", "1943", "1944", "1945", "1946"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Ulla_Billquist",
+      "triviaComment": "Hennes karriär sträckte sig från de första Pathé-inspelningarna 1929 till 1946."
+    }
+  ]
+}

@@ -1,6 +1,26 @@
 export const XOR_KEY = "music-hobo-chess-demo-v1";
 export const QUESTION_SCHEMA_VERSION = 1;
 
+function normalizeText(value) {
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLocaleLowerCase("sv-SE")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+function identityLeaked(questionText, identity) {
+  const normalizedIdentity = normalizeText(identity);
+  if (!normalizedIdentity || normalizedIdentity.length < 3) return false;
+  const normalizedQuestion = ` ${normalizeText(questionText)} `;
+  return normalizedQuestion.includes(` ${normalizedIdentity} `);
+}
+
+function artistNames(artist) {
+  return artist.split(/\s*(?:,|&|\band\b|\bfeat\.?\b|\bwith\b)\s*/i).filter(Boolean);
+}
+
 export function validateCategory(category, sourceName = "question category") {
   const errors = [];
   const fail = (message) => errors.push(`${sourceName}: ${message}`);
@@ -21,6 +41,7 @@ export function validateCategory(category, sourceName = "question category") {
   }
 
   const ids = new Set();
+  const trackUris = new Set();
   for (const [index, question] of (Array.isArray(category.questions) ? category.questions : []).entries()) {
     const label = `questions[${index}]`;
     if (!question || typeof question !== "object" || Array.isArray(question)) {
@@ -30,12 +51,28 @@ export function validateCategory(category, sourceName = "question category") {
     for (const field of ["id", "title", "artist", "question", "answer"]) {
       if (typeof question[field] !== "string" || !question[field].trim()) fail(`${label}.${field} must be a non-empty string.`);
     }
+    if (category.questionMustHideIdentity === true && typeof question.question === "string") {
+      if (typeof question.title === "string" && identityLeaked(question.question, question.title)) {
+        fail(`${label}.question must not reveal the song title.`);
+      }
+      if (typeof question.artist === "string") {
+        for (const name of artistNames(question.artist)) {
+          if (identityLeaked(question.question, name)) {
+            fail(`${label}.question must not reveal the song artist.`);
+            break;
+          }
+        }
+      }
+    }
     if (typeof question.id === "string") {
       if (ids.has(question.id)) fail(`${label}.id must be unique within its category.`);
       ids.add(question.id);
     }
     if (typeof question.spotifyUri !== "string" || !/^spotify:track:[A-Za-z0-9]{22,23}$/.test(question.spotifyUri)) {
       fail(`${label}.spotifyUri must be a Spotify track URI.`);
+    } else {
+      if (trackUris.has(question.spotifyUri)) fail(`${label}.spotifyUri must be unique within its category.`);
+      trackUris.add(question.spotifyUri);
     }
     if (typeof question.triviaSourceUrl !== "string") {
       fail(`${label}.triviaSourceUrl must be an HTTPS URL.`);

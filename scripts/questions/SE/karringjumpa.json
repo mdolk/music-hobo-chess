@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "karringjumpa",
+  "language": "SE",
+  "title": "Kärringjumpa",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "workout-physical-video-gym",
+      "spotifyUri": "spotify:track:4ieIpNdaMOkZ6nn5ZaVIo8",
+      "title": "Physical",
+      "artist": "Olivia Newton-John",
+      "question": "I musikvideon från 1981 försöker huvudpersonen få män i en träningslokal att göra vad?",
+      "answer": "Gå ner i vikt genom att träna",
+      "choices": ["Gå ner i vikt genom att träna", "Lära sig steppdans", "Förbereda sig för en karatetävling", "Repetera en balett", "Öva inför en boxningsmatch"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Physical_(Olivia_Newton-John_song)",
+      "triviaComment": "Videon visar sångerskan leda ett gympass där männen först försöker gå ner i vikt."
+    },
+    {
+      "id": "workout-maniac-home-training",
+      "spotifyUri": "spotify:track:0QKfiqpEU4h9ycPSzIFwYe",
+      "title": "Maniac",
+      "artist": "Michael Sembello",
+      "question": "I filmen om en ung kvinna som drömmer om att bli professionell dansare, vilken sorts sekvens ackompanjerar låten?",
+      "answer": "En hemmaträning inför en dansaudition",
+      "choices": ["En hemmaträning inför en dansaudition", "En lång löptur genom New York", "En boxningsmatch inför publik", "En karaateleksion i en dojo", "En final i en danstävling"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Maniac_(Michael_Sembello_song)",
+      "triviaComment": "Låten skrevs om för att passa berättelsen om en dansare och används i ett montage av hennes hemmaträning."
+    },
+    {
+      "id": "workout-flashdance-dance-metaphor",
+      "spotifyUri": "spotify:track:5HR1T1Vr7P6tYqzEh0OiaL",
+      "title": "Flashdance... What a Feeling",
+      "artist": "Irene Cara",
+      "question": "Vad sade sångerskan att dansen skulle symbolisera i låttexten?",
+      "answer": "Att kunna nå sina mål i livet",
+      "choices": ["Att kunna nå sina mål i livet", "Att lämna en stad för gott", "Att vinna en idrottsturnering", "Att minnas en förlorad vän", "Att bli berömd över en natt"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Flashdance..._What_a_Feeling",
+      "triviaComment": "Irene Cara beskrev dansen som en metafor för att uppnå det man vill i livet."
+    },
+    {
+      "id": "workout-eye-of-the-tiger-punches",
+      "spotifyUri": "spotify:track:2HHtWyy5CgaQbC7XSoOb0e",
+      "title": "Eye of the Tiger",
+      "artist": "Survivor",
+      "question": "Vad inspirerade bandet när de utformade riffets ackordväxlingar?",
+      "answer": "Tidpunkterna för slagen i boxningsscener",
+      "choices": ["Tidpunkterna för slagen i boxningsscener", "Ljudet av en publik på en arena", "Takten från ett löpband", "Signalerna från en träningsklocka", "Rytmen i en marschorkester"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Eye_of_the_Tiger",
+      "triviaComment": "Riffet skrevs för Rocky III och skulle följa boxningsscenernas slag."
+    },
+    {
+      "id": "workout-gonna-fly-now-stairs",
+      "spotifyUri": "spotify:track:5dulYd9AKIprMoF837OTDb",
+      "title": "Gonna Fly Now",
+      "artist": "Bill Conti",
+      "question": "Hur många stentrappsteg springer huvudpersonen uppför i träningsmontaget?",
+      "answer": "72",
+      "choices": ["52", "62", "72", "82", "92"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Gonna_Fly_Now",
+      "triviaComment": "Rocky springer uppför de 72 trappstegen till Philadelphia Museum of Art."
+    },
+    {
+      "id": "workout-burning-heart-cold-war",
+      "spotifyUri": "spotify:track:2avaSeKHI5l4sLruVfLdi2",
+      "title": "Burning Heart",
+      "artist": "Survivor",
+      "question": "Vilken historisk konflikt speglas i textens motsättning mellan öst och väst?",
+      "answer": "Kalla kriget",
+      "choices": ["Kalla kriget", "Krimkriget", "Sjuårskriget", "Vietnamkriget", "Spanska inbördeskriget"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Burning_Heart_(song)",
+      "triviaComment": "Låtens öst-väst-kontrast anknyter till kalla kriget och återspeglas i filmens boxningsmatch."
+    },
+    {
+      "id": "workout-hearts-on-fire-billboard-review",
+      "spotifyUri": "spotify:track:5vI0C3TDTxySR6Oq8NWjE0",
+      "title": "Heart's on Fire",
+      "artist": "John Cafferty",
+      "question": "Vilken amerikansk musiktidning beskrev låten som högenergisk rock'n'roll med dunkande percussion?",
+      "answer": "Billboard",
+      "choices": ["Billboard", "Rolling Stone", "Cash Box", "NME", "Variety"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Heart%27s_on_Fire_(John_Cafferty_song)",
+      "triviaComment": "Billboards Nancy Ehrlich recenserade singeln i februari 1986."
+    },
+    {
+      "id": "workout-youre-the-best-karate-tournament",
+      "spotifyUri": "spotify:track:4zXa17K83Pp6N2yXdVc2sv",
+      "title": "You're the Best",
+      "artist": "Joe Esposito",
+      "question": "Vilket tävlingsmoment ackompanjerar låten i filmen från 1984?",
+      "answer": "All Valley-karatemästerskapet",
+      "choices": ["All Valley-karatemästerskapet", "En nationell danstävling", "En boxningsmatch i finalronden", "En skolorkesters audition", "En simtävling mellan skolor"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/You%27re_the_Best",
+      "triviaComment": "Låten används till montaget från All-Valley Karate Championships i The Karate Kid."
+    },
+    {
+      "id": "workout-breakdance-south-bronx",
+      "spotifyUri": "spotify:track:5Y11OSMr5hqiEu8ZJoXU17",
+      "title": "Breakdance",
+      "artist": "Irene Cara",
+      "question": "Vilken danskultur från sångerskans uppväxt i South Bronx inspirerade texten?",
+      "answer": "Hip-hop och breakdance",
+      "choices": ["Hip-hop och breakdance", "Disco och hustle", "Balett och modern dans", "Salsa och mambo", "Tapdans och stepp"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Breakdance_(song)",
+      "triviaComment": "Cara berättade att hon växte upp med unga dansare som utvecklade hiphop och breakdance i området."
+    },
+    {
+      "id": "workout-fame-tv-theme",
+      "spotifyUri": "spotify:track:0ryKcLwHBonJgSVvE0IblU",
+      "title": "Fame",
+      "artist": "Irene Cara",
+      "question": "Vilken funktion fick inspelningen senare i tv-sammanhang?",
+      "answer": "Signaturmelodi till en dramaserie",
+      "choices": ["Signaturmelodi till en dramaserie", "Vinjetten till en sportnyhetssändning", "Musik till en träningsvideo", "Signatur till ett frågesportprogram", "Vinjetten till en matlagningsserie"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Fame_(Irene_Cara_song)",
+      "triviaComment": "Inspelningen användes som signaturmelodi för tv-serien Fame under dess sändningsperiod 1982–1987."
+    },
+    {
+      "id": "workout-call-on-me-aerobics-video",
+      "spotifyUri": "spotify:track:1xNcBAoUw8Hz6LqK2jt4Ff",
+      "title": "Call on Me",
+      "artist": "Eric Prydz",
+      "question": "Vilken sorts träningspass visas i musikvideon?",
+      "answer": "Ett aerobicspass i grupp",
+      "choices": ["Ett aerobicspass i grupp", "En ensam löptur i skogen", "En boxningsmatch i en ring", "En styrketävling med skivstänger", "En balettlektion vid en stång"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Call_on_Me_(Eric_Prydz_song)",
+      "triviaComment": "Videon utspelar sig i en aerobicsklass där en man deltar tillsammans med flera kvinnor."
+    }
+  ]
+}

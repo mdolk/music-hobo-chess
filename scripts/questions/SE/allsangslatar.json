@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "allsangslatar",
+  "language": "SE",
+  "title": "Allsångslåtar",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "allsang-stockholm-i-mitt-hjarta-commission",
+      "spotifyUri": "spotify:track:7GW8gHSaruetBuMbRSdma9",
+      "title": "Stockholm i mitt hjärta",
+      "artist": "Lasse Berghagen",
+      "question": "Vem beställde en ny sång om huvudstaden inför sitt tillträde som landshövding 1992?",
+      "answer": "Ulf Adelsohn",
+      "choices": ["Ulf Adelsohn", "Carl Bildt", "Bengt Westerberg", "Bo Lundgren", "Ingvar Carlsson"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Stockholm_i_mitt_hj%C3%A4rta",
+      "triviaComment": "Visan blev senare signaturmelodi för ett välkänt sommarprogram från Skansen."
+    },
+    {
+      "id": "allsang-sjosala-vals-first-publication",
+      "spotifyUri": "spotify:track:5rTZToEwovN6JEBcPps7Ph",
+      "title": "Sjösala vals",
+      "artist": "Evert Taube",
+      "question": "I vilken dagstidning publicerades visan första gången, i juli 1931?",
+      "answer": "Söndagsnisse-Strix",
+      "choices": ["Söndagsnisse-Strix", "Dagens Nyheter", "Stockholms-Tidningen", "Svenska Dagbladet", "Aftonbladet"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Calle_Schewens_vals",
+      "triviaComment": "Den skrevs som ett inträdesprov till Pelarorden vid en sammankomst i skärgården."
+    },
+    {
+      "id": "allsang-teddy-first-recording",
+      "spotifyUri": "spotify:track:4HecwIfui1kQYNC2q2d1Mu",
+      "title": "Teddybjörnen Fredriksson",
+      "artist": "Lasse Berghagen",
+      "question": "Vem gjorde den första grammofoninspelningen av visan 1969?",
+      "answer": "Ann-Louise Hanson",
+      "choices": ["Ann-Louise Hanson", "Lill-Babs", "Siv Malmkvist", "Siw Malmkvist", "Lill Lindfors"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Teddybj%C3%B6rnen_Fredriksson",
+      "triviaComment": "Den handlar om hur ett barndomsminne förs vidare när en förälder ger sitt eget barn en nalle."
+    },
+    {
+      "id": "allsang-idas-sommarvisa-composer",
+      "spotifyUri": "spotify:track:5aOh8lUg7VVP1zzhPyUZkC",
+      "title": "Idas sommarvisa",
+      "artist": "Mimmi Kapell",
+      "question": "Vem komponerade melodin till sommarvisan från en film om en småländsk pojke?",
+      "answer": "Georg Riedel",
+      "choices": ["Georg Riedel", "Bengt Hallberg", "Håkan Norlén", "Jojje Wadenius", "Kjell Öhman"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Idas_sommarvisa",
+      "triviaComment": "Astrid Lindgren skrev texten, och Lena Wisborg sjöng den i rollen som Ida."
+    },
+    {
+      "id": "allsang-en-kvall-i-juni-place-written",
+      "spotifyUri": "spotify:track:6xYeTISkTw4S9K9hJgr1KJ",
+      "title": "En kväll i juni",
+      "artist": "Lasse Berghagen",
+      "question": "I vilken ort fick låtskrivaren inspiration till visan en midsommarkväll?",
+      "answer": "Svärdsjö",
+      "choices": ["Svärdsjö", "Rättvik", "Leksand", "Mora", "Falun"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/En_kv%C3%A4ll_i_juni",
+      "triviaComment": "Berättelsen låter en liten flickas dans väcka hennes morfars minnen av ungdomen."
+    },
+    {
+      "id": "allsang-dansen-pa-sunnano-first-publication",
+      "spotifyUri": "spotify:track:3orez8anlB9nkWyrFM18Km",
+      "title": "Dansen på Sunnanö",
+      "artist": "Evert Taube",
+      "question": "Var publicerades visan första gången den 5 april 1953?",
+      "answer": "Dagens Nyheter",
+      "choices": ["Dagens Nyheter", "Söndagsnisse-Strix", "Folket i Bild", "Stockholms-Tidningen", "Svenska Dagbladet"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Dansen_p%C3%A5_Sunnan%C3%B6",
+      "triviaComment": "Berättelsen skildrar en bal på ett pensionat och en dans med Eva Liljebäck."
+    },
+    {
+      "id": "allsang-visa-vid-midsommartid-writers",
+      "spotifyUri": "spotify:track:6FUIxtTbFaenb4gU1RnCiX",
+      "title": "Visa vid midsommartid",
+      "artist": "Margareta Kjellberg",
+      "question": "Vem skrev melodin till visan som först spelades in 1946?",
+      "answer": "Håkan Norlén",
+      "choices": ["Håkan Norlén", "Georg Riedel", "Rune Lindström", "Evert Taube", "Mats Paulson"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Visa_vid_midsommartid",
+      "triviaComment": "Rune Lindström skrev texten, och Margareta Kjellberg gjorde den första inspelningen."
+    },
+    {
+      "id": "allsang-fattig-bonddrang-film-role",
+      "spotifyUri": "spotify:track:7oDhs8wtgIlbncVNDDaYs6",
+      "title": "Fattig bonddräng",
+      "artist": "Tommy Körberg",
+      "question": "Vilken rollfigur sjunger visan i filmen från 1971?",
+      "answer": "Alfred",
+      "choices": ["Alfred", "Emil", "Anton", "Lina", "Krösa-Maja"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Fattig_bonddr%C3%A4ng",
+      "triviaComment": "Astrid Lindgren skrev texten och Georg Riedel komponerade musiken till filmen."
+    },
+    {
+      "id": "allsang-du-kare-lille-snickerbo-film",
+      "spotifyUri": "spotify:track:4xYJIzhY8nD7Rm8QT8D3au",
+      "title": "Du käre lille snickerbo",
+      "artist": "Jakob Hellman",
+      "question": "I vilken film sjunger huvudpersonen visan medan hans pappa jagar honom?",
+      "answer": "Nya hyss av Emil i Lönneberga",
+      "choices": ["Nya hyss av Emil i Lönneberga", "Emil i Lönneberga", "Än lever Emil i Lönneberga", "Emil och griseknoen", "Lotta på Bråkmakargatan"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Du_k%C3%A4re_lille_snickerbo",
+      "triviaComment": "Astrid Lindgren skrev texten till Georg Riedels musik för filmen från 1972."
+    },
+    {
+      "id": "allsang-den-blomstertid-first-title",
+      "spotifyUri": "spotify:track:22IQncqNtRqgbp8rh2Bv7m",
+      "title": "Den blomstertid nu kommer",
+      "artist": "Stockholms Kammarkör",
+      "question": "Under vilket namn trycktes sommarvisans text första gången 1694?",
+      "answer": "Sommar-Wisa",
+      "choices": ["Sommar-Wisa", "Vårens lovsång", "Jordens fruktbarhet", "Den svenska sommaren", "Psalm vid midsommar"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Den_blomstertid_nu_kommer",
+      "triviaComment": "Den sjungs ofta vid skolavslutningar och har en traditionell melodi med okänd upphovsperson."
+    }
+  ]
+}

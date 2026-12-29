@@ -2,29 +2,94 @@
   "language": "SE",
   "categories": [
     {
-      "id": "lat-ar-alla-kanner-igen",
-      "title": "Låtar alla känner igen",
-      "file": "lat-ar-alla-kanner-igen.json"
+      "id": "allsangslatar",
+      "title": "Allsångslåtar",
+      "file": "allsangslatar.json"
     },
     {
-      "id": "musik-for-film-och-tv",
-      "title": "Musik för film och tv",
-      "file": "musik-for-film-och-tv.json"
+      "id": "dansbandshits",
+      "title": "Dansbandshits",
+      "file": "dansbandshits.json"
     },
     {
-      "id": "popklassiker",
-      "title": "Popklassiker",
-      "file": "popklassiker.json"
+      "id": "disney-favoriter",
+      "title": "Disney-favoriter",
+      "file": "disney-favoriter.json"
     },
     {
-      "id": "rock-och-pop",
-      "title": "Rock och pop",
-      "file": "rock-och-pop.json"
+      "id": "eurovision",
+      "title": "Eurovision",
+      "file": "eurovision.json"
     },
     {
-      "id": "stora-refranger",
-      "title": "Stora refränger",
-      "file": "stora-refranger.json"
+      "id": "hastlatar",
+      "title": "Hästlåtar",
+      "file": "hastlatar.json"
+    },
+    {
+      "id": "karringjumpa",
+      "title": "Kärringjumpa",
+      "file": "karringjumpa.json"
+    },
+    {
+      "id": "sportlatar",
+      "title": "Sportlåtar",
+      "file": "sportlatar.json"
+    },
+    {
+      "id": "svenska-melodifestivalen",
+      "title": "Svenska melodifestivalen",
+      "file": "svenska-melodifestivalen.json"
+    },
+    {
+      "id": "svenska-tv-serier",
+      "title": "Svenska TV-serier",
+      "file": "svenska-tv-serier.json"
+    },
+    {
+      "id": "svenskt-1940-tal",
+      "title": "Svenskt 1940-tal",
+      "file": "svenskt-1940-tal.json"
+    },
+    {
+      "id": "svenskt-1950-tal",
+      "title": "Svenskt 1950-tal",
+      "file": "svenskt-1950-tal.json"
+    },
+    {
+      "id": "svenskt-1960-tal",
+      "title": "Svenskt 1960-tal",
+      "file": "svenskt-1960-tal.json"
+    },
+    {
+      "id": "svenskt-1970-tal",
+      "title": "Svenskt 1970-tal",
+      "file": "svenskt-1970-tal.json"
+    },
+    {
+      "id": "svenskt-1980-tal",
+      "title": "Svenskt 1980-tal",
+      "file": "svenskt-1980-tal.json"
+    },
+    {
+      "id": "svenskt-1990-tal",
+      "title": "Svenskt 1990-tal",
+      "file": "svenskt-1990-tal.json"
+    },
+    {
+      "id": "svenskt-2000-tal",
+      "title": "Svenskt 2000-tal",
+      "file": "svenskt-2000-tal.json"
+    },
+    {
+      "id": "svenskt-2010-tal",
+      "title": "Svenskt 2010-tal",
+      "file": "svenskt-2010-tal.json"
+    },
+    {
+      "id": "svenskt-2020-tal",
+      "title": "Svenskt 2020-tal",
+      "file": "svenskt-2020-tal.json"
     }
   ]
 }

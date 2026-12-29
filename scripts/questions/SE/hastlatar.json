@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "hastlatar",
+  "language": "SE",
+  "title": "Hästlåtar",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "horse-min-ponny-music-play-age",
+      "spotifyUri": "spotify:track:17C6B4nr5REW4tWOr23ejy",
+      "title": "Min ponny",
+      "artist": "Gullan Bornemark",
+      "question": "För barn från vilken ålder startade låtskrivaren sin musiklek i Malmö 1952?",
+      "answer": "Fyra år",
+      "choices": ["Fyra år", "Två år", "Tre år", "Fem år", "Sju år"],
+      "triviaSourceUrl": "https://www.rabensjogren.se/forfattare-illustratorer/gullan-bornemark",
+      "triviaComment": "Författarprofilen beskriver hur hennes musiklek för barn blev hennes livsuppgift."
+    },
+    {
+      "id": "horse-min-hast-har-blivit-sjuk-album-chart",
+      "spotifyUri": "spotify:track:1rt5RloXDbirnv1lUxXpi0",
+      "title": "Min häst har blivit sjuk",
+      "artist": "Ola Magnell",
+      "question": "Albumet där visan gavs ut 1975 låg etta på den svenska albumlistan hur länge?",
+      "answer": "Två veckor",
+      "choices": ["Två veckor", "En vecka", "Fyra veckor", "Sex veckor", "Tio veckor"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Nya_perspektiv",
+      "triviaComment": "Det var artistens andra studioalbum och innehöll tio spår."
+    },
+    {
+      "id": "horse-en-hast-utan-namn-original-songwriter",
+      "spotifyUri": "spotify:track:2h66ji2THW6PVAMkCIraX9",
+      "title": "En häst utan namn",
+      "artist": "Family Four",
+      "question": "Vilken låtskrivare stod bakom originalkompositionen som senare fick svensk text?",
+      "answer": "Dewey Bunnell",
+      "choices": ["Dewey Bunnell", "Gerry Beckley", "Dan Peek", "Beppe Wolgers", "Berndt Öst"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/A_Horse_with_No_Name",
+      "triviaComment": "Den svenska översättningen finns på popgruppens album från 1972."
+    },
+    {
+      "id": "horse-wildfire-story-setting",
+      "spotifyUri": "spotify:track:737c89v3Zdit8EUyNJ7KeS",
+      "title": "Wildfire",
+      "artist": "Michael Murphey",
+      "question": "I vilken amerikansk delstat utspelar sig berättelsen om kvinnan som ger sig ut i snöstormen?",
+      "answer": "Nebraska",
+      "choices": ["Nebraska", "Texas", "Arizona", "Oklahoma", "Montana"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Wildfire_(Michael_Martin_Murphey_song)",
+      "triviaComment": "Låtskrivaren sade att hela berättelsen kom till honom som en dröm."
+    },
+    {
+      "id": "horse-tennessee-stud-flood-year",
+      "spotifyUri": "spotify:track:4zN1BHI2AxHsQdvCjzOhAn",
+      "title": "Tennessee Stud",
+      "artist": "Jimmy Driftwood",
+      "question": "Vilket år inträffade storfloden som markerar slutet på berättelsen?",
+      "answer": "1844",
+      "choices": ["1844", "1812", "1825", "1861", "1890"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Tennessee_Stud",
+      "triviaComment": "Sångens berättelse sträcker sig över mer än tjugo år."
+    },
+    {
+      "id": "horse-chestnut-mare-source-play",
+      "spotifyUri": "spotify:track:14tdsr2ZBQwPqW7UwfowyB",
+      "title": "Chestnut Mare",
+      "artist": "The Byrds",
+      "question": "Vilken norsk pjäs låg löst till grund för musikalen där låten först var tänkt att ingå?",
+      "answer": "Peer Gynt",
+      "choices": ["Peer Gynt", "Ett dockhem", "Hedda Gabler", "Brand", "Vildanden"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Chestnut_Mare",
+      "triviaComment": "Musikalen Gene Tryp blev aldrig uppförd, så låten gavs i stället ut på album."
+    },
+    {
+      "id": "horse-heavy-horses-coming-genre",
+      "spotifyUri": "spotify:track:3Ki1XRwvSJ9UREfeFldVdB",
+      "title": "Heavy Horses",
+      "artist": "Jethro Tull",
+      "question": "Vilken musikstil beskrev låtskrivaren som den kommande efter punkens era?",
+      "answer": "Synth-pop",
+      "choices": ["Synth-pop", "Disco", "Grunge", "New wave", "Heavy metal"],
+      "triviaSourceUrl": "https://www.loudersound.com/features/ian-anderson-s-favourite-jethro-tull-songs",
+      "triviaComment": "Han beskrev låtens tema som en betraktelse över hur maskiner ersatte arbetshästar."
+    },
+    {
+      "id": "horse-run-for-the-roses-premiere-university",
+      "spotifyUri": "spotify:track:7lFy3n6Ljb9rFKGEuyHHlO",
+      "title": "Run for the Roses",
+      "artist": "Dan Fogelberg",
+      "question": "Vid vilket universitet låg byggnaden där sången uruppfördes inför Kentucky Derby 1980?",
+      "answer": "University of Louisville",
+      "choices": ["University of Louisville", "University of Kentucky", "Vanderbilt University", "University of Tennessee", "University of Alabama"],
+      "triviaSourceUrl": "https://www.uoflnews.com/post/uofltoday/uofls-red-barn-marks-50-years-as-student-hub/",
+      "triviaComment": "Premiären ägde rum i universitetets Red Barn, under en Derby-sändning."
+    },
+    {
+      "id": "horse-strawberry-roan-protagonist-job",
+      "spotifyUri": "spotify:track:2RmDkn23XnbpHs24T1Tf05",
+      "title": "The Strawberry Roan",
+      "artist": "Paul Hamblin",
+      "question": "Vad arbetade berättarjaget med innan han mötte sin överman?",
+      "answer": "Han tämjde hästar",
+      "choices": ["Han tämjde hästar", "Han vallade får", "Han körde diligens", "Han arbetade i en gruva", "Han drev en saloon"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/The_Strawberry_Roan_(song)",
+      "triviaComment": "Den berömda cowboyvisan började som en dikt med en annan titel."
+    },
+    {
+      "id": "horse-pretty-little-horses-early-publication",
+      "spotifyUri": "spotify:track:1r6bo6OU21b7fXV58PpPu1",
+      "title": "All the Pretty Little Horses",
+      "artist": "Pete Seeger",
+      "question": "Vem sjunger vaggvisan i den tidiga publicerade versionen från 1903?",
+      "answer": "En liten flicka till sin lillebror",
+      "choices": ["En liten flicka till sin lillebror", "En mor till sin dotter", "En pojke till sin syster", "En farmor till sitt barnbarn", "En kör till en sovande kung"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/All_the_Pretty_Little_Horses",
+      "triviaComment": "Den tidiga versionen trycktes i en berättelse för barnträdgårdar."
+    },
+    {
+      "id": "horse-camptown-races-melody-reuse",
+      "spotifyUri": "spotify:track:43zWhMhLFqE02gAtiDN3ua",
+      "title": "Camptown Races",
+      "artist": "Dave Brubeck",
+      "question": "Vad användes den populära melodin senare till enligt Song of America?",
+      "answer": "En politisk kampanjsång",
+      "choices": ["En politisk kampanjsång", "En nationalsång", "En militärmarsch", "En kyrkopsalm", "En operett"],
+      "triviaSourceUrl": "https://songofamerica.net/song/camptown-races/",
+      "triviaComment": "Stephen Foster skrev visan och publicerade den 1850 i Plantation Melodies."
+    }
+  ]
+}

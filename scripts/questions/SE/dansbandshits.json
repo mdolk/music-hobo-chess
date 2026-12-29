@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "dansbandshits",
+  "language": "SE",
+  "title": "Dansbandshits",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "dansband-leende-meter-change",
+      "spotifyUri": "spotify:track:4FOhTy0LCaIQ9e27cpUE7I",
+      "title": "Leende guldbruna ögon",
+      "artist": "Vikingarna",
+      "question": "Vilken förändring av taktarten gjordes i den svenska dansbandsversionen jämfört med den ursprungliga melodin?",
+      "answer": "Från tretakt till fyrtakt",
+      "choices": ["Från tretakt till fyrtakt", "Från fyrtakt till tretakt", "Från tvåtakt till tretakt", "Från fyrtakt till tvåtakt", "Ingen taktartsändring gjordes"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Beautiful,_Beautiful_Brown_Eyes",
+      "triviaComment": "Den svenska dansbandsstandarden arrangerades i fyrtakt, till skillnad från originalets tretakt."
+    },
+    {
+      "id": "dansband-de-sista-bside",
+      "spotifyUri": "spotify:track:0pE865GpZhnAw0yeFvyRKM",
+      "title": "De sista ljuva åren",
+      "artist": "Lasse Stefanz & Christina Lindberg",
+      "question": "På vilken sida av skivan gavs duetten ursprungligen ut?",
+      "answer": "B-sidan",
+      "choices": ["A-sidan", "B-sidan", "Som en fristående maxisingel", "Endast på ett samlingsalbum", "Som en instrumental bonusversion"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/De_sista_ljuva_%C3%A5ren",
+      "triviaComment": "Trots att den först låg på en B-sida blev inspelningen ett långlivat Svensktoppen-fenomen."
+    },
+    {
+      "id": "dansband-margareta-karlskoga",
+      "spotifyUri": "spotify:track:3KDLyp0cMrWeEZI1PTHYm5",
+      "title": "Jag vill vara din, Margareta",
+      "artist": "Sten & Stanley",
+      "question": "I vilken svensk stad bodde kvinnan som låtskrivaren skrev sången till?",
+      "answer": "Karlskoga",
+      "choices": ["Karlskoga", "Karlstad", "Kristinehamn", "Örebro", "Kumla"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Jag_vill_vara_din,_Margareta",
+      "triviaComment": "Jan-Eric Karlzon skrev sången till en verklig Margareta som då bodde i Karlskoga."
+    },
+    {
+      "id": "dansband-tva-morka-chart-weeks",
+      "spotifyUri": "spotify:track:2hbEANVMzwrOparPvTy8iW",
+      "title": "Två mörka ögon",
+      "artist": "Sven-Ingvars",
+      "question": "Hur många veckor låg låten på Svensktoppen under sin långa listperiod?",
+      "answer": "71 veckor",
+      "choices": ["21 veckor", "41 veckor", "51 veckor", "71 veckor", "91 veckor"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Tv%C3%A5_m%C3%B6rka_%C3%B6gon_(s%C3%A5ng)",
+      "triviaComment": "Listperioden sträckte sig från november 1991 till juni 1993."
+    },
+    {
+      "id": "dansband-grat-poll-award",
+      "spotifyUri": "spotify:track:4UOyU7W9EiEyQrXdvhNmP2",
+      "title": "Gråt inga tårar",
+      "artist": "Thorleifs",
+      "question": "Vilken utmärkelse fick låten i en Sveriges Radio P4-omröstning år 2000?",
+      "answer": "1900-talets största dansbandslåt",
+      "choices": ["1900-talets största dansbandslåt", "Årtiondets bästa schlagerballad", "Sveriges mest spelade sommarlåt", "Årets främsta debutlåt", "Århundradets bästa filmmelodi"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Gr%C3%A5t_inga_t%C3%A5rar",
+      "triviaComment": "Lyssnarna röstade fram låten som 1900-talets största dansbandslåt."
+    },
+    {
+      "id": "dansband-blue-hawaii-competition",
+      "spotifyUri": "spotify:track:18j5YyQgSMpF5DrgUrtFt7",
+      "title": "Till mitt eget Blue Hawaii",
+      "artist": "Vikingarna",
+      "question": "Vilken musiktävling vann låten hösten 1989?",
+      "answer": "Hänts meloditävling",
+      "choices": ["Hänts meloditävling", "Svensktoppen nästa", "Melodifestivalen", "Eurovision Song Contest", "Norrlands dansbandsfestival"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Till_mitt_eget_Blue_Hawaii",
+      "triviaComment": "Segern i Hänts meloditävling kom i oktober 1989, före låtens långa Svensktoppen-period."
+    },
+    {
+      "id": "dansband-kan-man-chart-entry",
+      "spotifyUri": "spotify:track:78iq6Ok02LAIqB4Ca9mF8V",
+      "title": "Kan man älska nå'n på avstånd?",
+      "artist": "Vikingarna",
+      "question": "Vilken placering fick melodin redan när den gick in på Svensktoppen i augusti 1998?",
+      "answer": "Första plats",
+      "choices": ["Första plats", "Andra plats", "Tredje plats", "Femte plats", "Tionde plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Kan_man_%C3%A4lska_n%C3%A5%27n_p%C3%A5_avst%C3%A5nd%3F",
+      "triviaComment": "Den kom direkt in som etta och låg kvar där i 25 veckor i följd."
+    },
+    {
+      "id": "dansband-pepparn-town-outlier",
+      "spotifyUri": "spotify:track:5wGJ5BU30eARtaFccmzoCL",
+      "title": "Dra dit pepparn växer",
+      "artist": "Sten & Stanley",
+      "question": "Vilken av dessa orter nämns inte bland platserna i sångens otrohetsanklagelse?",
+      "answer": "Västerås",
+      "choices": ["Landskrona", "Växjö", "Lund", "Östersund", "Västerås"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Dra_dit_pepparn_v%C3%A4xer",
+      "triviaComment": "Texten räknar upp Landskrona, Karlskrona, Växjö, Lund och Östersund."
+    },
+    {
+      "id": "dansband-liten-angel-relationship",
+      "spotifyUri": "spotify:track:3fMGFM0n3u3qSatKbX4Dp4",
+      "title": "En liten ängel",
+      "artist": "Thorleifs",
+      "question": "Vilken familjerelation står i centrum för sångens berättelse?",
+      "answer": "Mellan en far och hans dotter",
+      "choices": ["Mellan en far och hans dotter", "Mellan två bröder", "Mellan en mor och hennes son", "Mellan två barndomsvänner", "Mellan en lärare och en elev"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/En_liten_%C3%A4ngel_(s%C3%A5ng)",
+      "triviaComment": "Sångaren tog hjälp av sin egen dotter vid ett framförande för att visa relationen i texten."
+    },
+    {
+      "id": "dansband-varldens-radio-theme",
+      "spotifyUri": "spotify:track:3EKx0B9NcM7LiPJDCOsUXP",
+      "title": "Världens lyckligaste par",
+      "artist": "Lasse Stefanz & Lotta Engberg",
+      "question": "Vilket radioprogram använde låtens intro som signaturmelodi?",
+      "answer": "Dansgolvet i P4 Jönköping",
+      "choices": ["Dansgolvet i P4 Jönköping", "Svensktoppen i P4 Stockholm", "P4 Extra i Malmö", "Rally i P3 Göteborg", "Ring så spelar vi i P4 Umeå"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/V%C3%A4rldens_lyckligaste_par",
+      "triviaComment": "Introt användes som signatur för Sveriges Radio P4 Jönköpings dansbandsprogram Dansgolvet."
+    }
+  ]
+}

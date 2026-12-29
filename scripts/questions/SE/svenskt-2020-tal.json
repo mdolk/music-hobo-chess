@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "svenskt-2020-tal",
+  "language": "SE",
+  "title": "Svenskt 2020-tal",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "sv20-svag-chart-weeks",
+      "spotifyUri": "spotify:track:4SS4YfDAEQG0fZAe1xfgn3",
+      "title": "Svag",
+      "artist": "Victor Leksell",
+      "question": "Hur många icke sammanhängande veckor låg singeln etta på den svenska listan?",
+      "answer": "14 veckor",
+      "choices": ["6 veckor", "9 veckor", "12 veckor", "14 veckor", "18 veckor"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Svag",
+      "triviaComment": "Singeln släpptes i januari 2020 efter ett uppskattat framträdande på Musikhjälpen månaden före."
+    },
+    {
+      "id": "sv20-hold-me-closer-melfest-points",
+      "spotifyUri": "spotify:track:697bFWgzBRm6bmnYWd8GyD",
+      "title": "Hold Me Closer",
+      "artist": "Cornelia Jakobs",
+      "question": "Hur många poäng fick vinnaren i Melodifestivalen 2022?",
+      "answer": "146 poäng",
+      "choices": ["112 poäng", "128 poäng", "146 poäng", "163 poäng", "181 poäng"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Hold_Me_Closer_(Cornelia_Jakobs_song)",
+      "triviaComment": "Samma bidrag kom senare fyra i Eurovisionfinalen i Turin."
+    },
+    {
+      "id": "sv20-tattoo-eurovision-history",
+      "spotifyUri": "spotify:track:1DmW5Ep6ywYwxc2HMT5BG6",
+      "title": "Tattoo",
+      "artist": "Loreen",
+      "question": "Vilken historisk bedrift blev sångerskan först med efter Eurovisionsegern 2023?",
+      "answer": "Att bli den första kvinnan att vinna tävlingen två gånger",
+      "choices": ["Att bli den första kvinnan att vinna tävlingen två gånger", "Att vinna tävlingen tre år i följd", "Att vinna med två olika länder", "Att vinna som yngsta soloartist", "Att få högsta poäng från både jury och publik tre gånger"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Tattoo_(Loreen_song)",
+      "triviaComment": "Segern i Liverpool gav Sverige landets sjunde förstaplats i tävlingen."
+    },
+    {
+      "id": "sv20-voices-melfest-score",
+      "spotifyUri": "spotify:track:5zxZ7M4RgWZUHlMEwac8vt",
+      "title": "Voices",
+      "artist": "Tusse",
+      "question": "Hur många poäng fick vinnaren i Melodifestivalen 2021?",
+      "answer": "175 poäng",
+      "choices": ["139 poäng", "157 poäng", "175 poäng", "191 poäng", "204 poäng"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Voices_(Tusse_song)",
+      "triviaComment": "Bidraget fick flest poäng från både tittarna och den internationella juryn."
+    },
+    {
+      "id": "sv20-unforgettable-eurovision-placement",
+      "spotifyUri": "spotify:track:5L8C1PZGCpZf8STcN79H5j",
+      "title": "Unforgettable",
+      "artist": "Marcus & Martinus",
+      "question": "Vilken placering fick Sveriges bidrag i Eurovisionfinalen 2024?",
+      "answer": "Nionde plats",
+      "choices": ["Tredje plats", "Femte plats", "Sjunde plats", "Nionde plats", "Tolfte plats"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Unforgettable_(Marcus_%26_Martinus_song)",
+      "triviaComment": "Tvillingduon vann Melodifestivalen och fick 174 poäng i finalen i Malmö."
+    },
+    {
+      "id": "sv20-bara-bada-bastu-dialect",
+      "spotifyUri": "spotify:track:2gThkoApt6B7ajBWZRLAVv",
+      "title": "Bara bada bastu",
+      "artist": "KAJ",
+      "question": "Vilken finlandssvensk dialekt präglar texten?",
+      "answer": "Vörådialekt",
+      "choices": ["Vörådialekt", "Åländska", "Helsingforssvenska", "Skånska", "Gästrikemål"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Bara_bada_bastu",
+      "triviaComment": "Texten innehåller också några finska ord och hyllar bastukulturen."
+    },
+    {
+      "id": "sv20-en-sang-av-rosor-songwriters",
+      "spotifyUri": "spotify:track:07lrQgjirEbzcbIDghngJa",
+      "title": "En säng av rosor",
+      "artist": "Darin",
+      "question": "Vilka två personer skrev låten tillsammans?",
+      "answer": "Darin och Peter Kvint",
+      "choices": ["Darin och Peter Kvint", "Darin och Jörgen Elofsson", "Darin och Fredrik Kempe", "Darin och Andreas Carlsson", "Darin och Thomas G:son"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/En_s%C3%A4ng_av_rosor",
+      "triviaComment": "Singeln släpptes i februari 2020 och gick in på Svensktoppen samma månad."
+    },
+    {
+      "id": "sv20-cant-tame-her-video-location",
+      "spotifyUri": "spotify:track:1G1kKHczSz6Xqv5dCmtkL4",
+      "title": "Can't Tame Her",
+      "artist": "Zara Larsson",
+      "question": "I vilken europeisk stad spelades musikvideon in?",
+      "answer": "Prag",
+      "choices": ["Prag", "Budapest", "Warszawa", "Wien", "Köpenhamn"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Can%27t_Tame_Her",
+      "triviaComment": "Singeln från 2023 var först ut från albumet Venus."
+    },
+    {
+      "id": "sv20-gamora-title-origin",
+      "spotifyUri": "spotify:track:2Gd0oV24QsH0zb9nKFx7s5",
+      "title": "Gamora",
+      "artist": "Hov1 feat. Einár",
+      "question": "Vilken sorts fiktiv figur gav låten dess titel?",
+      "answer": "En figur från en serietidning",
+      "choices": ["En figur från en serietidning", "En hjälte ur nordisk mytologi", "En rollfigur från en svensk tv-serie", "En figur ur en datorspelsserie", "En person ur en roman"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Barn_av_v%C3%A5r_tid",
+      "triviaComment": "Singeln med en gästande rappare kom 2021 från albumet Barn av vår tid."
+    },
+    {
+      "id": "sv20-ge-upp-igen-chart-peak",
+      "spotifyUri": "spotify:track:5IONrCRMaQomlgoKpIoI8O",
+      "title": "Ge upp igen",
+      "artist": "Miriam Bryant & Yasin",
+      "question": "Vilken placering nådde samarbetet som högst på den svenska singellistan?",
+      "answer": "Första plats",
+      "choices": ["Första plats", "Andra plats", "Tredje plats", "Femte plats", "Åttonde plats"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Miriam_Bryant",
+      "triviaComment": "Duetten släpptes 2020 och var en av sångerskans singelettor."
+    },
+    {
+      "id": "sv20-mitten-av-september-album",
+      "spotifyUri": "spotify:track:7jjLKYImKi4sXsvPKwLoRq",
+      "title": "Mitten av september",
+      "artist": "Hov1",
+      "question": "Från vilket album hämtades singeln som toppade den svenska listan 2020?",
+      "answer": "Montague",
+      "choices": ["Montague", "Vindar på Mars", "Barn av vår tid", "Gudarna på Västerbron", "Jag önskar jag brydde mig mer"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Hov1",
+      "triviaComment": "Albumet gavs ut i januari 2020 och blev gruppens fjärde studioalbum."
+    }
+  ]
+}

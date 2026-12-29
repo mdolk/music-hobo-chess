@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "svenskt-1980-tal",
+  "language": "SE",
+  "title": "Svenskt 1980-tal",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "sv80-sommartider-chart-position",
+      "spotifyUri": "spotify:track:1d1BeKPNgaQ36wcxGqnfU3",
+      "title": "Sommartider",
+      "artist": "Gyllene Tider",
+      "question": "Vilken placering nådde originalsingeln på den svenska singellistan?",
+      "answer": "Sjätte plats",
+      "choices": ["Första plats", "Tredje plats", "Sjätte plats", "Nionde plats", "Tolfte plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Sommartider",
+      "triviaComment": "Singeln gavs ut sommaren 1982 och återlanserades senare under årtiondet."
+    },
+    {
+      "id": "sv80-nar-vi-tva-blir-en-chart-run",
+      "spotifyUri": "spotify:track:2EKzS2s2VKnbQ7jxyk2WHi",
+      "title": "När vi två blir en",
+      "artist": "Gyllene Tider",
+      "question": "Hur många veckor låg singeln etta på den svenska singellistan?",
+      "answer": "16 veckor",
+      "choices": ["6 veckor", "10 veckor", "12 veckor", "16 veckor", "20 veckor"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/N%C3%A4r_vi_tv%C3%A5_blir_en",
+      "triviaComment": "Per Gessle skrev låten, och Göran Fritzson skapade det karaktäristiska orgelintrot och hooken."
+    },
+    {
+      "id": "sv80-framling-jury-count",
+      "spotifyUri": "spotify:track:17zFOtbuquEAAxSttpfWWl",
+      "title": "Främling",
+      "artist": "Carola Häggkvist",
+      "question": "Hur många jurygrupper gav bidraget högsta poäng i Melodifestivalen 1983?",
+      "answer": "11 jurygrupper",
+      "choices": ["5 jurygrupper", "7 jurygrupper", "9 jurygrupper", "11 jurygrupper", "12 jurygrupper"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Fr%C3%A4mling_(s%C3%A5ng)",
+      "triviaComment": "Lasse Holm och Monica Forsberg skrev bidraget, som också kom trea i Eurovisionfinalen."
+    },
+    {
+      "id": "sv80-diggi-loo-eurovision-points",
+      "spotifyUri": "spotify:track:4NzirQ4BrNkVaPEla2ipG4",
+      "title": "Diggi-Loo Diggi-Ley",
+      "artist": "Herreys",
+      "question": "Hur många poäng fick det svenska bidraget när det vann Eurovision 1984?",
+      "answer": "145 poäng",
+      "choices": ["112 poäng", "128 poäng", "137 poäng", "145 poäng", "156 poäng"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Herreys",
+      "triviaComment": "Bröderna Per, Richard och Louis Herrey representerade Sverige i tävlingen."
+    },
+    {
+      "id": "sv80-bra-vibrationer-eurovision-place",
+      "spotifyUri": "spotify:track:0FSlaiuv4eBrrjz05jpxz6",
+      "title": "Bra vibrationer",
+      "artist": "Kikki Danielsson",
+      "question": "Vilken placering fick Sveriges bidrag i Eurovisionfinalen 1985?",
+      "answer": "Tredje plats",
+      "choices": ["Första plats", "Andra plats", "Tredje plats", "Femte plats", "Åttonde plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Bra_vibrationer_(s%C3%A5ng)",
+      "triviaComment": "Finalen hölls i Göteborg och bidraget fick sammanlagt 103 poäng."
+    },
+    {
+      "id": "sv80-just-nu-eurovision-place",
+      "spotifyUri": "spotify:track:5hgoRnFr53BMRdW90PnIoY",
+      "title": "Just nu!",
+      "artist": "Tomas Ledin",
+      "question": "Vilken placering fick Sveriges bidrag i Eurovisionfinalen i Haag?",
+      "answer": "Tionde plats",
+      "choices": ["Andra plats", "Femte plats", "Sjunde plats", "Tionde plats", "Fjortonde plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Just_nu!",
+      "triviaComment": "Det svenska bidraget vann Melodifestivalen 1980 och fick 47 poäng i Haag."
+    },
+    {
+      "id": "sv80-vill-ha-dej-sales",
+      "spotifyUri": "spotify:track:1ecJdAizaDklfgCVtEUQsG",
+      "title": "Vill ha dej",
+      "artist": "Freestyle",
+      "question": "Ungefär hur många exemplar sålde singeln enligt den svenska låtartikeln?",
+      "answer": "Över 300 000",
+      "choices": ["Över 30 000", "Över 100 000", "Över 200 000", "Över 300 000", "Över 500 000"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Vill_ha_dej",
+      "triviaComment": "Freestyles EP med låten kom 1981 och toppade den svenska singellistan."
+    },
+    {
+      "id": "sv80-ooa-hela-natten-creation",
+      "spotifyUri": "spotify:track:2pa73fbZD7ltJ09AB0Teox",
+      "title": "Ooa hela natten",
+      "artist": "Attack",
+      "question": "Vilket hjälpmedel användes som bakgrund när låtskrivarna improviserade fram låten?",
+      "answer": "En trummaskin",
+      "choices": ["En trummaskin", "En bandspelare", "En metronom", "En syntbas", "En rytmbox"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Ooa_hela_natten",
+      "triviaComment": "Det humoristiska infallet blev en singelhit 1981 och sålde omkring 70 000 exemplar."
+    },
+    {
+      "id": "sv80-neverending-love-original-title",
+      "spotifyUri": "spotify:track:76tqQy0jGPC7lwaVk1Ndgz",
+      "title": "Neverending Love",
+      "artist": "Roxette",
+      "question": "Vilken svensk titel hade låten när den först skrevs före den engelska texten?",
+      "answer": "Svarta glas",
+      "choices": ["Svarta glas", "Blåa nätter", "Vita lögner", "Sista chansen", "Sommarljus"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Neverending_Love",
+      "triviaComment": "Den gavs ut 1986 som den svenska duons första singel."
+    },
+    {
+      "id": "sv80-sommaren-ar-kort-chart-context",
+      "spotifyUri": "spotify:track:2W7tzqjAPXG97RthXx6pNR",
+      "title": "Sommaren är kort",
+      "artist": "Tomas Ledin",
+      "question": "På vilken plats låg låten på den sista Svensktoppslistan innan programmet först lades ned?",
+      "answer": "Sjunde plats",
+      "choices": ["Tredje plats", "Femte plats", "Sjunde plats", "Nionde plats", "Tionde plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Sommaren_%C3%A4r_kort",
+      "triviaComment": "Singeln släpptes 1982 och klättrade från tionde till sjunde plats under fyra veckor på Svensktoppen."
+    }
+  ]
+}

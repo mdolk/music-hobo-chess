@@ -65,6 +65,7 @@ Each source category is one UTF-8 JSON file in `scripts/questions/<LANGUAGE>/<ca
 | `categoryId` | string | Unique lowercase identifier made of letters, numbers, and hyphens. It must match the source filename without `.json`. |
 | `language` | string | Two-letter uppercase language code matching the directory, for example `SE`. |
 | `title` | string | Category name displayed beside the board row. |
+| `questionMustHideIdentity` | boolean (optional) | If `true`, the validator rejects question prompts containing the corresponding song title or artist name. Use this for spoiler-free clue categories. |
 | `questions` | array | At least 10 question objects; each question ID must be unique within its category. |
 
 Each object in `questions` has the following fields:

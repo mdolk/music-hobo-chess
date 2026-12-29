@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "sportlatar",
+  "language": "SE",
+  "title": "Sportlåtar",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "sport-nar-vi-graver-guld-world-cup-place",
+      "spotifyUri": "spotify:track:3iAJRvvn8pywXZtvBNNP71",
+      "title": "När vi gräver guld i USA",
+      "artist": "Glenmark Eriksson Strömstedt",
+      "question": "Vilken placering tog Sveriges herrlandslag i turneringen som sången skrevs för?",
+      "answer": "Tredje plats",
+      "choices": ["Första plats", "Andra plats", "Tredje plats", "Fjärde plats", "Femte plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/N%C3%A4r_vi_gr%C3%A4ver_guld_i_USA",
+      "triviaComment": "Trion skrev låten som kampsång till herrarnas världsmästerskap 1994."
+    },
+    {
+      "id": "sport-den-glider-in-goal-scorer",
+      "spotifyUri": "spotify:track:1vbaVUGd4mAwJRYZZC5IPS",
+      "title": "Den glider in",
+      "artist": "Tre Kronor & Nick Borgen",
+      "question": "Vem gjorde Sveriges avgörande mål mot Kanada i VM-finalen som inspirerade låtens titel?",
+      "answer": "Nils Nilsson",
+      "choices": ["Nils Nilsson", "Ulf Sterner", "Sven Tumba", "Lars-Eric Lundvall", "Anders Andersson"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Den_glider_in",
+      "triviaComment": "Titeln anspelar på Lennart Hylands klassiska radioreferat från 1962."
+    },
+    {
+      "id": "sport-mera-mal-tournament-host",
+      "spotifyUri": "spotify:track:08oSaHoJ7jrFv1kd74ZRT2",
+      "title": "Mera mål",
+      "artist": "Markoolio",
+      "question": "I vilka två länder spelades fotbolls-EM där låten fungerade som inofficiell svensk kampsång?",
+      "answer": "Belgien och Nederländerna",
+      "choices": ["Belgien och Nederländerna", "Tyskland och Schweiz", "Frankrike och Spanien", "Portugal och Grekland", "England och Skottland"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Mera_m%C3%A5l",
+      "triviaComment": "Turneringen ägde rum år 2000 och sången toppade den svenska singellistan."
+    },
+    {
+      "id": "sport-in-med-bollen-tommy-soderberg",
+      "spotifyUri": "spotify:track:6hyZFHw6G9GIhKLiN3Xj6j",
+      "title": "In med bollen",
+      "artist": "Markoolio",
+      "question": "Vilken svensk förbundskapten medverkade själv på inspelningen?",
+      "answer": "Tommy Söderberg",
+      "choices": ["Tommy Söderberg", "Lars Lagerbäck", "Georg Ericson", "Sven-Göran Eriksson", "Olle Nordin"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/In_med_bollen",
+      "triviaComment": "Shirley Clamp sjöng kör och låten blev den officiella kampsången inför EM 2004."
+    },
+    {
+      "id": "sport-vi-ar-pa-gang-chart-peak",
+      "spotifyUri": "spotify:track:33NrmbPxtetCwK72aX22SX",
+      "title": "Vi är på gång - VM 2006",
+      "artist": "Tomas Ledin",
+      "question": "Vilken placering nådde VM-versionen på den svenska singellistan?",
+      "answer": "Femte plats",
+      "choices": ["Första plats", "Tredje plats", "Femte plats", "Sjunde plats", "Tionde plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Vi_%C3%A4r_p%C3%A5_g%C3%A5ng",
+      "triviaComment": "Den lanserades som kampsång inför herrarnas världsmästerskap i Tyskland."
+    },
+    {
+      "id": "sport-fotbollsfest-euro-host",
+      "spotifyUri": "spotify:track:6e71KefJQBYhdYwDG012EU",
+      "title": "Fotbollsfest",
+      "artist": "Frans Jeppsson-Wall & Elias",
+      "question": "I vilka två länder hölls Europamästerskapet som den här singeln stöttade Sverige inför?",
+      "answer": "Schweiz och Österrike",
+      "choices": ["Schweiz och Österrike", "Belgien och Nederländerna", "Portugal och Spanien", "Tyskland och Frankrike", "Danmark och Sverige"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Fotbollsfest",
+      "triviaComment": "Duetten släpptes 2008 och nådde förstaplatsen på den svenska singellistan."
+    },
+    {
+      "id": "sport-vi-ska-till-vm-host-countries",
+      "spotifyUri": "spotify:track:0SXD2SYalWpZ1xlqmv4IDV",
+      "title": "Vi ska till VM",
+      "artist": "Magnus Uggla",
+      "question": "Vilka två länder stod som värdar för mästerskapet som herrlandslagets kampsång hörde till?",
+      "answer": "Japan och Sydkorea",
+      "choices": ["Japan och Sydkorea", "Tyskland och Österrike", "USA och Mexiko", "Frankrike och Belgien", "Brasilien och Argentina"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Vi_ska_till_VM",
+      "triviaComment": "Låten kom 2002 och toppade singellistan i Sverige."
+    },
+    {
+      "id": "sport-just-idag-text-writer-school",
+      "spotifyUri": "spotify:track:3ZU4snGrEqdpWWBYTp6Sp2",
+      "title": "Just idag är jag stark",
+      "artist": "Kenta Gustafsson",
+      "question": "Vilken gymnasieskola gick textförfattaren på när han började skriva låten som 17-åring?",
+      "answer": "Södra Latin",
+      "choices": ["Södra Latin", "Norra Real", "Viktor Rydbergs skola", "Östra Real", "Kärrtorps gymnasium"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Just_idag_%C3%A4r_jag_stark",
+      "triviaComment": "Textförfattaren beskrev visan som en skolkningslåt efter en dag då han tog bussen förbi skolan."
+    },
+    {
+      "id": "sport-heja-blavitt-entrance-end",
+      "spotifyUri": "spotify:track:6x6Hru3l6QRslmAXgiZoXK",
+      "title": "Heja Blåvitt",
+      "artist": "Schytts",
+      "question": "Fram till vilket år var den här inspelningen IFK Göteborgs inmarschlåt?",
+      "answer": "2009",
+      "choices": ["1999", "2004", "2007", "2009", "2012"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Heja_Bl%C3%A5vitt",
+      "triviaComment": "Refrängen spelas fortfarande på Ullevi när hemmalaget gör mål."
+    },
+    {
+      "id": "sport-nu-tar-vi-dom-writer",
+      "spotifyUri": "spotify:track:4mkdS0Ff5EFJPn692PNuAt",
+      "title": "Nu tar vi dom",
+      "artist": "Håkan Södergren & Sveriges herrlandslag i ishockey",
+      "question": "Vem skrev både text och melodi till landslagets kampsång?",
+      "answer": "Lasse Holm",
+      "choices": ["Lasse Holm", "Gert Lengstrand", "Tomas Ledin", "Mats Rådberg", "Peter Karlsson"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Nu_tar_vi_dom",
+      "triviaComment": "Hockeyspelarna sjöng själva på inspelningen, med Håkan Södergren som huvudsångare."
+    },
+    {
+      "id": "sport-pa-den-skold-du-klar-tribute",
+      "spotifyUri": "spotify:track:3DXEzU4VBQEkIntBQ0006a",
+      "title": "På den sköld du klär",
+      "artist": "Färjestad",
+      "question": "Vilken tidigare klubbordförande hedras i ishockeylagets inmarschlåt?",
+      "answer": "Kjell Glennert",
+      "choices": ["Kjell Glennert", "Stig Nilsson", "Lars-Erik Eriksson", "Bengt Hedin", "Nils Andersson"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/P%C3%A5_den_sk%C3%B6ld_du_kl%C3%A4r",
+      "triviaComment": "Färjestad BK har använt sången när spelarna går in på isen sedan 2006."
+    }
+  ]
+}

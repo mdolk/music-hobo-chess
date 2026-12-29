@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "svenskt-1970-tal",
+  "language": "SE",
+  "title": "Svenskt 1970-tal",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "sv70-egen-mane-svensktoppen",
+      "spotifyUri": "spotify:track:4LqNNFPl9lfT5deIQiRPwI",
+      "title": "Jag vill ha en egen måne",
+      "artist": "Ted Gärdestad",
+      "question": "Hur många veckor låg debutantens första hit på Svensktoppen 1972?",
+      "answer": "14 veckor",
+      "choices": ["4 veckor", "8 veckor", "10 veckor", "14 veckor", "20 veckor"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Jag_vill_ha_en_egen_m%C3%A5ne",
+      "triviaComment": "Låten skrevs av bröderna Ted och Kenneth Gärdestad och släpptes som singel i april 1972."
+    },
+    {
+      "id": "sv70-sos-single-year",
+      "spotifyUri": "spotify:track:6yZv0Nl6BXABbXoPVpfF5y",
+      "title": "S.O.S.",
+      "artist": "ABBA",
+      "question": "Vilket år gav gruppen ut låten som singel efter sitt internationella genombrott?",
+      "answer": "1975",
+      "choices": ["1973", "1974", "1975", "1976", "1977"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Abba",
+      "triviaComment": "Den kom efter genombrottet i Eurovision och hjälpte gruppen att åter nå framgång internationellt."
+    },
+    {
+      "id": "sv70-anglamark-film",
+      "spotifyUri": "spotify:track:7fe7diX68FCiicF46Nfial",
+      "title": "Änglamark",
+      "artist": "Sven-Bertil Taube",
+      "question": "Till vilken film skrevs visan som ett beställningsverk?",
+      "answer": "Äppelkriget",
+      "choices": ["Äppelkriget", "Mannen på taket", "Utvandrarna", "En kärlekshistoria", "Svenska bilder"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/%C3%84nglamark",
+      "triviaComment": "Evert Taube skrev visan 1971; Sven-Bertil Taube gjorde den första skivinspelningen med Gunnar Svenssons orkester."
+    },
+    {
+      "id": "sv70-sommarn-composers",
+      "spotifyUri": "spotify:track:6lBltO6iigVctC6LjVyViA",
+      "title": "Sommar'n som aldrig säger nej",
+      "artist": "Malta",
+      "question": "Vilka två tonsättare skrev musiken till det svenska bidraget 1973?",
+      "answer": "Monica och Carl-Axel Dominique",
+      "choices": ["Monica och Carl-Axel Dominique", "Benny Andersson och Björn Ulvaeus", "Bengt Palmers och Björn Skifs", "Ted och Kenneth Gärdestad", "Lasse Berghagen och Lars Samuelson"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Sommar%27n_som_aldrig_s%C3%A4ger_nej",
+      "triviaComment": "Gruppen Malta framförde bidraget under namnet Nova i Eurovision; Lars Forssell skrev den svenska texten."
+    },
+    {
+      "id": "sv70-jennie-eurovision-placement",
+      "spotifyUri": "spotify:track:3BdAVTDazl0jW9Jpxz0VYh",
+      "title": "Jennie, Jennie",
+      "artist": "Lasse Berghagen",
+      "question": "Vilken placering fick Sveriges bidrag i Eurovisionfinalen 1975?",
+      "answer": "Åttonde plats",
+      "choices": ["Första plats", "Femte plats", "Åttonde plats", "Tionde plats", "Sista plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Jennie,_Jennie",
+      "triviaComment": "Sverige stod värd för tävlingen; bidraget framfördes på engelska i finalen."
+    },
+    {
+      "id": "sv70-michelangelo-songwriters",
+      "spotifyUri": "spotify:track:7aleO65wxmrijCugl55XJz",
+      "title": "Michelangelo (Men så svara då!)",
+      "artist": "Björn Skifs",
+      "question": "Vilka två personer skrev låten som tävlade i Melodifestivalen 1975?",
+      "answer": "Bengt Palmers och Björn Skifs",
+      "choices": ["Bengt Palmers och Björn Skifs", "Monica och Carl-Axel Dominique", "Benny Andersson och Björn Ulvaeus", "Ted och Kenneth Gärdestad", "Lasse Berghagen och Lars Samuelson"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Michelangelo_(s%C3%A5ng)",
+      "triviaComment": "Låten kom femma i Melodifestivalen och blev senare en stor Svensktoppen-hit."
+    },
+    {
+      "id": "sv70-vem-kan-man-lita-pa-album-year",
+      "spotifyUri": "spotify:track:4GDeQFEK2oyPzSAUTTFRKo",
+      "title": "Vem kan man lita på?",
+      "artist": "Hoola Bandoola Band",
+      "question": "Vad står i titeln på låten om förmågan att förlita sig på någon?",
+      "answer": "Att avgöra vem som är pålitlig",
+      "choices": ["Att avgöra vem som är pålitlig", "Att hitta tillbaka hem", "Att ta vara på dagen", "Att våga byta riktning", "Att minnas sin ungdom"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Vem_kan_man_lita_p%C3%A5%3F",
+      "triviaComment": "Albumet spelades in i augusti och gavs ut i november på MNW Waxholm."
+    },
+    {
+      "id": "sv70-keops-pyramid-writer",
+      "spotifyUri": "spotify:track:0ktKImJjoL2qzrosNMcLUs",
+      "title": "Keops pyramid",
+      "artist": "Hoola Bandoola Band",
+      "question": "Vilken farao nämns i albumspårets titel på skivan som gavs ut 1972?",
+      "answer": "Keops",
+      "choices": ["Keops", "Ramses", "Tutankhamon", "Akhenaton", "Thutmose"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Vem_kan_man_lita_p%C3%A5%3F",
+      "triviaComment": "Albumspåret ingår på skivan som släpptes 1972."
+    },
+    {
+      "id": "sv70-sol-vind-water-tema",
+      "spotifyUri": "spotify:track:0lwJH1BDr8Z4wfXvi6yC9y",
+      "title": "Sol, vind och vatten",
+      "artist": "Ted Gärdestad",
+      "question": "Vilka tre naturfenomen nämns i visans titel?",
+      "answer": "Sol, vind och vatten",
+      "choices": ["Sol, vind och vatten", "Regn, åska och blixt", "Hav, skog och fjäll", "Snö, is och dimma", "Vind, eld och jord"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Sol,_vind_och_vatten_(s%C3%A5ng)",
+      "triviaComment": "Lena Andersson gav ut originalsingeln i oktober 1972; Ted Gärdestads egen version kom på album året efter."
+    },
+    {
+      "id": "sv70-det-blir-alltid-varre-eurovision-place",
+      "spotifyUri": "spotify:track:21Ko7CH62N6s0sq2nfttv2",
+      "title": "Det blir alltid värre framåt natten",
+      "artist": "Björn Skifs",
+      "question": "Vilken placering fick Sverige i Eurovisionfinalen 1978?",
+      "answer": "Fjortonde plats",
+      "choices": ["Femte plats", "Tionde plats", "Fjortonde plats", "Sextonde plats", "Sista plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Sveriges_bidrag_i_Eurovision_Song_Contest",
+      "triviaComment": "Björn Skifs framförde Sveriges bidrag det året."
+    }
+  ]
+}

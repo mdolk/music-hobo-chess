@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "svenskt-2010-tal",
+  "language": "SE",
+  "title": "Svenskt 2010-tal",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "sv10-wake-me-up-featured-vocalist",
+      "spotifyUri": "spotify:track:0nrRP2bk19rLc0orkWPQk2",
+      "title": "Wake Me Up",
+      "artist": "Avicii",
+      "question": "Vilken amerikansk sångare bidrog med huvudsång på den internationella hiten?",
+      "answer": "Aloe Blacc",
+      "choices": ["Aloe Blacc", "John Legend", "Jason Derulo", "Ne-Yo", "Usher"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Wake_Me_Up_(Avicii_song)",
+      "triviaComment": "Singeln blev först ut från albumet True och släpptes sommaren 2013."
+    },
+    {
+      "id": "sv10-jag-kommer-chart-peak",
+      "spotifyUri": "spotify:track:5M2y8QdDepGYMsWyxhoxQU",
+      "title": "Jag kommer",
+      "artist": "Veronica Maggio",
+      "question": "Vilken placering nådde singeln som högst på den svenska singellistan?",
+      "answer": "Första plats",
+      "choices": ["Första plats", "Andra plats", "Fjärde plats", "Sjätte plats", "Tionde plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Jag_kommer",
+      "triviaComment": "Singeln kom 2011 från albumet Satan i gatan."
+    },
+    {
+      "id": "sv10-some-die-young-dedication",
+      "spotifyUri": "spotify:track:2bfRfAO1RNWcpNtWJv042o",
+      "title": "Some Die Young",
+      "artist": "Laleh",
+      "question": "Vilka hedrades med låten efter terrorattackerna i Norge 2011?",
+      "answer": "Offren för attentaten",
+      "choices": ["Offren för attentaten", "Räddningsarbetarna", "Norges olympiska lag", "De överlevande vid Utøya", "Norska fredspristagare"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Some_Die_Young",
+      "triviaComment": "Låten släpptes 2012 och toppade singellistan i Norge."
+    },
+    {
+      "id": "sv10-habits-chorus-writing-time",
+      "spotifyUri": "spotify:track:18AJRdgUoO9EYn11N7xzaT",
+      "title": "Habits (Stay High)",
+      "artist": "Tove Lo",
+      "question": "Ungefär hur länge arbetade sångerskan med olika versioner av refrängen?",
+      "answer": "Tre år",
+      "choices": ["Tre månader", "Ett år", "Tre år", "Fem år", "Tio år"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Habits_(Stay_High)",
+      "triviaComment": "Den första självständiga singelutgåvan kom i mars 2013."
+    },
+    {
+      "id": "sv10-euphoria-eurovision-points",
+      "spotifyUri": "spotify:track:2knr7ikPt4l7bk92qS4ZXW",
+      "title": "Euphoria",
+      "artist": "Loreen",
+      "question": "Hur många poäng fick Sveriges bidrag när det vann Eurovision 2012?",
+      "answer": "372 poäng",
+      "choices": ["296 poäng", "321 poäng", "372 poäng", "401 poäng", "445 poäng"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Euphoria_(Loreen_song)",
+      "triviaComment": "Segern kom i Baku; bidraget fick också arton tolvor."
+    },
+    {
+      "id": "sv10-heroes-melodifestivalen-score",
+      "spotifyUri": "spotify:track:4ciaNqHWA2IzHphZaVRzHI",
+      "title": "Heroes",
+      "artist": "Måns Zelmerlöw",
+      "question": "Hur många poäng vann segraren Melodifestivalen 2015 med?",
+      "answer": "288 poäng",
+      "choices": ["188 poäng", "228 poäng", "258 poäng", "288 poäng", "328 poäng"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Heroes_(M%C3%A5ns_Zelmerl%C3%B6w_song)",
+      "triviaComment": "Senare samma år vann bidraget även Eurovisionfinalen."
+    },
+    {
+      "id": "sv10-lush-life-gaffa-award",
+      "spotifyUri": "spotify:track:1rIKgCH4H52lrvDcz50hS8",
+      "title": "Lush Life",
+      "artist": "Zara Larsson",
+      "question": "Vilket pris fick låten för bästa svenska låt?",
+      "answer": "Gaffa-priset",
+      "choices": ["Gaffa-priset", "Grammis", "P3 Guld", "Rockbjörnen", "Nordic Music Prize"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Lush_Life_(Zara_Larsson_song)",
+      "triviaComment": "Singeln släpptes 2015 och skrevs under ett låtskrivarläger i Stockholm."
+    },
+    {
+      "id": "sv10-fran-och-med-du-album",
+      "spotifyUri": "spotify:track:6sjGsKuInpaK3uoaWGe22W",
+      "title": "Från och med du",
+      "artist": "Oskar Linnros",
+      "question": "Vilket debutalbum var den andra singeln hämtad från?",
+      "answer": "Vilja bli",
+      "choices": ["Vilja bli", "Satan i gatan", "Hjärtats sånger", "Ett kolikbarns bekännelser", "Det är så jag säger det"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Fr%C3%A5n_och_med_du",
+      "triviaComment": "Singeln från 2010 nådde förstaplatsen på den svenska singellistan."
+    },
+    {
+      "id": "sv10-hela-huset-physical-format",
+      "spotifyUri": "spotify:track:71CFZjdSm2WSh5S6TPd69A",
+      "title": "Hela huset",
+      "artist": "Veronica Maggio & Håkan Hellström",
+      "question": "Vilket fysiskt format gavs en begränsad utgåva av låten ut i?",
+      "answer": "7-tums vinylsingel",
+      "choices": ["7-tums vinylsingel", "Kassettband", "12-tums maxisingel", "CD-singel", "Bildskiva på 10 tum"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Hela_huset",
+      "triviaComment": "Duetten släpptes 2014 och nådde åttonde plats på den svenska singellistan."
+    },
+    {
+      "id": "sv10-sergels-torg-chart-peak",
+      "spotifyUri": "spotify:track:48ubkDBO9GAFRkn3hXFHVt",
+      "title": "Sergels torg",
+      "artist": "Veronica Maggio",
+      "question": "Vilken placering nådde singeln som högst på den svenska singellistan?",
+      "answer": "Sjätte plats",
+      "choices": ["Första plats", "Tredje plats", "Sjätte plats", "Nionde plats", "Tolfte plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Sergels_torg_(s%C3%A5ng)",
+      "triviaComment": "Singeln släpptes 2013 som första smakprov från albumet Handen i fickan fast jag bryr mig."
+    },
+    {
+      "id": "sv10-dancing-on-my-own-grammis",
+      "spotifyUri": "spotify:track:2UT3iEU7uQAXNUxCKfiZAj",
+      "title": "Dancing on My Own",
+      "artist": "Robyn",
+      "question": "Vilket svenskt musikpris fick låten i kategorin Årets låt?",
+      "answer": "Grammis",
+      "choices": ["Grammis", "P3 Guld", "Rockbjörnen", "Gaffa-priset", "Nordic Music Prize"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Dancing_on_My_Own",
+      "triviaComment": "Singeln blev 2010 sångerskans första förstaplats på den svenska singellistan."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "svenska-melodifestivalen",
+  "language": "SE",
+  "title": "Svenska melodifestivalen",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "mello-fangad-i-en-drom-first-twelve",
+      "spotifyUri": "spotify:track:5Vu25xkAIliFJTMpkXHPGh",
+      "title": "Fångad i en dröm",
+      "artist": "Björn Skifs",
+      "question": "Vilken historisk Eurovision-utmärkelse fick det svenska bidraget från Frankrike 1981?",
+      "answer": "Det första svenska bidraget att få 12 poäng",
+      "choices": ["Det första svenska bidraget att få 12 poäng", "Sveriges första bidrag att vinna tävlingen", "Det första bidraget att få poäng från alla länder", "Sveriges första bidrag att bli tvåa", "Det första svenska bidraget att få noll poäng"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/F%C3%A5ngad_i_en_dr%C3%B6m",
+      "triviaComment": "Frankrike gav bidraget Sveriges första tolva i Eurovision; det slutade sedan på tionde plats."
+    },
+    {
+      "id": "mello-framling-jury-sweep",
+      "spotifyUri": "spotify:track:17zFOtbuquEAAxSttpfWWl",
+      "title": "Främling",
+      "artist": "Carola Häggkvist",
+      "question": "Hur många svenska regionala jurygrupper gav bidraget högsta poäng 1983?",
+      "answer": "Alla elva",
+      "choices": ["Alla elva", "Nio av elva", "Sju av elva", "Fem av elva", "Tre av elva"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Fr%C3%A4mling_(s%C3%A5ng)",
+      "triviaComment": "Samtliga elva jurygrupper delade ut högsta poäng, sammanlagt 88."
+    },
+    {
+      "id": "mello-som-en-vind-svensktoppen",
+      "spotifyUri": "spotify:track:0dqJUslB8qUmD0z1cUu8St",
+      "title": "Som en vind",
+      "artist": "Edin-Ådahl",
+      "question": "Vilken var låtens bästa placering på Svensktoppen efter segern i 1990 års uttagning?",
+      "answer": "Första plats",
+      "choices": ["Första plats", "Andra plats", "Tredje plats", "Femte plats", "Tionde plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Som_en_vind",
+      "triviaComment": "Den låg sju veckor på Svensktoppen 1990 och nådde som bäst förstaplatsen."
+    },
+    {
+      "id": "mello-stormvind-power-failure",
+      "spotifyUri": "spotify:track:06xX9E1BTTwyOwyaBuszSK",
+      "title": "Fångad av en stormvind",
+      "artist": "Carola",
+      "question": "Vad fick ljudet att delvis försvinna under framträdandet i Eurovisionfinalen 1991?",
+      "answer": "Vindmaskinen drog för mycket ström och säkringarna gick",
+      "choices": ["Vindmaskinen drog för mycket ström och säkringarna gick", "Ett instrument föll ned på scenen", "En mikrofon gick sönder i refrängen", "En kabel kopplades ur av dansarna", "Ett strömavbrott drabbade hela arenan"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/F%C3%A5ngad_av_en_stormvind",
+      "triviaComment": "Vindmaskinen drog så mycket ström att säkringarna gick, men sångerskan fortsatte framträdandet."
+    },
+    {
+      "id": "mello-i-morgon-conductor",
+      "spotifyUri": "spotify:track:7DqyeESnaKCwDjgmA45UFZ",
+      "title": "I morgon är en annan dag",
+      "artist": "Christer Björkman",
+      "question": "Vilken dirigent ledde både Sverige och Jugoslaviens bidrag i Eurovision 1992?",
+      "answer": "Anders Berglund",
+      "choices": ["Anders Berglund", "Curt-Eric Holmquist", "Gunnar Staern", "Anders Eljas", "Kjell Lönnå"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/I_morgon_%C3%A4r_en_annan_dag",
+      "triviaComment": "Anders Berglund dirigerade Sveriges bidrag och även Jugoslaviens bidrag samma år."
+    },
+    {
+      "id": "mello-karleken-diana-inspiration",
+      "spotifyUri": "spotify:track:69o3qL8watZsJZJPS6cuuR",
+      "title": "Kärleken är",
+      "artist": "Jill Johnson",
+      "question": "Vilken händelse påverkade stämningen i texten till 1998 års vinnarlåt?",
+      "answer": "Prinsessan Dianas död i en bilolycka",
+      "choices": ["Prinsessan Dianas död i en bilolycka", "En stor översvämning i Centraleuropa", "En kunglig förlovning i Storbritannien", "En svensk prinsessas bröllop", "En jordbävning i södra Europa"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/K%C3%A4rleken_%C3%A4r",
+      "triviaComment": "Textens stämning inspirerades av reaktionerna efter prinsessan Dianas död 1997."
+    },
+    {
+      "id": "mello-tusen-och-en-natt-language",
+      "spotifyUri": "spotify:track:6JIwvW8ioos5KFp0Q0mS3Y",
+      "title": "Tusen och en natt",
+      "artist": "Charlotte Perrelli",
+      "question": "På vilket språk framfördes den vinnande låten i den svenska uttagningen innan den representerade landet i Eurovision?",
+      "answer": "Svenska",
+      "choices": ["Svenska", "Engelska", "Franska", "Tyska", "Italienska"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Tusen_och_en_natt_(s%C3%A5ng)",
+      "triviaComment": "Den svenska uttagningsversionen fick en engelsk text inför Eurovision, där den vann under en ny titel."
+    },
+    {
+      "id": "mello-nar-vindarna-geronimo",
+      "spotifyUri": "spotify:track:1nSyBcZr8IS9wZcFyvqqE7",
+      "title": "När vindarna viskar mitt namn",
+      "artist": "Roger Pontare",
+      "question": "Vilken historisk person nämnde kompositörerna som inspiration till texten?",
+      "answer": "Geronimo",
+      "choices": ["Geronimo", "Sitting Bull", "Crazy Horse", "Tecumseh", "Pocahontas"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/N%C3%A4r_vindarna_viskar_mitt_namn",
+      "triviaComment": "Kompositörerna fick inspiration när de såg en film om Geronimo."
+    },
+    {
+      "id": "mello-evighet-eurovision-language",
+      "spotifyUri": "spotify:track:6XGIQNU8VmOBRIdL5OBYKp",
+      "title": "Evighet",
+      "artist": "Carola",
+      "question": "På vilket språk framfördes det svenska bidraget i Eurovision 2006?",
+      "answer": "Engelska",
+      "choices": ["Engelska", "Svenska", "Franska", "Tyska", "Spanska"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Evighet_(s%C3%A5ng)",
+      "triviaComment": "I Eurovision framfördes den engelska versionen, som då bar en annan titel."
+    },
+    {
+      "id": "mello-worrying-kind-final-points",
+      "spotifyUri": "spotify:track:5zIxRPGxiOBNRDBu2Upk4i",
+      "title": "The Worrying Kind",
+      "artist": "The Ark",
+      "question": "Hur många poäng fick vinnaren i Melodifestivalfinalen 2007?",
+      "answer": "248 poäng",
+      "choices": ["148 poäng", "198 poäng", "218 poäng", "248 poäng", "288 poäng"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/The_Worrying_Kind",
+      "triviaComment": "Efter segern gick låten vidare till Eurovision och slutade där på 18:e plats."
+    },
+    {
+      "id": "mello-if-i-were-sorry-grammis",
+      "spotifyUri": "spotify:track:6oDkCmfVcSd9NXAKk1b4Ll",
+      "title": "If I Were Sorry",
+      "artist": "Frans",
+      "question": "Vilket musikpris vann låten i kategorin Årets låt 2017?",
+      "answer": "Grammis",
+      "choices": ["Grammis", "Rockbjörnen", "P3 Guld", "Guldklaven", "Nordic Music Prize"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/If_I_Were_Sorry",
+      "triviaComment": "Efter segern i Melodifestivalen och femteplatsen i Eurovision fick låten en Grammis för Årets låt."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "svenskt-1950-tal",
+  "language": "SE",
+  "title": "Svenskt 1950-tal",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "sv50-rumba-recording-date",
+      "spotifyUri": "spotify:track:5qYFXl5TUbmWC8WkXac4Sb",
+      "title": "Rumba i Engelska parken",
+      "artist": "Owe Thörnqvist",
+      "question": "Vilket datum spelades den här rumba-inspirerade Uppsalavisan in i Metronomes studio?",
+      "answer": "8 november 1955",
+      "choices": ["8 november 1953", "8 november 1954", "8 november 1955", "8 november 1956", "8 november 1957"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Rumba_i_Engelska_parken",
+      "triviaComment": "Singeln gavs ut månaden efter; handlingen utspelar sig i Engelska parken i Uppsala."
+    },
+    {
+      "id": "sv50-varm-korv-location",
+      "spotifyUri": "spotify:track:2huvYgcL2c9ortiXWtHOIx",
+      "title": "Varm korv boogie",
+      "artist": "Owe Thörnqvist",
+      "question": "Vid vilket Uppsalatorg fanns korvgubben som inspirerade den här sången?",
+      "answer": "Fyristorg",
+      "choices": ["Fyristorg", "Stora torget", "Vaksala torg", "Forumtorget", "S:t Eriks torg"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Varm_korv_boogie",
+      "triviaComment": "Inspelningen gjordes 1959 och brukar räknas till de tidiga svenska rocklåtarna."
+    },
+    {
+      "id": "sv50-storfiskarvalsen-popularity-year",
+      "spotifyUri": "spotify:track:0BuDX28jWYDV71JcBJLCVL",
+      "title": "Storfiskarvalsen",
+      "artist": "Thore Skogman",
+      "question": "Vilket år kom genombrottslåtarna som ökade den här artistens popularitet?",
+      "answer": "1959",
+      "choices": ["1955", "1957", "1958", "1959", "1961"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Thore_Skogman",
+      "triviaComment": "Biografin nämner bland annat den här valsen och en galoppvisa bland framgångarna det året."
+    },
+    {
+      "id": "sv50-klas-goran-composer",
+      "spotifyUri": "spotify:track:6jH2bGkqObmpTweySxs5Bh",
+      "title": "Är du kär i mej ännu Klas-Göran?",
+      "artist": "Lill-Babs",
+      "question": "Vem skrev genombrottssingeln som såldes i över 125 000 exemplar?",
+      "answer": "Stikkan Anderson",
+      "choices": ["Stikkan Anderson", "Owe Thörnqvist", "Thore Skogman", "Åke Gerhard", "Per-Martin Hamberg"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/%C3%84r_du_k%C3%A4r_i_mej_%C3%A4nnu_Klas-G%C3%B6ran%3F",
+      "triviaComment": "Singeln från 1959 blev ett tidigt genombrott för både sångerskan och låtskrivaren."
+    },
+    {
+      "id": "sv50-augustin-eurovision-performer",
+      "spotifyUri": "spotify:track:3kZaidlYjwUb2Kgw2LKtHA",
+      "title": "Augustin",
+      "artist": "Siw Malmkvist",
+      "question": "Vilken artist framförde Sveriges bidrag i Eurovision-finalen i Cannes 1959?",
+      "answer": "Brita Borg",
+      "choices": ["Brita Borg", "Siw Malmkvist", "Lill-Babs", "Alice Babs", "Lily Berglund"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Augustin_(s%C3%A5ng)",
+      "triviaComment": "Melodifestivalenin voittokappaleen esitti kansainvälisessä finaalissa Brita Borg, joka oli valittu siihen jo ennakkoon."
+    },
+    {
+      "id": "sv50-tweedle-dee-first-record-year",
+      "spotifyUri": "spotify:track:6XzwJn4V2UIVuZSfy3SqAS",
+      "title": "Tweedle Dee",
+      "artist": "Siw Malmkvist",
+      "question": "Vilket år gavs sångerskans första grammofonskiva ut efter att hon vunnit en sångtävling?",
+      "answer": "1955",
+      "choices": ["1953", "1954", "1955", "1956", "1957"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Siw_Malmkvist",
+      "triviaComment": "Första inspelningen var den amerikanska hitmelodin i hennes egen version."
+    },
+    {
+      "id": "sv50-kare-john-gold-record-sales",
+      "spotifyUri": "spotify:track:1IcPqFC60dnHbKrH5C1pzi",
+      "title": "Käre John",
+      "artist": "Alice Babs and Charlie Norman",
+      "question": "Ungefär hur många exemplar sålde inspelningen som gav duon Sveriges första guldskiva?",
+      "answer": "Över 100 000",
+      "choices": ["Över 25 000", "Över 50 000", "Över 75 000", "Över 100 000", "Över 250 000"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Alice_Babs",
+      "triviaComment": "Utmärkelsen delades ut till Alice Babs och Charlie Norman 1954."
+    },
+    {
+      "id": "sv50-flottarkarlek-radio-show",
+      "spotifyUri": "spotify:track:6ejdnjhJyvXRO6qQROjaLV",
+      "title": "Flottarkärlek",
+      "artist": "Gösta 'Snoddas' Nordgren",
+      "question": "I vilket radioprogram sjöng bandyspelaren sin stora hit inför det rikstäckande genombrottet 1952?",
+      "answer": "Karusellen",
+      "choices": ["Karusellen", "Frukostklubben", "Barnens brevlåda", "Svensktoppen", "Hylands hörna"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Flottark%C3%A4rlek",
+      "triviaComment": "Sången framfördes i direktsändning den 26 januari; grammofoninspelningen gjordes två dagar senare."
+    },
+    {
+      "id": "sv50-min-mammas-boogie-first-record-year",
+      "spotifyUri": "spotify:track:5RXGErynF3Wd34VLFLiqpW",
+      "title": "Min mammas boogie",
+      "artist": "Lill-Babs",
+      "question": "Vilket år gavs sångerskans första skiva ut?",
+      "answer": "1954",
+      "choices": ["1952", "1953", "1954", "1955", "1956"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Lill-Babs",
+      "triviaComment": "Debutskivan var en tvåsidig stenkaka; den andra sidan fick ett eget svarssångsnamn."
+    },
+    {
+      "id": "sv50-rotmosrock-first-rock-title",
+      "spotifyUri": "spotify:track:7iRLpFHgKg4HFAFlGnFWJa",
+      "title": "Rotmos rock",
+      "artist": "Owe Thörnqvist",
+      "question": "Vilket engelskt ord beskrev ett nytt musikfenomen som började få fäste i Sverige under 1950-talet?",
+      "answer": "Rock",
+      "choices": ["Rock", "Swing", "Blues", "Jazz", "Boogie"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Owe_Th%C3%B6rnqvist",
+      "triviaComment": "Biografin beskriver den som den första låten av en svensk artist med ordet i låttiteln."
+    }
+  ]
+}

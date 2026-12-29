@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "categoryId": "svenskt-2000-tal",
+  "language": "SE",
+  "title": "Svenskt 2000-tal",
+  "questionMustHideIdentity": true,
+  "questions": [
+    {
+      "id": "sv00-kom-igen-lena-b-side",
+      "spotifyUri": "spotify:track:4UDaVq5tm2mQ6tNgWydhUX",
+      "title": "Kom igen Lena!",
+      "artist": "Håkan Hellström",
+      "question": "Vilken kompositörs verk ansågs alltför likt den ursprungliga singelutgåvans B-sida?",
+      "answer": "Andrew Lloyd Webber",
+      "choices": ["Andrew Lloyd Webber", "Benny Andersson", "Leonard Bernstein", "Stephen Sondheim", "Richard Rodgers"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Kom_igen_Lena!",
+      "triviaComment": "Den första utgåvan drogs tillbaka; en nyutgåva med en annan B-sida kom i november 2002."
+    },
+    {
+      "id": "sv00-dom-andra-awards",
+      "spotifyUri": "spotify:track:1yU51sZHtxvZHlni32lgxM",
+      "title": "Dom andra",
+      "artist": "Kent",
+      "question": "Vilka två svenska musikpriser utsåg singeln till årets låt 2003?",
+      "answer": "Grammis och P3 Guld",
+      "choices": ["Grammis och P3 Guld", "Rockbjörnen och Guldklaven", "Grammis och Guldklaven", "P3 Guld och Lisebergsapplåden", "Rockbjörnen och Grammis"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Dom_andra",
+      "triviaComment": "Låten låg också etta på den svenska singellistan och blev årets största hit på Trackslistan."
+    },
+    {
+      "id": "sv00-fool-tracks-number-one",
+      "spotifyUri": "spotify:track:5S8EZuiSNFR2N5eG58oISQ",
+      "title": "It Takes a Fool to Remain Sane",
+      "artist": "The Ark",
+      "question": "På vilken svensk radiolista blev låten en förstaplacerad singel?",
+      "answer": "Trackslistan",
+      "choices": ["Trackslistan", "Svensktoppen", "Tio i topp", "Digilistan", "SommarToppen"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/The_Ark",
+      "triviaComment": "Singeln gavs ut 2000 från gruppens debutalbum We Are the Ark."
+    },
+    {
+      "id": "sv00-det-gor-ont-eurovision-version",
+      "spotifyUri": "spotify:track:2aeVGqdsF7WbKZkwhcCeqm",
+      "title": "Det gör ont",
+      "artist": "Lena Philipsson",
+      "question": "Vilken engelsk titel användes när bidraget framfördes i Eurovision 2004?",
+      "answer": "It Hurts",
+      "choices": ["It Hurts", "Love Is Burning", "Feel the Pain", "Love Is Gone", "It Can Hurt"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Det_g%C3%B6r_ont",
+      "triviaComment": "Den svenska versionen vann Melodifestivalen och singeln toppade den svenska singellistan."
+    },
+    {
+      "id": "sv00-in-med-bollen-official-song",
+      "spotifyUri": "spotify:track:6hyZFHw6G9GIhKLiN3Xj6j",
+      "title": "In med bollen",
+      "artist": "Markoolio",
+      "question": "Vilket internationellt fotbollsmästerskap i Portugal var Sveriges låt framtagen för?",
+      "answer": "Europamästerskapet 2004",
+      "choices": ["Europamästerskapet 2004", "Världsmästerskapet 2002", "Europamästerskapet 2000", "Världsmästerskapet 2006", "Europamästerskapet 2008"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/In_med_bollen",
+      "triviaComment": "Låten blev Sveriges officiella kampsång inför turneringen och nådde förstaplatsen på singellistan."
+    },
+    {
+      "id": "sv00-om-du-lamnade-grammis",
+      "spotifyUri": "spotify:track:17q9gSD214wClyCjqrhmgH",
+      "title": "Om du lämnade mig nu",
+      "artist": "Lars Winnerbäck & Miss Li",
+      "question": "Vilket pris vann duetten i kategorin Årets låt för 2007?",
+      "answer": "Grammis",
+      "choices": ["Grammis", "Rockbjörnen", "P3 Guld", "Guldklaven", "Lisebergsapplåden"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Om_du_l%C3%A4mnade_mig_nu",
+      "triviaComment": "Den vann också en Rockbjörn som årets svenska låt samma år."
+    },
+    {
+      "id": "sv00-driving-one-of-your-cars-tracks",
+      "spotifyUri": "spotify:track:7oEpzNM8XApzdHzjT6NYRT",
+      "title": "Driving One of Your Cars",
+      "artist": "Lisa Miskovsky",
+      "question": "Vilken placering blev låtens högsta på Trackslistan?",
+      "answer": "Sjätte plats",
+      "choices": ["Första plats", "Tredje plats", "Sjätte plats", "Nionde plats", "Fjortonde plats"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/Driving_One_of_Your_Cars",
+      "triviaComment": "Singeln kom 2001 som första smakprov från Miskovskys självbetitlade debutalbum."
+    },
+    {
+      "id": "sv00-varsta-schlagern-melodifestivalen-submission",
+      "spotifyUri": "spotify:track:05B2RicVswcCU2To7wPVtw",
+      "title": "Värsta schlagern",
+      "artist": "Linda Bengtzing & Markoolio",
+      "question": "Till vilken musiktävling skickades bidraget in 2006 utan att bli utvalt?",
+      "answer": "Melodifestivalen",
+      "choices": ["Melodifestivalen", "Svensktoppen", "Eurovisionfinalen", "Rockbjörnen", "Trackslistan"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/V%C3%A4rsta_schlagern",
+      "triviaComment": "Den humoristiska duetten parodierar typiska schlagertexter och deras återkommande motiv."
+    },
+    {
+      "id": "sv00-hate-to-say-chart-position",
+      "spotifyUri": "spotify:track:20j7B6mL9gnNvG3ic6Vwh5",
+      "title": "Hate to Say I Told You So",
+      "artist": "The Hives",
+      "question": "Vilken placering blev singelns högsta på Billboard Alternative Airplay?",
+      "answer": "Sjätte plats",
+      "choices": ["Första plats", "Tredje plats", "Sjätte plats", "Tionde plats", "Tjugofjärde plats"],
+      "triviaSourceUrl": "https://en.wikipedia.org/wiki/Hate_to_Say_I_Told_You_So",
+      "triviaComment": "Den svenska singeln gavs ut i november 2000 från albumet Veni Vidi Vicious."
+    },
+    {
+      "id": "sv00-en-midsommarnattsdrom-brazil",
+      "spotifyUri": "spotify:track:2PD70CPXPOsnTxJdoaaN95",
+      "title": "En midsommarnattsdröm",
+      "artist": "Håkan Hellström",
+      "question": "Vilken brasiliansk musikstad påverkade arbetet inför artistens album 2002?",
+      "answer": "Rio de Janeiro",
+      "choices": ["Rio de Janeiro", "São Paulo", "Salvador", "Recife", "Brasília"],
+      "triviaSourceUrl": "https://sv.wikipedia.org/wiki/H%C3%A5kan_Hellstr%C3%B6m",
+      "triviaComment": "Hellström reste tillbaka till Brasilien med sitt band inför albumet Det är så jag säger det."
+    }
+  ]
+}
