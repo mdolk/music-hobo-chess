@@ -122,4 +122,6 @@ The payload is UTF-8 JSON bytes XORed with the app's fixed key, then Base64-enco
 
 ## Deployment
 
-Enable GitHub Pages for the repository using **GitHub Actions** as the build and deployment source. A push to `main` (or a manual workflow dispatch) runs the tests, validates/encodes question data, and publishes `site/`. Confirm that the deployed URL matches the redirect URI configured in the Spotify Developer Dashboard.
+Before the first workflow run, enable Pages once in the repository settings: open **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions**, and save. Without this initial setup, `actions/configure-pages` can fail with “Get Pages site failed” / “Not Found” because the repository does not have a Pages site yet. The action's automatic enablement option requires a separately configured PAT or GitHub App token; the workflow intentionally uses the simpler one-time settings setup instead.
+
+After Pages is enabled, a push to `main` (or a manual workflow dispatch) runs the tests, validates/encodes question data, and publishes `site/`. Confirm that the deployed URL matches the redirect URI configured in the Spotify Developer Dashboard.
