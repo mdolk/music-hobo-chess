@@ -1,0 +1,30 @@
+{
+  "language": "SE",
+  "categories": [
+    {
+      "id": "lat-ar-alla-kanner-igen",
+      "title": "Låtar alla känner igen",
+      "file": "lat-ar-alla-kanner-igen.json"
+    },
+    {
+      "id": "musik-for-film-och-tv",
+      "title": "Musik för film och tv",
+      "file": "musik-for-film-och-tv.json"
+    },
+    {
+      "id": "popklassiker",
+      "title": "Popklassiker",
+      "file": "popklassiker.json"
+    },
+    {
+      "id": "rock-och-pop",
+      "title": "Rock och pop",
+      "file": "rock-och-pop.json"
+    },
+    {
+      "id": "stora-refranger",
+      "title": "Stora refränger",
+      "file": "stora-refranger.json"
+    }
+  ]
+}
