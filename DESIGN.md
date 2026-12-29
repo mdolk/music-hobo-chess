@@ -56,8 +56,8 @@ A static Spotify-powered music guessing game board played by a red team and a bl
 - The look of the tile depend on its claim state.
   - All tiles should have a white boarder with rounder corners.
   - UNCLAIMED: Gray tile with white question mark.
-  - BLUE_CLAIM: Blue tile with white question mark.
-  - RED_CLAIM: Red tile with white question mark.
+  - BLUE_CLAIM: Blue tile with no icon.
+  - RED_CLAIM: Red tile with no icon.
   - BLUE_LOCK: Blue tile with star. The star is blue with white boarder.
   - RED_LOCK: Red tile with star. The star is red with a white boarder.
 - The user can click on any tile to open a modal dialog with the following sections from top to bottom:
@@ -89,9 +89,9 @@ A static Spotify-powered music guessing game board played by a red team and a bl
       - At the end of the song the music should stop, no new song should start playing.
   - Claim buttons sections:
     - A row of button with no text, only icons.
-    - Blue claim button: Blue star icon. Change claim status to BLUE_CLAIM when pressed.
+    - Blue claim button: Blue button with no icon. Change claim status to BLUE_CLAIM when pressed.
     - Blue lock button: Blue star icon. CHange claim status to BLUE_LOCK when pressed.
-    - Red claim button: Blue star icon. Change claim status to RED_CLAIM when pressed.
+    - Red claim button: Red button with no icon. Change claim status to RED_CLAIM when pressed.
     - Red lock button: Blue star icon. Change claim status to RED_LOCK when pressed.
     - Unclaim button: Change the claim status to UNANSWERED and selects a new random
     - Pressing any button closes the modal dialog.

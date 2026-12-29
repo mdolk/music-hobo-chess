@@ -182,8 +182,11 @@ function claimLabel(claimState) {
 }
 
 function claimIcon(claimState, compact = false) {
-  const locked = claimState.endsWith("LOCK");
-  return `<span class="claim-icon ${claimClass(claimState)} ${compact ? "compact" : ""}" aria-hidden="true">${locked ? "★" : "?"}</span>`;
+  const claim = claimState.endsWith("CLAIM");
+  if (claim && !compact) return "";
+  if (claim) return `<span class="claim-swatch ${claimClass(claimState)} compact" aria-hidden="true"></span>`;
+  const icon = claimState === CLAIM_STATES.UNCLAIMED ? "?" : "★";
+  return `<span class="claim-icon ${claimClass(claimState)} ${compact ? "compact" : ""}" aria-hidden="true">${icon}</span>`;
 }
 
 function renderBoard() {
@@ -200,7 +203,7 @@ function renderBoard() {
           <section class="board-row" aria-label="${escapeHtml(row.category.title)}">
             <h2 class="category-label"><span>${String(rowIndex + 1).padStart(2, "0")}</span>${escapeHtml(row.category.title)}</h2>
             <div class="tile-row">${row.slots.map((tile, slotIndex) => `
-              <button class="tile ${claimClass(tile.claimState)} ${tile.questionState === QUESTION_STATES.ANSWERED ? "is-answered" : ""}" data-action="open-tile" data-row="${rowIndex}" data-slot="${slotIndex}" aria-label="${escapeHtml(row.category.title)} — ${escapeHtml(claimLabel(tile.claimState))}, ${escapeHtml(text("openTile"))}">
+              <button class="tile ${claimClass(tile.claimState)}" data-action="open-tile" data-row="${rowIndex}" data-slot="${slotIndex}" aria-label="${escapeHtml(row.category.title)} — ${escapeHtml(claimLabel(tile.claimState))}, ${escapeHtml(text("openTile"))}">
                 ${claimIcon(tile.claimState)}<span class="tile-number">${String(slotIndex + 1).padStart(2, "0")}</span>
               </button>
             `).join("")}</div>
@@ -258,7 +261,7 @@ function renderDialog() {
     ${appState.dialogMode === "CHOICES" && !isAnswered ? `
       <section class="choices-panel"><p class="eyebrow">${escapeHtml(text("choicesHeading"))}</p><div class="choice-list">${question.choices.map((choice, index) => `<button class="choice-button" data-action="select-choice" data-choice="${index}"><span>${String.fromCharCode(65 + index)}</span>${escapeHtml(choice)}</button>`).join("")}</div><button class="text-button back-button" data-action="back-to-question">${escapeHtml(text("backToQuestion"))}</button></section>
     ` : ""}
-    <section class="claim-controls" aria-label="${escapeHtml(text("claimControls"))}"><button class="claim-button blue" data-action="set-claim" data-claim="BLUE_CLAIM" aria-label="${escapeHtml(text("blueClaim"))}" title="${escapeHtml(text("blueClaim"))}">★</button><button class="claim-button blue" data-action="set-claim" data-claim="BLUE_LOCK" aria-label="${escapeHtml(text("blueLock"))}" title="${escapeHtml(text("blueLock"))}">★<span>⌑</span></button><button class="claim-button red" data-action="set-claim" data-claim="RED_CLAIM" aria-label="${escapeHtml(text("redClaim"))}" title="${escapeHtml(text("redClaim"))}">★</button><button class="claim-button red" data-action="set-claim" data-claim="RED_LOCK" aria-label="${escapeHtml(text("redLock"))}" title="${escapeHtml(text("redLock"))}">★<span>⌑</span></button><button class="claim-button unclaim" data-action="set-claim" data-claim="UNCLAIMED" aria-label="${escapeHtml(text("unclaim"))}" title="${escapeHtml(text("unclaim"))}">×</button></section>
+    <section class="claim-controls" aria-label="${escapeHtml(text("claimControls"))}"><button class="claim-button blue" data-action="set-claim" data-claim="BLUE_CLAIM" aria-label="${escapeHtml(text("blueClaim"))}" title="${escapeHtml(text("blueClaim"))}"></button><button class="claim-button blue" data-action="set-claim" data-claim="BLUE_LOCK" aria-label="${escapeHtml(text("blueLock"))}" title="${escapeHtml(text("blueLock"))}">★<span>⌑</span></button><button class="claim-button red" data-action="set-claim" data-claim="RED_CLAIM" aria-label="${escapeHtml(text("redClaim"))}" title="${escapeHtml(text("redClaim"))}"></button><button class="claim-button red" data-action="set-claim" data-claim="RED_LOCK" aria-label="${escapeHtml(text("redLock"))}" title="${escapeHtml(text("redLock"))}">★<span>⌑</span></button><button class="claim-button unclaim" data-action="set-claim" data-claim="UNCLAIMED" aria-label="${escapeHtml(text("unclaim"))}" title="${escapeHtml(text("unclaim"))}">×</button></section>
   `;
   if (!dialog.open) dialog.showModal();
 }
