@@ -72,8 +72,15 @@ export function markAnswered(tile, selectedChoice = null) {
 export function canChallenge(row, tile) {
   const claimIsChallengeable = [CLAIM_STATES.BLUE_CLAIM, CLAIM_STATES.RED_CLAIM]
     .includes(tile.claimState);
-  const hasUnusedTile = row.inventory.some((candidate) => candidate.playState === PLAY_STATES.UNUSED);
-  return tile.questionState === QUESTION_STATES.ANSWERED && claimIsChallengeable && hasUnusedTile;
+  return tile.questionState === QUESTION_STATES.ANSWERED && claimIsChallengeable && hasUnusedQuestion(row);
+}
+
+function hasUnusedQuestion(row) {
+  return row?.inventory.some((candidate) => candidate.playState === PLAY_STATES.UNUSED) ?? false;
+}
+
+export function canPickNewQuestion(row, tile) {
+  return tile?.claimState === CLAIM_STATES.UNCLAIMED && hasUnusedQuestion(row);
 }
 
 export function replaceWithChallenge(row, slotIndex, random = Math.random) {
@@ -85,6 +92,21 @@ export function replaceWithChallenge(row, slotIndex, random = Math.random) {
   currentTile.playState = PLAY_STATES.DISCARDED;
   replacement.playState = PLAY_STATES.PLACED;
   replacement.claimState = currentTile.claimState;
+  row.slots[slotIndex] = replacement;
+  return replacement;
+}
+
+export function replaceWithUnusedQuestion(row, slotIndex, random = Math.random) {
+  const currentTile = row?.slots[slotIndex];
+  if (!canPickNewQuestion(row, currentTile)) return null;
+
+  const unusedQuestions = row.inventory.filter((tile) => tile.playState === PLAY_STATES.UNUSED);
+  const replacement = unusedQuestions[Math.floor(random() * unusedQuestions.length)];
+  currentTile.playState = PLAY_STATES.DISCARDED;
+  replacement.playState = PLAY_STATES.PLACED;
+  replacement.claimState = CLAIM_STATES.UNCLAIMED;
+  replacement.questionState = QUESTION_STATES.UNANSWERED;
+  replacement.selectedChoice = null;
   row.slots[slotIndex] = replacement;
   return replacement;
 }

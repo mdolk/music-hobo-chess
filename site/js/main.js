@@ -2,9 +2,11 @@ import {
   CLAIM_STATES,
   QUESTION_STATES,
   canChallenge,
+  canPickNewQuestion,
   createGame,
   markAnswered,
   replaceWithChallenge,
+  replaceWithUnusedQuestion,
   setClaimState
 } from "./game.js";
 import { loadQuestionCategories } from "./data.js";
@@ -238,6 +240,7 @@ function renderDialog() {
   const albumArt = appState.playback.trackWindow?.current_track?.album?.images?.[0]?.url;
   const isAnswered = tile.questionState === QUESTION_STATES.ANSWERED;
   const challengeAllowed = canChallenge(row, tile);
+  const pickQuestionAllowed = canPickNewQuestion(row, tile);
   const { duration, position, paused } = appState.playback;
 
   dialog.innerHTML = `
@@ -256,12 +259,12 @@ function renderDialog() {
       <section class="answer-card"><p class="eyebrow">${escapeHtml(text("answerHeading"))}</p><p class="answer-text json-text-scroll" tabindex="0">${escapeHtml(question.answer)}</p>${question.triviaComment ? `<p class="trivia-comment json-text-scroll" tabindex="0">${escapeHtml(question.triviaComment)}</p>` : ""}<a class="text-link" href="${escapeHtml(question.triviaSourceUrl)}" target="_blank" rel="noreferrer">${escapeHtml(text("triviaSource"))} <span aria-hidden="true">↗</span></a></section>
       <button class="button button-secondary challenge-button" data-action="challenge" ${challengeAllowed ? "" : "disabled"}>${escapeHtml(text("challenge"))}<span aria-hidden="true">↗</span></button>
     ` : `
-      <div class="question-actions"><button class="button button-secondary" data-action="show-choices">${escapeHtml(text("choicesButton"))}</button><button class="button button-primary" data-action="reveal-answer">${escapeHtml(text("revealAnswer"))}<span aria-hidden="true">↗</span></button></div>
+      <div class="question-actions"><button class="button button-secondary" data-action="toggle-choices">${escapeHtml(text(appState.dialogMode === "CHOICES" ? "hideChoicesButton" : "choicesButton"))}</button><button class="button button-primary" data-action="reveal-answer">${escapeHtml(text("revealAnswer"))}<span aria-hidden="true">↗</span></button></div>
     `}
     ${appState.dialogMode === "CHOICES" && !isAnswered ? `
-      <section class="choices-panel"><p class="eyebrow">${escapeHtml(text("choicesHeading"))}</p><div class="choice-list">${question.choices.map((choice, index) => `<button class="choice-button" data-action="select-choice" data-choice="${index}"><span>${String.fromCharCode(65 + index)}</span><span class="choice-text">${escapeHtml(choice)}</span></button>`).join("")}</div><button class="text-button back-button" data-action="back-to-question">${escapeHtml(text("backToQuestion"))}</button></section>
+      <section class="choices-panel"><p class="eyebrow">${escapeHtml(text("choicesHeading"))}</p><ol class="choice-list">${question.choices.map((choice) => `<li class="choice-item json-text-scroll" tabindex="0">${escapeHtml(choice)}</li>`).join("")}</ol></section>
     ` : ""}
-    <section class="claim-controls" aria-label="${escapeHtml(text("claimControls"))}"><button class="claim-button blue" data-action="set-claim" data-claim="BLUE_CLAIM" aria-label="${escapeHtml(text("blueClaim"))}" title="${escapeHtml(text("blueClaim"))}"></button><button class="claim-button blue" data-action="set-claim" data-claim="BLUE_LOCK" aria-label="${escapeHtml(text("blueLock"))}" title="${escapeHtml(text("blueLock"))}">★<span>⌑</span></button><button class="claim-button red" data-action="set-claim" data-claim="RED_CLAIM" aria-label="${escapeHtml(text("redClaim"))}" title="${escapeHtml(text("redClaim"))}"></button><button class="claim-button red" data-action="set-claim" data-claim="RED_LOCK" aria-label="${escapeHtml(text("redLock"))}" title="${escapeHtml(text("redLock"))}">★<span>⌑</span></button><button class="claim-button unclaim" data-action="set-claim" data-claim="UNCLAIMED" aria-label="${escapeHtml(text("unclaim"))}" title="${escapeHtml(text("unclaim"))}">×</button></section>
+    <section class="claim-controls" aria-label="${escapeHtml(text("claimControls"))}"><button class="claim-button blue" data-action="set-claim" data-claim="BLUE_CLAIM" aria-label="${escapeHtml(text("blueClaim"))}" title="${escapeHtml(text("blueClaim"))}"></button><button class="claim-button blue" data-action="set-claim" data-claim="BLUE_LOCK" aria-label="${escapeHtml(text("blueLock"))}" title="${escapeHtml(text("blueLock"))}">★<span>⌑</span></button><button class="claim-button red" data-action="set-claim" data-claim="RED_CLAIM" aria-label="${escapeHtml(text("redClaim"))}" title="${escapeHtml(text("redClaim"))}"></button><button class="claim-button red" data-action="set-claim" data-claim="RED_LOCK" aria-label="${escapeHtml(text("redLock"))}" title="${escapeHtml(text("redLock"))}">★<span>⌑</span></button>${tile.claimState === CLAIM_STATES.UNCLAIMED ? `<button class="pick-question-button" data-action="pick-new-question" ${pickQuestionAllowed ? "" : "disabled"}>${escapeHtml(text("pickNewQuestion"))}</button>` : `<button class="claim-button unclaim" data-action="set-claim" data-claim="UNCLAIMED" aria-label="${escapeHtml(text("unclaim"))}" title="${escapeHtml(text("unclaim"))}">×</button>`}</section>
   `;
   if (!dialog.open) dialog.showModal();
 }
@@ -340,25 +343,9 @@ async function handleClick(event) {
     }
     return;
   }
-  if (action === "show-choices") {
-    appState.dialogMode = "CHOICES";
+  if (action === "toggle-choices") {
+    appState.dialogMode = appState.dialogMode === "CHOICES" ? "QUESTION" : "CHOICES";
     renderDialog();
-    return;
-  }
-  if (action === "back-to-question") {
-    appState.dialogMode = "QUESTION";
-    renderDialog();
-    return;
-  }
-  if (action === "select-choice") {
-    const { tile } = activeTile();
-    const selection = tile.question.choices[Number(control.dataset.choice)];
-    markAnswered(tile, selection);
-    appState.dialogMode = "QUESTION";
-    appState.error = "";
-    const correct = selection === tile.question.answer;
-    renderDialog();
-    showToast(text(correct ? "correctFeedback" : "incorrectFeedback", { answer: tile.question.answer }));
     return;
   }
   if (action === "reveal-answer") {
@@ -380,6 +367,26 @@ async function handleClick(event) {
     renderBoard();
     appState.active = { ...appState.active };
     appState.playback = { duration: 0, position: 0, paused: true, trackWindow: null, updatedAt: 0 };
+    renderDialog();
+    playTrack(replacement.question.spotifyUri).catch((error) => {
+      appState.error = localeError(error, "playbackError");
+      renderDialog();
+    });
+    return;
+  }
+  if (action === "pick-new-question") {
+    const { row } = activeTile();
+    const replacement = replaceWithUnusedQuestion(row, appState.active.slotIndex);
+    if (!replacement) {
+      appState.error = text("pickQuestionUnavailable");
+      renderDialog();
+      return;
+    }
+    appState.error = "";
+    appState.dialogMode = "QUESTION";
+    appState.playback = { duration: 0, position: 0, paused: true, trackWindow: null, updatedAt: 0 };
+    renderBoard();
+    appState.active = { ...appState.active };
     renderDialog();
     playTrack(replacement.question.spotifyUri).catch((error) => {
       appState.error = localeError(error, "playbackError");

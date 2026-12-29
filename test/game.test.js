@@ -5,9 +5,11 @@ import {
   PLAY_STATES,
   QUESTION_STATES,
   canChallenge,
+  canPickNewQuestion,
   createGame,
   markAnswered,
   replaceWithChallenge,
+  replaceWithUnusedQuestion,
   setClaimState
 } from "../site/js/game.js";
 
@@ -92,4 +94,37 @@ test("challenge is unavailable after a category has no unused tiles", () => {
   }
   assert.equal(canChallenge(row, tile), false);
   assert.equal(replaceWithChallenge(row, 0), null);
+});
+
+test("an unclaimed tile can be replaced by a random unused question", () => {
+  const row = createGame(categories(), predictableRandom).rows[0];
+  const current = row.slots[2];
+  const firstUnused = row.inventory.find((candidate) => candidate.playState === PLAY_STATES.UNUSED);
+
+  assert.equal(canPickNewQuestion(row, current), true);
+  const replacement = replaceWithUnusedQuestion(row, 2, predictableRandom);
+
+  assert.equal(replacement, firstUnused);
+  assert.equal(row.slots[2], replacement);
+  assert.equal(current.playState, PLAY_STATES.DISCARDED);
+  assert.equal(replacement.playState, PLAY_STATES.PLACED);
+  assert.equal(replacement.claimState, CLAIM_STATES.UNCLAIMED);
+  assert.equal(replacement.questionState, QUESTION_STATES.UNANSWERED);
+  assert.equal(replacement.selectedChoice, null);
+  assert.equal(canPickNewQuestion(row, replacement), true);
+});
+
+test("picking a new question is unavailable for claimed tiles or an exhausted category", () => {
+  const row = createGame(categories(), predictableRandom).rows[0];
+  const tile = row.slots[0];
+  setClaimState(tile, CLAIM_STATES.BLUE_CLAIM);
+  assert.equal(canPickNewQuestion(row, tile), false);
+  assert.equal(replaceWithUnusedQuestion(row, 0), null);
+
+  setClaimState(tile, CLAIM_STATES.UNCLAIMED);
+  for (const candidate of row.inventory) {
+    if (candidate.playState === PLAY_STATES.UNUSED) candidate.playState = PLAY_STATES.DISCARDED;
+  }
+  assert.equal(canPickNewQuestion(row, tile), false);
+  assert.equal(replaceWithUnusedQuestion(row, 0), null);
 });
