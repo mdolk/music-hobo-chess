@@ -241,10 +241,10 @@ function renderDialog() {
   const { duration, position, paused } = appState.playback;
 
   dialog.innerHTML = `
-    <div class="dialog-topline"><span class="eyebrow">${escapeHtml(row.category.title)}</span><button class="icon-button close-button" data-action="close-dialog" aria-label="${escapeHtml(text("closeDialog"))}" title="${escapeHtml(text("closeDialog"))}">×</button></div>
+    <div class="dialog-topline"><span class="eyebrow dialog-category-title json-text-scroll" tabindex="0">${escapeHtml(row.category.title)}</span><button class="icon-button close-button" data-action="close-dialog" aria-label="${escapeHtml(text("closeDialog"))}" title="${escapeHtml(text("closeDialog"))}">×</button></div>
     <div class="question-claim-row">${claimIcon(tile.claimState, true)}<span>${escapeHtml(claimLabel(tile.claimState))}</span></div>
-    <h2 id="dialog-question">${escapeHtml(question.question)}</h2>
-    ${isAnswered ? `<div class="song-summary"><span class="song-glyph" aria-hidden="true">${albumArt ? `<img src="${escapeHtml(albumArt)}" alt="">` : "♫"}</span><div><p class="eyebrow">${escapeHtml(text("songDetails"))}</p><strong>${escapeHtml(question.title)}</strong><span>${escapeHtml(question.artist)}</span></div></div>` : ""}
+    <h2 id="dialog-question" class="json-text-scroll" tabindex="0">${escapeHtml(question.question)}</h2>
+    ${isAnswered ? `<div class="song-summary"><span class="song-glyph" aria-hidden="true">${albumArt ? `<img src="${escapeHtml(albumArt)}" alt="">` : "♫"}</span><div><p class="eyebrow">${escapeHtml(text("songDetails"))}</p><strong class="song-title json-text-scroll" tabindex="0">${escapeHtml(question.title)}</strong><span class="song-artist json-text-scroll" tabindex="0">${escapeHtml(question.artist)}</span></div></div>` : ""}
     <div class="audio-controls">
       <button class="icon-button playback-button" data-action="toggle-playback" aria-label="${escapeHtml(text(paused ? "play" : "pause"))}" title="${escapeHtml(text(paused ? "play" : "pause"))}">${paused ? "▶" : "Ⅱ"}</button>
       <span class="time-label">${formatTime(position)}</span>
@@ -253,13 +253,13 @@ function renderDialog() {
     </div>
     ${appState.error ? `<p class="status-message error-message" role="alert">${escapeHtml(appState.error)}</p>` : ""}
     ${isAnswered ? `
-      <section class="answer-card"><p class="eyebrow">${escapeHtml(text("answerHeading"))}</p><p class="answer-text">${escapeHtml(question.answer)}</p>${question.triviaComment ? `<p class="trivia-comment">${escapeHtml(question.triviaComment)}</p>` : ""}<a class="text-link" href="${escapeHtml(question.triviaSourceUrl)}" target="_blank" rel="noreferrer">${escapeHtml(text("triviaSource"))} <span aria-hidden="true">↗</span></a></section>
+      <section class="answer-card"><p class="eyebrow">${escapeHtml(text("answerHeading"))}</p><p class="answer-text json-text-scroll" tabindex="0">${escapeHtml(question.answer)}</p>${question.triviaComment ? `<p class="trivia-comment json-text-scroll" tabindex="0">${escapeHtml(question.triviaComment)}</p>` : ""}<a class="text-link" href="${escapeHtml(question.triviaSourceUrl)}" target="_blank" rel="noreferrer">${escapeHtml(text("triviaSource"))} <span aria-hidden="true">↗</span></a></section>
       <button class="button button-secondary challenge-button" data-action="challenge" ${challengeAllowed ? "" : "disabled"}>${escapeHtml(text("challenge"))}<span aria-hidden="true">↗</span></button>
     ` : `
       <div class="question-actions"><button class="button button-secondary" data-action="show-choices">${escapeHtml(text("choicesButton"))}</button><button class="button button-primary" data-action="reveal-answer">${escapeHtml(text("revealAnswer"))}<span aria-hidden="true">↗</span></button></div>
     `}
     ${appState.dialogMode === "CHOICES" && !isAnswered ? `
-      <section class="choices-panel"><p class="eyebrow">${escapeHtml(text("choicesHeading"))}</p><div class="choice-list">${question.choices.map((choice, index) => `<button class="choice-button" data-action="select-choice" data-choice="${index}"><span>${String.fromCharCode(65 + index)}</span>${escapeHtml(choice)}</button>`).join("")}</div><button class="text-button back-button" data-action="back-to-question">${escapeHtml(text("backToQuestion"))}</button></section>
+      <section class="choices-panel"><p class="eyebrow">${escapeHtml(text("choicesHeading"))}</p><div class="choice-list">${question.choices.map((choice, index) => `<button class="choice-button" data-action="select-choice" data-choice="${index}"><span>${String.fromCharCode(65 + index)}</span><span class="choice-text">${escapeHtml(choice)}</span></button>`).join("")}</div><button class="text-button back-button" data-action="back-to-question">${escapeHtml(text("backToQuestion"))}</button></section>
     ` : ""}
     <section class="claim-controls" aria-label="${escapeHtml(text("claimControls"))}"><button class="claim-button blue" data-action="set-claim" data-claim="BLUE_CLAIM" aria-label="${escapeHtml(text("blueClaim"))}" title="${escapeHtml(text("blueClaim"))}"></button><button class="claim-button blue" data-action="set-claim" data-claim="BLUE_LOCK" aria-label="${escapeHtml(text("blueLock"))}" title="${escapeHtml(text("blueLock"))}">★<span>⌑</span></button><button class="claim-button red" data-action="set-claim" data-claim="RED_CLAIM" aria-label="${escapeHtml(text("redClaim"))}" title="${escapeHtml(text("redClaim"))}"></button><button class="claim-button red" data-action="set-claim" data-claim="RED_LOCK" aria-label="${escapeHtml(text("redLock"))}" title="${escapeHtml(text("redLock"))}">★<span>⌑</span></button><button class="claim-button unclaim" data-action="set-claim" data-claim="UNCLAIMED" aria-label="${escapeHtml(text("unclaim"))}" title="${escapeHtml(text("unclaim"))}">×</button></section>
   `;
