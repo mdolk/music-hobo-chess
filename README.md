@@ -17,6 +17,7 @@ A static Spotify-powered music guessing game for two teams: red and blue. Teams 
 - `site/questions/` contains generated, XOR/Base64-obfuscated question categories and their language manifests. Do not edit these generated files directly.
 - `scripts/questions/` contains the readable source question categories.
 - `scripts/` contains question validation and encoding utilities.
+- `research/question-writing-guide.md` contains the recommended research and writing workflow for creating accurate, spoiler-free music questions.
 - `.github/workflows/deploy.yml` tests and publishes `site/` to GitHub Pages after a push to `main`.
 - `test/` contains automated tests for question data and game rules.
 
