@@ -8,6 +8,8 @@ const TOKEN_URL = "https://accounts.spotify.com/api/token";
 const API_URL = "https://api.spotify.com/v1";
 const SCOPES = [
   "streaming",
+  "user-read-email",
+  "user-read-private",
   "user-modify-playback-state"
 ];
 
